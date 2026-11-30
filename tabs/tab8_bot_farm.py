@@ -766,6 +766,11 @@ def render_tab8():
             dwell_min = st.number_input("Thời gian đọc trang tối thiểu (giây):", 1, 300, def_dwell_min)
             dwell_max = st.number_input("Thời gian đọc trang tối đa (giây):", 2, 600, def_dwell_max)
             visit_pages = st.checkbox("Vào trang hwood.vn đọc nội dung khi thấy", value=def_visit)
+            image_mode = st.checkbox(
+                "🖼️ Chế độ Google Hình Ảnh (Thử nghiệm: Tìm & bấm ảnh hwood.vn -> Truy cập web)",
+                value=False,
+                help="Khi bật, Bot sẽ tìm trên Google Hình Ảnh (udm=2), mở ảnh của hwood.vn rồi bấm 'Truy cập' vào bài viết đọc 60-90s để kéo lại traffic tab Hình ảnh. Khuyên dùng chung với bộ từ khóa '🖼️ [Google Hình Ảnh]'."
+            )
             deep_browse = st.checkbox(
                 "🛒 Tương tác sâu như khách thật (Bấm xem thêm sản phẩm, menu nav, bài viết liên quan)",
                 value=True,
@@ -805,6 +810,7 @@ def render_tab8():
             "dwell_min": int(dwell_min),
             "dwell_max": int(dwell_max),
             "visit_pages": bool(visit_pages),
+            "image_mode": bool(image_mode),
             "deep_browse": bool(deep_browse),
             "steady_pacing": bool(steady_pacing),
             "save_profile": bool(save_profile),
