@@ -348,6 +348,26 @@ with st.sidebar:
         st.rerun()
 
     st.markdown("---")
+    if st.button("🛑 Tắt App & Bot (Stop App)", key="btn_stop_entire_app", use_container_width=True, help="Dừng toàn bộ 5 Bot và tắt máy chủ ứng dụng ngay lập tức"):
+        import sys
+        import subprocess
+        from modules.app_lifecycle import stop_bot_farm
+        base_dir = os.path.dirname(os.path.abspath(__file__))
+        stop_bot_farm(base_dir)
+        creationflags = 0x00000008 | 0x08000000 if sys.platform.startswith("win") else 0
+        subprocess.Popen(
+            [
+                sys.executable,
+                "-c",
+                "import time, sys; time.sleep(0.8); from modules.app_lifecycle import stop_entire_app; stop_entire_app(sys.argv[1], close_browser=True)",
+                base_dir,
+            ],
+            cwd=base_dir,
+            creationflags=creationflags,
+            close_fds=True,
+        )
+        st.warning("🛑 Đã gửi lệnh tắt toàn bộ 5 Bot và ứng dụng!")
+        st.stop()
     st.caption("Thương hiệu HWOOD VIỆT NAM\nHotline: 0912 565 353")
 
 
