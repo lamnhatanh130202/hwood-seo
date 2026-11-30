@@ -67,9 +67,13 @@ def main():
         "--browser.gatherUsageStats", "false"
     ]
 
+    from modules.app_lifecycle import write_pid, is_app_browser_running, stop_entire_app
+
+    server_proc = None
     try:
         server_proc = subprocess.Popen(server_cmd)
-        
+        write_pid(script_dir, ".streamlit_server.pid", server_proc.pid)
+
         # Cho server san sang
         import time, socket
         for _ in range(40):
@@ -89,7 +93,9 @@ def main():
                 "--app-id=hwood-seo-assistant"
             ]
             browser_proc = subprocess.Popen(app_args)
-            browser_proc.wait()
+            time.sleep(3.0)
+            while browser_proc.poll() is None or is_app_browser_running(script_dir):
+                time.sleep(1.5)
         else:
             import webbrowser
             webbrowser.open("http://localhost:8501")
@@ -98,14 +104,16 @@ def main():
     except KeyboardInterrupt:
         print("\nDa dung ung dung HWOOD SEO.")
     finally:
-        try:
-            server_proc.terminate()
-            server_proc.wait(timeout=2)
-        except Exception:
+        stop_entire_app(script_dir, close_browser=True)
+        if server_proc is not None and server_proc.poll() is None:
             try:
-                server_proc.kill()
+                server_proc.terminate()
+                server_proc.wait(timeout=2)
             except Exception:
-                pass
+                try:
+                    server_proc.kill()
+                except Exception:
+                    pass
 
 if __name__ == "__main__":
     main()
