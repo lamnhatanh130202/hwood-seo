@@ -30,6 +30,28 @@ def luu_lich_su_thu_hang(data):
         pass
 
 BO_TU_KHOA_HWOOD_PRESETS = {
+    "🖼️ [Google Hình Ảnh] Bộ Từ Khóa Mẫu Đẹp, Bảng Màu & Công Trình (20 từ)": [
+        "mẫu trần nhựa nano đẹp",
+        "mẫu trần nhựa nano phòng khách",
+        "mẫu trần nano giật cấp",
+        "mẫu vách tivi pvc vân đá",
+        "mẫu vách tivi lam sóng",
+        "mẫu cổng gỗ nhựa ngoài trời",
+        "mẫu hàng rào gỗ nhựa",
+        "mẫu giàn hoa pergola gỗ nhựa",
+        "mẫu bàn ghế sân vườn ngoài trời",
+        "bảng màu tấm ốp nano",
+        "bảng màu pvc vân đá",
+        "bảng màu gỗ nhựa ngoài trời",
+        "tấm nhựa giả đá vân mây",
+        "tấm asa golden silk teak",
+        "sàn gỗ nhựa hồ bơi",
+        "sàn gỗ nhựa sân vườn",
+        "lam chắn nắng ngoài trời",
+        "ốp trần mái hiên gỗ nhựa",
+        "kích thước tấm nhựa ốp tường nano",
+        "cấu tạo tấm nhựa pvc vân đá",
+    ],
     "🎯 [30 Key Chính] Toàn Bộ Từ Khóa Chính Của 30 Bài Viết HWOOD (30 từ)": [
         "trần nhựa nano",
         "mẫu trần nhựa nano",
