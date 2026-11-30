@@ -6,42 +6,42 @@
   },
   "bot_01": {
     "name": "Bot 1",
-    "status": "dwelling",
-    "detail": "Đọc từ Google Ảnh: 6/86s",
-    "processed": 3,
-    "found": 3,
-    "updated_at": "2026-11-30T10:16:13.083649"
+    "status": "resting",
+    "detail": "Tạm dừng chờ bot khác giải Captcha...",
+    "processed": 6,
+    "found": 5,
+    "updated_at": "2026-11-30T10:21:36.487933"
   },
   "bot_02": {
     "name": "Bot 2",
     "status": "resting",
-    "detail": "Nghỉ an toàn 14.0s trước từ tiếp theo",
-    "processed": 3,
-    "found": 2,
-    "updated_at": "2026-11-30T10:16:03.740899"
+    "detail": "Tạm dừng chờ bot khác giải Captcha...",
+    "processed": 9,
+    "found": 5,
+    "updated_at": "2026-11-30T10:21:42.995028"
   },
   "bot_03": {
     "name": "Bot 3",
-    "status": "dwelling",
-    "detail": "Đọc từ Google Ảnh: 68/88s",
-    "processed": 2,
-    "found": 2,
-    "updated_at": "2026-11-30T10:16:15.414705"
+    "status": "resting",
+    "detail": "Tạm dừng chờ bot khác giải Captcha...",
+    "processed": 7,
+    "found": 4,
+    "updated_at": "2026-11-30T10:21:40.767849"
   },
   "bot_04": {
     "name": "Bot 4 (Mobile)",
     "status": "resting",
-    "detail": "Nghỉ an toàn 12.4s trước từ tiếp theo",
-    "processed": 4,
-    "found": 2,
-    "updated_at": "2026-11-30T10:16:05.272106"
+    "detail": "Nghỉ giải lao 3.0 phút sau 10 từ",
+    "processed": 10,
+    "found": 4,
+    "updated_at": "2026-11-30T10:19:09.981604"
   },
   "bot_05": {
     "name": "Bot 5 (Mobile)",
-    "status": "running",
-    "detail": "Đang tra: tấm pvc vân đá cẩm thạch",
-    "processed": 5,
+    "status": "waiting_captcha",
+    "detail": "⚠️ CẦN GIẢI CAPTCHA trên màn hình cho Bot 5 (Mobile)!",
+    "processed": 14,
     "found": 2,
-    "updated_at": "2026-11-30T10:16:13.539797"
+    "updated_at": "2026-11-30T10:20:58.753846"
   }
 }
