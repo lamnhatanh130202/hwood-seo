@@ -858,9 +858,12 @@ class BotWorker(threading.Thread):
         js_img = r"""
         () => {
             const hits = [];
-            const cards = Array.from(document.querySelectorAll('div[data-ri], div[data-id], div.eA0Zlc, div.F0uyec, div.isv-r'));
+            const cards = Array.from(document.querySelectorAll('div[data-ri], div[data-id], div.eA0Zlc, div.F0uyec, div.isv-r, div[data-ved]:has(img)'));
+            const seenCards = new Set();
             let pos = 0;
             for (const c of cards) {
+                if (Array.from(seenCards).some(p => p.contains(c) || c.contains(p))) continue;
+                seenCards.add(c);
                 pos += 1;
                 const txt = (c.innerText || '').toLowerCase();
                 const links = Array.from(c.querySelectorAll('a'));
@@ -885,14 +888,16 @@ class BotWorker(threading.Thread):
                         } catch(e) {}
                     }
                 }
-                if (hwoodUrl || /(?:^|[\s\/.])hwood\.vn\b/i.test(txt)) {
+                const isSiteNameHwood = txt.includes('hwood.vn') || txt.includes('hwood việt nam') || txt.includes('hwood viet nam');
+                if (hwoodUrl || isSiteNameHwood) {
                     const imgEl = c.querySelector('img') || clickEl || c;
                     if (imgEl && hits.length === 0) {
                         imgEl.setAttribute('data-bot-img-target', 'true');
                     }
+                    const rawTitle = (c.innerText || 'Ảnh HWOOD').trim().split('\n')[0];
                     hits.push({
                         position: pos,
-                        title: (c.innerText || 'Ảnh HWOOD').trim().split('\n')[0][:60],
+                        title: rawTitle.substring(0, 60),
                         url: hwoodUrl || 'https://hwood.vn',
                         source_type: 'google_images',
                         source_label: `🖼️ Ảnh #${pos}`,
