@@ -26,6 +26,14 @@ except Exception:
     HAS_PRESETS = False
 
 from modules.bot_farm import doc_tien_do, doc_ket_qua, doc_live_logs, kiem_tra_proxy_mot_bot
+from modules.app_lifecycle import (
+    write_pid,
+    read_pid,
+    is_pid_alive,
+    kill_pid_tree,
+    stop_bot_farm,
+    remove_file_safe,
+)
 
 # Lưu tiến trình subprocess đang chạy (module-level, tồn tại qua các lần rerun)
 RUNNING_PROC = {"popen": None, "started_at": None}
@@ -61,7 +69,9 @@ def dang_chay() -> bool:
             return True
         else:
             RUNNING_PROC["popen"] = None
-            return False
+    bot_pid = read_pid(BASE_DIR, ".bot_farm.pid")
+    if bot_pid and is_pid_alive(bot_pid):
+        return True
     # Fallback kiểm tra bot_farm_progress.json (chỉ coi là đang chạy nếu cập nhật trong 40s trở lại)
     prog = doc_tien_do()
     summary = prog.get("_summary", {})
@@ -86,27 +96,11 @@ def dung_bot():
     p = RUNNING_PROC.get("popen")
     if p and p.poll() is None:
         try:
-            p.terminate()
-            try:
-                p.wait(timeout=3)
-            except Exception:
-                p.kill()
+            kill_pid_tree(p.pid)
         except Exception:
             pass
     RUNNING_PROC["popen"] = None
-    # Cập nhật status dừng trong file tiến độ
-    prog = doc_tien_do()
-    if prog:
-        prog.setdefault("_summary", {})["status"] = "stopped"
-        for k, v in prog.items():
-            if k != "_summary" and v.get("status") in ["running", "starting", "dwelling", "resting"]:
-                v["status"] = "done"
-                v["detail"] = "Đã dừng bởi người dùng"
-        try:
-            with open(os.path.join(BASE_DIR, "bot_farm_progress.json"), "w", encoding="utf-8") as f:
-                json.dump(prog, f, ensure_ascii=False, indent=2)
-        except Exception:
-            pass
+    stop_bot_farm(BASE_DIR)
 
 
 # ==============================================================================
@@ -839,6 +833,7 @@ def render_tab8():
                     ghi_cau_hinh(keywords_text, proxies, settings)
                     runner = os.path.join(BASE_DIR, "run_bot_farm.py")
                     try:
+                        remove_file_safe(os.path.join(BASE_DIR, ".bot_stop.flag"))
                         log_sys_path = os.path.join(BASE_DIR, "bot_farm_sys.log")
                         log_sys = open(log_sys_path, "w", encoding="utf-8")
                         env = os.environ.copy()
@@ -851,6 +846,7 @@ def render_tab8():
                             stderr=subprocess.STDOUT,
                             env=env,
                         )
+                        write_pid(BASE_DIR, ".bot_farm.pid", proc.pid)
                         RUNNING_PROC["popen"] = proc
                         RUNNING_PROC["started_at"] = datetime.now().strftime("%H:%M:%S")
                         st.toast(f"✅ Đã khởi động 5 bot lúc {RUNNING_PROC['started_at']}!", icon="🚀")
