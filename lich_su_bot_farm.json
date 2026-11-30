@@ -28367,5 +28367,2240 @@
       }
     ],
     "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "tấm nhựa pvc vân đá",
+    "bot_id": "bot_05",
+    "bot_name": "Bot 5 (Mobile)",
+    "thoi_gian": "27/11/2026 14:58:05",
+    "ket_qua_hwood": [
+      {
+        "position": 1,
+        "title": "Chuyển đến nội dung",
+        "url": "https://hwood.vn/gia-tam-nhua-pvc",
+        "source_type": "organic",
+        "source_label": "Top 1",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 3,
+        "title": "Giới thiệu",
+        "url": "https://hwood.vn/gioi-thieu",
+        "source_type": "organic",
+        "source_label": "Top 3",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 4,
+        "title": "HÀNG THANH LÝ",
+        "url": "https://hwood.vn/hang-thanh-ly",
+        "source_type": "organic",
+        "source_label": "Top 4",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 5,
+        "title": "Dự án",
+        "url": "https://hwood.vn/du-an",
+        "source_type": "organic",
+        "source_label": "Top 5",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 6,
+        "title": "Tin tức",
+        "url": "https://hwood.vn/tin-tuc",
+        "source_type": "organic",
+        "source_label": "Top 6",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 7,
+        "title": "Liên hệ",
+        "url": "https://hwood.vn/lien-he",
+        "source_type": "organic",
+        "source_label": "Top 7",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 8,
+        "title": "Tuyển dụng",
+        "url": "https://hwood.vn/tuyen-dung",
+        "source_type": "organic",
+        "source_label": "Top 8",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 9,
+        "title": "Gỗ nhựa",
+        "url": "https://hwood.vn/danh-muc-san-pham/go-nhua-ngoai-troi",
+        "source_type": "organic",
+        "source_label": "Top 9",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 10,
+        "title": "Gỗ nhựa Hwood",
+        "url": "https://hwood.vn/danh-muc-san-pham/go-nhua-hwood",
+        "source_type": "organic",
+        "source_label": "Top 10",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 11,
+        "title": "Sàn gỗ ngoài trời HWOOD",
+        "url": "https://hwood.vn/danh-muc-san-pham/san-go-ngoai-troi-hwood",
+        "source_type": "organic",
+        "source_label": "Top 11",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 12,
+        "title": "Tấm ốp ngoài trời HWOOD",
+        "url": "https://hwood.vn/danh-muc-san-pham/tam-op-ngoai-troi-hwood",
+        "source_type": "organic",
+        "source_label": "Top 12",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 13,
+        "title": "Tấm ốp ngoài trời ASA HWOOD",
+        "url": "https://hwood.vn/danh-muc-san-pham/tam-op-asa",
+        "source_type": "organic",
+        "source_label": "Top 13",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 14,
+        "title": "Thanh đa năng ngoài trời HWOOD",
+        "url": "https://hwood.vn/danh-muc-san-pham/thanh-da-nang-ngoai-troi-hwood",
+        "source_type": "organic",
+        "source_label": "Top 14",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 15,
+        "title": "Lam trụ gỗ nhựa ngoài trời HWOOD",
+        "url": "https://hwood.vn/danh-muc-san-pham/lam-tru-go-nhua-ngoai-troi-hwood",
+        "source_type": "organic",
+        "source_label": "Top 15",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 16,
+        "title": "Lam trụ ngoài trời ASA HWOOD",
+        "url": "https://hwood.vn/danh-muc-san-pham/lam-tru-ngoai-troi-asa-hwood",
+        "source_type": "organic",
+        "source_label": "Top 16",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 17,
+        "title": "Vỉ gỗ ngoài trời HWOOD",
+        "url": "https://hwood.vn/danh-muc-san-pham/vi-go-ngoai-troi-hwood",
+        "source_type": "organic",
+        "source_label": "Top 17",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 18,
+        "title": "Phụ kiện gỗ nhựa ngoài trời HWOOD",
+        "url": "https://hwood.vn/danh-muc-san-pham/phu-kien-go-nhua-ngoai-troi-hwood",
+        "source_type": "organic",
+        "source_label": "Top 18",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 19,
+        "title": "Gỗ nhựa TENOWOOD",
+        "url": "https://hwood.vn/danh-muc-san-pham/go-nhua-tenowood",
+        "source_type": "organic",
+        "source_label": "Top 19",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 20,
+        "title": "Sàn gỗ ngoài trời TENOWOOD",
+        "url": "https://hwood.vn/danh-muc-san-pham/san-go-ngoai-troi-tenowood",
+        "source_type": "organic",
+        "source_label": "Top 20",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 21,
+        "title": "Tấm ốp ngoài trời TENOWOOD",
+        "url": "https://hwood.vn/danh-muc-san-pham/tam-op-ngoai-troi-tenowood",
+        "source_type": "organic",
+        "source_label": "Top 21",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 22,
+        "title": "Thanh đa năng ngoài trời TENOWOOD",
+        "url": "https://hwood.vn/danh-muc-san-pham/thanh-da-nang-ngoai-troi-tenowood",
+        "source_type": "organic",
+        "source_label": "Top 22",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 23,
+        "title": "Tấm ốp than tre",
+        "url": "https://hwood.vn/danh-muc-san-pham/tam-op-than-tre",
+        "source_type": "organic",
+        "source_label": "Top 23",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 24,
+        "title": "Tấm ốp than tre HWOOD",
+        "url": "https://hwood.vn/danh-muc-san-pham/tam-op-than-tre-hwood",
+        "source_type": "organic",
+        "source_label": "Top 24",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 25,
+        "title": "Lam sóng than tre",
+        "url": "https://hwood.vn/danh-muc-san-pham/lam-song-than-tre",
+        "source_type": "organic",
+        "source_label": "Top 25",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 26,
+        "title": "Phụ kiện tấm ốp than tre",
+        "url": "https://hwood.vn/danh-muc-san-pham/phu-kien-tam-op-than-tre",
+        "source_type": "organic",
+        "source_label": "Top 26",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 27,
+        "title": "PVC vân đá",
+        "url": "https://hwood.vn/danh-muc-san-pham/pvc-van-da",
+        "source_type": "organic",
+        "source_label": "Top 27",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 28,
+        "title": "PVC vân đá HWOOD",
+        "url": "https://hwood.vn/danh-muc-san-pham/pvc-van-da-hwood",
+        "source_type": "organic",
+        "source_label": "Top 28",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 29,
+        "title": "PVC vân đá TENOWOOD",
+        "url": "https://hwood.vn/danh-muc-san-pham/pvc-van-da-tenowood",
+        "source_type": "organic",
+        "source_label": "Top 29",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 30,
+        "title": "Phụ kiện PVC vân đá",
+        "url": "https://hwood.vn/danh-muc-san-pham/phu-kien-pvc-van-da",
+        "source_type": "organic",
+        "source_label": "Top 30",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 31,
+        "title": "Tấm ốp nhựa",
+        "url": "https://hwood.vn/danh-muc-san-pham/tam-op-nhua",
+        "source_type": "organic",
+        "source_label": "Top 31",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 32,
+        "title": "Tấm ốp nhựa nội thất HWOOD",
+        "url": "https://hwood.vn/danh-muc-san-pham/tam-op-nhua-noi-that-hwood",
+        "source_type": "organic",
+        "source_label": "Top 32",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 33,
+        "title": "Tấm ốp Nano HWOOD",
+        "url": "https://hwood.vn/danh-muc-san-pham/tam-op-nano-hwood",
+        "source_type": "organic",
+        "source_label": "Top 33",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 34,
+        "title": "Lam sóng HWOOD",
+        "url": "https://hwood.vn/danh-muc-san-pham/lam-song-hwood",
+        "source_type": "organic",
+        "source_label": "Top 34",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 35,
+        "title": "Lam treo, lam hộp HWOOD",
+        "url": "https://hwood.vn/danh-muc-san-pham/lam-treo-lam-hop-hwood",
+        "source_type": "organic",
+        "source_label": "Top 35",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 36,
+        "title": "Tấm ốp nhựa nội thất TENOWOOD",
+        "url": "https://hwood.vn/danh-muc-san-pham/tam-op-nhua-noi-that-tenowood",
+        "source_type": "organic",
+        "source_label": "Top 36",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 37,
+        "title": "Tấp ốp nano TENOWOOD",
+        "url": "https://hwood.vn/danh-muc-san-pham/tap-op-nano-tenowood",
+        "source_type": "organic",
+        "source_label": "Top 37",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 38,
+        "title": "Lam sóng TENOWOOD",
+        "url": "https://hwood.vn/danh-muc-san-pham/lam-song-tenowood",
+        "source_type": "organic",
+        "source_label": "Top 38",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 39,
+        "title": "Phụ kiện nội thất",
+        "url": "https://hwood.vn/danh-muc-san-pham/phu-kien-noi-that",
+        "source_type": "organic",
+        "source_label": "Top 39",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 40,
+        "title": "Vách ngăn",
+        "url": "https://hwood.vn/danh-muc-san-pham/vach-ngan",
+        "source_type": "organic",
+        "source_label": "Top 40",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 41,
+        "title": "Bậc cầu thang",
+        "url": "https://hwood.vn/danh-muc-san-pham/bac-cau-thang",
+        "source_type": "organic",
+        "source_label": "Top 41",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 42,
+        "title": "Sàn nhựa giả gỗ",
+        "url": "https://hwood.vn/danh-muc-san-pham/san-nhua-gia-go",
+        "source_type": "organic",
+        "source_label": "Top 42",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 43,
+        "title": "Sàn chịu lực",
+        "url": "https://hwood.vn/danh-muc-san-pham/san-chiu-luc",
+        "source_type": "organic",
+        "source_label": "Top 43",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 44,
+        "title": "Sàn gỗ công nghiệp",
+        "url": "https://hwood.vn/danh-muc-san-pham/san-go-cong-nghiep",
+        "source_type": "organic",
+        "source_label": "Top 44",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 45,
+        "title": "Keo nội/ngoại thất",
+        "url": "https://hwood.vn/danh-muc-san-pham/keo-noi-ngoai-that",
+        "source_type": "organic",
+        "source_label": "Top 45",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 46,
+        "title": "Bàn ghế ngoài trời",
+        "url": "https://hwood.vn/danh-muc-san-pham/ban-ghe-ngoai-troi",
+        "source_type": "organic",
+        "source_label": "Top 46",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 47,
+        "title": "Bộ bàn ghế ngoài trời",
+        "url": "https://hwood.vn/danh-muc-san-pham/bo-ban-ghe-ngoai-troi",
+        "source_type": "organic",
+        "source_label": "Top 47",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 48,
+        "title": "Bàn ngoài trời",
+        "url": "https://hwood.vn/danh-muc-san-pham/ban-ngoai-troi",
+        "source_type": "organic",
+        "source_label": "Top 48",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 49,
+        "title": "Ghế ngoài trời",
+        "url": "https://hwood.vn/danh-muc-san-pham/ghe-ngoai-troi",
+        "source_type": "organic",
+        "source_label": "Top 49",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 50,
+        "title": "BẢN TIN TẤM ỐP NHỰA NỘI THẤT",
+        "url": "https://hwood.vn/ban-tin-tam-op-nhua-noi-that",
+        "source_type": "organic",
+        "source_label": "Top 50",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 51,
+        "title": "Ốp Chân Tường Nhựa Giả Gỗ & Giả Đá: Giải Pháp Chống Ẩm Cải Tạo Nhà Đón Tết",
+        "url": "https://hwood.vn/op-chan-tuong-nhua-gia-go-gia-da",
+        "source_type": "organic",
+        "source_label": "Top 51",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 52,
+        "title": "Tấm Nhựa Nano Ốp Vách Tivi & Đầu Giường: Cách Phối & Dự Toán [2026]",
+        "url": "https://hwood.vn/tam-nhua-nano-op-vach-tivi-dau-giuong",
+        "source_type": "organic",
+        "source_label": "Top 52",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 53,
+        "title": "Top 9+ mẫu trần nhựa nano đẹp cho phòng khách 2026",
+        "url": "https://hwood.vn/top-mau-tran-nhua-nano-dep-cho-phong-khach",
+        "source_type": "organic",
+        "source_label": "Top 53",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 54,
+        "title": "Báo Giá Tấm Ốp Nano 2026: Giá Ốp Tường & Ốp Trần Theo m²",
+        "url": "https://hwood.vn/bao-gia-tam-op-nano",
+        "source_type": "organic",
+        "source_label": "Top 54",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 55,
+        "title": "Xả kho lam treo nội thất TENOWOOD – Giảm 50% chỉ từ 22k/m",
+        "url": "https://hwood.vn/xa-kho-lam-treo-noi-that-tenowood",
+        "source_type": "organic",
+        "source_label": "Top 55",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 56,
+        "title": "sales@hwood.vn",
+        "url": "mailto:sales@hwood.vn",
+        "source_type": "organic",
+        "source_label": "Top 56",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 57,
+        "title": "Chính sách đại lý",
+        "url": "https://hwood.vn/chinh-sach-dai-ly",
+        "source_type": "organic",
+        "source_label": "Top 57",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 58,
+        "title": "Hướng dẫn mua hàng",
+        "url": "https://hwood.vn/huong-dan-mua-hang",
+        "source_type": "organic",
+        "source_label": "Top 58",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 59,
+        "title": "Chính sách mua hàng",
+        "url": "https://hwood.vn/chinh-sach-ban-hang-va-quy-dinh-doi-tra-tai-hwood-viet-nam",
+        "source_type": "organic",
+        "source_label": "Top 59",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 60,
+        "title": "Chính sách kiểm hàng",
+        "url": "https://hwood.vn/chinh-sach-kiem-hang",
+        "source_type": "organic",
+        "source_label": "Top 60",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 61,
+        "title": "Chính sách đổi trả",
+        "url": "https://hwood.vn/chinh-sach-doi-tra",
+        "source_type": "organic",
+        "source_label": "Top 61",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 62,
+        "title": "Chính sách bảo hành",
+        "url": "https://hwood.vn/chinh-sach-bao-hanh",
+        "source_type": "organic",
+        "source_label": "Top 62",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 63,
+        "title": "Chính sách thanh toán",
+        "url": "https://hwood.vn/chinh-sach-thanh-toan",
+        "source_type": "organic",
+        "source_label": "Top 63",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 64,
+        "title": "Chính sách vận chuyển",
+        "url": "https://hwood.vn/chinh-sach-van-chuyen",
+        "source_type": "organic",
+        "source_label": "Top 64",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 65,
+        "title": "Câu hỏi thường gặp",
+        "url": "https://hwood.vn/cau-hoi-thuong-gap",
+        "source_type": "organic",
+        "source_label": "Top 65",
+        "is_hwood": true,
+        "trang_google": 3
+      },
+      {
+        "position": 2,
+        "title": "https://hwood.vn",
+        "url": "https://hwood.vn",
+        "source_type": "organic",
+        "source_label": "Top 2",
+        "is_hwood": true,
+        "trang_google": 3
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "giá trần nhựa",
+    "bot_id": "bot_02",
+    "bot_name": "Bot 2",
+    "thoi_gian": "28/11/2026 08:24:38",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "tấm trần nhựa nano",
+    "bot_id": "bot_01",
+    "bot_name": "Bot 1",
+    "thoi_gian": "28/11/2026 08:24:06",
+    "ket_qua_hwood": [
+      {
+        "position": 1,
+        "title": "Trần nhựa nano: Giải pháp tối ưu cho ngôi nhà hiện đại",
+        "url": "https://hwood.vn",
+        "source_type": "organic",
+        "source_label": "Top 1",
+        "is_hwood": true,
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "ốp trần nhựa giả gỗ",
+    "bot_id": "bot_04",
+    "bot_name": "Bot 4 (Mobile)",
+    "thoi_gian": "28/11/2026 08:25:37",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "báo giá trần gỗ nhựa",
+    "bot_id": "bot_05",
+    "bot_name": "Bot 5 (Mobile)",
+    "thoi_gian": "28/11/2026 08:25:38",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "trần lam sóng",
+    "bot_id": "bot_03",
+    "bot_name": "Bot 3",
+    "thoi_gian": "28/11/2026 08:25:03",
+    "ket_qua_hwood": [
+      {
+        "position": 1,
+        "title": "Trần Lam Sóng Ngoài Trời Chống Nắng Mưa Tốt Nhất",
+        "url": "https://hwood.vn",
+        "source_type": "organic",
+        "source_label": "Top 1",
+        "is_hwood": true,
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "trần gỗ nhựa",
+    "bot_id": "bot_04",
+    "bot_name": "Bot 4 (Mobile)",
+    "thoi_gian": "28/11/2026 08:26:31",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "trần nhựa nano phẳng",
+    "bot_id": "bot_05",
+    "bot_name": "Bot 5 (Mobile)",
+    "thoi_gian": "28/11/2026 08:26:35",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "thi công trần nhựa nano",
+    "bot_id": "bot_02",
+    "bot_name": "Bot 2",
+    "thoi_gian": "28/11/2026 08:25:38",
+    "ket_qua_hwood": [
+      {
+        "position": 1,
+        "title": "Hướng dẫn thi công tấm ốp nano chi tiết từ A-Z cho người ...",
+        "url": "https://hwood.vn",
+        "source_type": "organic",
+        "source_label": "Top 1",
+        "is_hwood": true,
+        "trang_google": 2
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "tấm nhựa ốp trần",
+    "bot_id": "bot_04",
+    "bot_name": "Bot 4 (Mobile)",
+    "thoi_gian": "28/11/2026 08:27:24",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "nhựa nano ốp trần",
+    "bot_id": "bot_05",
+    "bot_name": "Bot 5 (Mobile)",
+    "thoi_gian": "28/11/2026 08:27:28",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "trần nhựa vân gỗ",
+    "bot_id": "bot_01",
+    "bot_name": "Bot 1",
+    "thoi_gian": "28/11/2026 08:26:15",
+    "ket_qua_hwood": [
+      {
+        "position": 1,
+        "title": "Trần nhựa giả gỗ chống ẩm mốc, chống mối mọt: Đẹp như ...",
+        "url": "https://hwood.vn",
+        "source_type": "organic",
+        "source_label": "Top 1",
+        "is_hwood": true,
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "trần nhựa nano giật cấp",
+    "bot_id": "bot_05",
+    "bot_name": "Bot 5 (Mobile)",
+    "thoi_gian": "28/11/2026 08:28:23",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "giá thi công trần nhựa nano",
+    "bot_id": "bot_04",
+    "bot_name": "Bot 4 (Mobile)",
+    "thoi_gian": "28/11/2026 08:28:19",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "khung xương trần nhựa nano",
+    "bot_id": "bot_03",
+    "bot_name": "Bot 3",
+    "thoi_gian": "28/11/2026 08:26:54",
+    "ket_qua_hwood": [
+      {
+        "position": 1,
+        "title": "Cách làm trần nhựa nano phẳng chuẩn kỹ thuật 2026",
+        "url": "https://hwood.vn",
+        "source_type": "organic",
+        "source_label": "Top 1",
+        "is_hwood": true,
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "trần nhựa giả gỗ",
+    "bot_id": "bot_02",
+    "bot_name": "Bot 2",
+    "thoi_gian": "28/11/2026 08:27:30",
+    "ket_qua_hwood": [
+      {
+        "position": 1,
+        "title": "Trần nhựa giả gỗ chống ẩm mốc, chống mối mọt: Đẹp như ...",
+        "url": "https://hwood.vn",
+        "source_type": "organic",
+        "source_label": "Top 1",
+        "is_hwood": true,
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "mẫu trần nano đẹp",
+    "bot_id": "bot_05",
+    "bot_name": "Bot 5 (Mobile)",
+    "thoi_gian": "28/11/2026 08:29:11",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "trần nano",
+    "bot_id": "bot_04",
+    "bot_name": "Bot 4 (Mobile)",
+    "thoi_gian": "28/11/2026 08:29:16",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "tấm ốp trần",
+    "bot_id": "bot_01",
+    "bot_name": "Bot 1",
+    "thoi_gian": "28/11/2026 08:28:48",
+    "ket_qua_hwood": [
+      {
+        "position": 1,
+        "title": "Chọn tấm ốp trần ban công nào tốt? – So sánh 5 loại hot ...",
+        "url": "https://hwood.vn",
+        "source_type": "organic",
+        "source_label": "Top 1",
+        "is_hwood": true,
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "vật liệu ốp cổng",
+    "bot_id": "bot_01",
+    "bot_name": "Bot 1",
+    "thoi_gian": "28/11/2026 08:44:42",
+    "ket_qua_hwood": [
+      {
+        "position": 1,
+        "title": "Vật Liệu Gỗ Ốp Cổng: So Sánh 4 Loại & Báo Giá Chuẩn ...",
+        "url": "https://hwood.vn",
+        "source_type": "organic",
+        "source_label": "Top 1",
+        "is_hwood": true,
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "vách tivi nano",
+    "bot_id": "bot_04",
+    "bot_name": "Bot 4 (Mobile)",
+    "thoi_gian": "28/11/2026 08:46:14",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "trần nano giật cấp đẹp",
+    "bot_id": "bot_02",
+    "bot_name": "Bot 2",
+    "thoi_gian": "28/11/2026 08:45:05",
+    "ket_qua_hwood": [
+      {
+        "position": 1,
+        "title": "Mẫu trần nhựa nano đẹp, sang trọng, hiện đại 2026",
+        "url": "https://hwood.vn",
+        "source_type": "organic",
+        "source_label": "Top 1",
+        "is_hwood": true,
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "Tấm Nhựa Nano Ốp Vách",
+    "bot_id": "bot_05",
+    "bot_name": "Bot 5 (Mobile)",
+    "thoi_gian": "28/11/2026 08:46:35",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "giá tấm ốp tường nhựa nano",
+    "bot_id": "bot_04",
+    "bot_name": "Bot 4 (Mobile)",
+    "thoi_gian": "28/11/2026 08:47:09",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "giá lam trụ",
+    "bot_id": "bot_03",
+    "bot_name": "Bot 3",
+    "thoi_gian": "28/11/2026 08:45:44",
+    "ket_qua_hwood": [
+      {
+        "position": 1,
+        "title": "Bảng Giá Lam Trụ Gỗ Nhựa Ngoài Trời Mới Nhất 2026",
+        "url": "https://hwood.vn",
+        "source_type": "organic",
+        "source_label": "Top 1",
+        "is_hwood": true,
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "tấm ốp mái hiên asa",
+    "bot_id": "bot_05",
+    "bot_name": "Bot 5 (Mobile)",
+    "thoi_gian": "28/11/2026 08:47:24",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "tấm ốp mái hiên",
+    "bot_id": "bot_01",
+    "bot_name": "Bot 1",
+    "thoi_gian": "28/11/2026 08:46:30",
+    "ket_qua_hwood": [
+      {
+        "position": 1,
+        "title": "Top 5 tấm ốp mái hiên bền đẹp nhất 2026 - Hwood Việt Nam",
+        "url": "https://hwood.vn",
+        "source_type": "organic",
+        "source_label": "Top 1",
+        "is_hwood": true,
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "bảng giá bàn ghế sân vườn",
+    "bot_id": "bot_04",
+    "bot_name": "Bot 4 (Mobile)",
+    "thoi_gian": "28/11/2026 08:48:04",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "trần nano giật cấp",
+    "bot_id": "bot_05",
+    "bot_name": "Bot 5 (Mobile)",
+    "thoi_gian": "28/11/2026 08:48:19",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "mẫu trần nano giật cấp",
+    "bot_id": "bot_04",
+    "bot_name": "Bot 4 (Mobile)",
+    "thoi_gian": "28/11/2026 08:48:56",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "Keo Dán Gỗ Nhựa",
+    "bot_id": "bot_02",
+    "bot_name": "Bot 2",
+    "thoi_gian": "28/11/2026 08:47:20",
+    "ket_qua_hwood": [
+      {
+        "position": 1,
+        "title": "Keo dán gỗ chuyên dùng cho gỗ nhựa composite ngoài trời",
+        "url": "https://hwood.vn",
+        "source_type": "organic",
+        "source_label": "Top 1",
+        "is_hwood": true,
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "bàn polywood giả gỗ",
+    "bot_id": "bot_05",
+    "bot_name": "Bot 5 (Mobile)",
+    "thoi_gian": "28/11/2026 08:49:14",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "Keo Dán Gỗ Nhựa Loại Nào Tốt",
+    "bot_id": "bot_03",
+    "bot_name": "Bot 3",
+    "thoi_gian": "28/11/2026 08:48:09",
+    "ket_qua_hwood": [
+      {
+        "position": 1,
+        "title": "Keo Dán Gỗ Nhựa Loại Nào Tốt? Review 4 Keo 3X-BOND ...",
+        "url": "https://hwood.vn",
+        "source_type": "organic",
+        "source_label": "Top 1",
+        "is_hwood": true,
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "giá lam trụ ngoài trời",
+    "bot_id": "bot_04",
+    "bot_name": "Bot 4 (Mobile)",
+    "thoi_gian": "28/11/2026 08:49:52",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "trần nano trắng giật cấp",
+    "bot_id": "bot_01",
+    "bot_name": "Bot 1",
+    "thoi_gian": "28/11/2026 08:48:50",
+    "ket_qua_hwood": [
+      {
+        "position": 1,
+        "title": "Mẫu Trần Nano Giật Cấp Cho Phòng Khách & Phòng Ngủ",
+        "url": "https://hwood.vn",
+        "source_type": "organic",
+        "source_label": "Top 1",
+        "is_hwood": true,
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "nano giật cấp",
+    "bot_id": "bot_02",
+    "bot_name": "Bot 2",
+    "thoi_gian": "28/11/2026 08:49:59",
+    "ket_qua_hwood": [
+      {
+        "position": 1,
+        "title": "Top 9+ mẫu trần nhựa nano đẹp cho phòng khách 2026",
+        "url": "https://hwood.vn",
+        "source_type": "organic",
+        "source_label": "Top 1",
+        "is_hwood": true,
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "tấm ốp vân đá",
+    "bot_id": "bot_01",
+    "bot_name": "Bot 1",
+    "thoi_gian": "28/11/2026 12:01:50",
+    "ket_qua_hwood": [
+      {
+        "position": 1,
+        "title": "Giá tấm nhựa PVC vân đá 2026: Báo giá chi tiết mới nhất",
+        "url": "https://hwood.vn",
+        "source_type": "organic",
+        "source_label": "Top 1",
+        "is_hwood": true,
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "tấm nhựa vân đá",
+    "bot_id": "bot_04",
+    "bot_name": "Bot 4 (Mobile)",
+    "thoi_gian": "28/11/2026 12:03:09",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "tấm nhựa ốp tường giả đá",
+    "bot_id": "bot_02",
+    "bot_name": "Bot 2",
+    "thoi_gian": "28/11/2026 12:02:16",
+    "ket_qua_hwood": [
+      {
+        "position": 1,
+        "title": "Giá tấm nhựa PVC vân đá 2026: Báo giá chi tiết mới nhất",
+        "url": "https://hwood.vn",
+        "source_type": "organic",
+        "source_label": "Top 1",
+        "is_hwood": true,
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "tấm pvc giả đá",
+    "bot_id": "bot_05",
+    "bot_name": "Bot 5 (Mobile)",
+    "thoi_gian": "28/11/2026 12:03:58",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "nhựa giả đá",
+    "bot_id": "bot_04",
+    "bot_name": "Bot 4 (Mobile)",
+    "thoi_gian": "28/11/2026 12:04:02",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "tấm nhựa pvc giả đá",
+    "bot_id": "bot_03",
+    "bot_name": "Bot 3",
+    "thoi_gian": "28/11/2026 12:02:39",
+    "ket_qua_hwood": [
+      {
+        "position": 1,
+        "title": "Giá tấm nhựa PVC vân đá 2026: Báo giá chi tiết mới nhất",
+        "url": "https://hwood.vn",
+        "source_type": "organic",
+        "source_label": "Top 1",
+        "is_hwood": true,
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "tấm nhựa giả đá",
+    "bot_id": "bot_01",
+    "bot_name": "Bot 1",
+    "thoi_gian": "28/11/2026 12:03:49",
+    "ket_qua_hwood": [
+      {
+        "position": 1,
+        "title": "Giá tấm nhựa PVC vân đá 2026: Báo giá chi tiết mới nhất",
+        "url": "https://hwood.vn",
+        "source_type": "organic",
+        "source_label": "Top 1",
+        "is_hwood": true,
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "tấm pvc tráng gương",
+    "bot_id": "bot_05",
+    "bot_name": "Bot 5 (Mobile)",
+    "thoi_gian": "28/11/2026 12:04:47",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "tấm pvc giả đá vân mây",
+    "bot_id": "bot_04",
+    "bot_name": "Bot 4 (Mobile)",
+    "thoi_gian": "28/11/2026 12:04:52",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "tấm vân đá",
+    "bot_id": "bot_02",
+    "bot_name": "Bot 2",
+    "thoi_gian": "28/11/2026 12:04:16",
+    "ket_qua_hwood": [
+      {
+        "position": 1,
+        "title": "Giá tấm nhựa PVC vân đá 2026: Báo giá chi tiết mới nhất",
+        "url": "https://hwood.vn",
+        "source_type": "organic",
+        "source_label": "Top 1",
+        "is_hwood": true,
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "tấm nhựa pvc vân đá",
+    "bot_id": "bot_05",
+    "bot_name": "Bot 5 (Mobile)",
+    "thoi_gian": "28/11/2026 12:05:36",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "tấm pvc vân đá",
+    "bot_id": "bot_04",
+    "bot_name": "Bot 4 (Mobile)",
+    "thoi_gian": "28/11/2026 12:05:43",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "pvc vân đá",
+    "bot_id": "bot_03",
+    "bot_name": "Bot 3",
+    "thoi_gian": "28/11/2026 12:04:55",
+    "ket_qua_hwood": [
+      {
+        "position": 1,
+        "title": "Giá tấm nhựa PVC vân đá 2026: Báo giá chi tiết mới nhất",
+        "url": "https://hwood.vn",
+        "source_type": "organic",
+        "source_label": "Top 1",
+        "is_hwood": true,
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "tấm giả đá",
+    "bot_id": "bot_05",
+    "bot_name": "Bot 5 (Mobile)",
+    "thoi_gian": "28/11/2026 12:06:26",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "tấm ốp tường giả đá",
+    "bot_id": "bot_04",
+    "bot_name": "Bot 4 (Mobile)",
+    "thoi_gian": "28/11/2026 12:06:33",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "tấm ốp giả đá",
+    "bot_id": "bot_01",
+    "bot_name": "Bot 1",
+    "thoi_gian": "28/11/2026 12:05:34",
+    "ket_qua_hwood": [
+      {
+        "position": 1,
+        "title": "Giá tấm nhựa PVC vân đá 2026: Báo giá chi tiết mới nhất",
+        "url": "https://hwood.vn",
+        "source_type": "organic",
+        "source_label": "Top 1",
+        "is_hwood": true,
+        "trang_google": 2
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "nhựa vân đá",
+    "bot_id": "bot_05",
+    "bot_name": "Bot 5 (Mobile)",
+    "thoi_gian": "28/11/2026 12:07:19",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "pvc giả đá",
+    "bot_id": "bot_02",
+    "bot_name": "Bot 2",
+    "thoi_gian": "28/11/2026 12:06:19",
+    "ket_qua_hwood": [
+      {
+        "position": 1,
+        "title": "Giá tấm nhựa PVC vân đá 2026: Báo giá chi tiết mới nhất",
+        "url": "https://hwood.vn",
+        "source_type": "organic",
+        "source_label": "Top 1",
+        "is_hwood": true,
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "báo giá tấm pvc vân đá",
+    "bot_id": "bot_05",
+    "bot_name": "Bot 5 (Mobile)",
+    "thoi_gian": "28/11/2026 15:42:43",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "tấm pvc vân đá cẩm thạch",
+    "bot_id": "bot_02",
+    "bot_name": "Bot 2",
+    "thoi_gian": "28/11/2026 15:42:40",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "bàn ghế công viên ngoài trời",
+    "bot_id": "bot_01",
+    "bot_name": "Bot 1",
+    "thoi_gian": "28/11/2026 15:42:41",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "sàn gỗ nhựa hồ bơi",
+    "bot_id": "bot_05",
+    "bot_name": "Bot 5 (Mobile)",
+    "thoi_gian": "28/11/2026 15:43:41",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "gỗ nhựa hwood",
+    "bot_id": "bot_04",
+    "bot_name": "Bot 4 (Mobile)",
+    "thoi_gian": "28/11/2026 15:42:41",
+    "ket_qua_hwood": [
+      {
+        "position": 1,
+        "title": "Địa điểm",
+        "url": "https://hwood.vn",
+        "source_type": "organic",
+        "source_label": "Top 1",
+        "is_hwood": true,
+        "trang_google": 1
+      },
+      {
+        "position": 2,
+        "title": "Trang web",
+        "url": "http://hwood.vn",
+        "source_type": "organic",
+        "source_label": "Top 2",
+        "is_hwood": true,
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "cổng gỗ nhựa ngoài trời",
+    "bot_id": "bot_03",
+    "bot_name": "Bot 3",
+    "thoi_gian": "28/11/2026 15:42:41",
+    "ket_qua_hwood": [
+      {
+        "position": 1,
+        "title": "Cổng gỗ nhựa ngoài trời cao cấp | Bền đẹp, chống nước ...",
+        "url": "https://hwood.vn",
+        "source_type": "organic",
+        "source_label": "Top 1",
+        "is_hwood": true,
+        "trang_google": 3
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "báo giá thi công trần nhựa nano",
+    "bot_id": "bot_05",
+    "bot_name": "Bot 5 (Mobile)",
+    "thoi_gian": "28/11/2026 15:44:35",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "tấm ốp ban công ngoài trời",
+    "bot_id": "bot_01",
+    "bot_name": "Bot 1",
+    "thoi_gian": "28/11/2026 15:43:42",
+    "ket_qua_hwood": [
+      {
+        "position": 1,
+        "title": "Chọn tấm ốp trần ban công nào tốt? – So sánh 5 loại hot ...",
+        "url": "https://hwood.vn",
+        "source_type": "organic",
+        "source_label": "Top 1",
+        "is_hwood": true,
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "tấm nhựa ốp tường",
+    "bot_id": "bot_04",
+    "bot_name": "Bot 4 (Mobile)",
+    "thoi_gian": "28/11/2026 15:44:46",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "bàn ghế cafe ngoài trời",
+    "bot_id": "bot_03",
+    "bot_name": "Bot 3",
+    "thoi_gian": "28/11/2026 15:44:54",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "tấm nhựa pvc vân đá tráng gương",
+    "bot_id": "bot_02",
+    "bot_name": "Bot 2",
+    "thoi_gian": "28/11/2026 15:43:43",
+    "ket_qua_hwood": [
+      {
+        "position": 1,
+        "title": "Giá tấm nhựa PVC vân đá 2026: Báo giá chi tiết mới nhất",
+        "url": "https://hwood.vn",
+        "source_type": "organic",
+        "source_label": "Top 1",
+        "is_hwood": true,
+        "trang_google": 3
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "thanh lam hộp gỗ nhựa",
+    "bot_id": "bot_05",
+    "bot_name": "Bot 5 (Mobile)",
+    "thoi_gian": "28/11/2026 15:45:31",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "bàn ăn ngoài trời polywood",
+    "bot_id": "bot_04",
+    "bot_name": "Bot 4 (Mobile)",
+    "thoi_gian": "28/11/2026 15:45:43",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "lam sóng 4 sóng cao",
+    "bot_id": "bot_03",
+    "bot_name": "Bot 3",
+    "thoi_gian": "28/11/2026 15:45:56",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "thanh lam gỗ nhựa ngoài trời",
+    "bot_id": "bot_05",
+    "bot_name": "Bot 5 (Mobile)",
+    "thoi_gian": "28/11/2026 15:46:23",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "lam sóng 3 sóng",
+    "bot_id": "bot_04",
+    "bot_name": "Bot 4 (Mobile)",
+    "thoi_gian": "28/11/2026 15:46:35",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "tấm nhựa ốp tường phòng khách",
+    "bot_id": "bot_01",
+    "bot_name": "Bot 1",
+    "thoi_gian": "28/11/2026 15:45:40",
+    "ket_qua_hwood": [
+      {
+        "position": 1,
+        "title": "Top mẫu tấm nhựa ốp tường đẹp nhất 2026",
+        "url": "https://hwood.vn",
+        "source_type": "organic",
+        "source_label": "Top 1",
+        "is_hwood": true,
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "thanh đa năng gỗ nhựa",
+    "bot_id": "bot_05",
+    "bot_name": "Bot 5 (Mobile)",
+    "thoi_gian": "28/11/2026 15:47:19",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "sàn gỗ nhựa ngoài trời",
+    "bot_id": "bot_02",
+    "bot_name": "Bot 2",
+    "thoi_gian": "28/11/2026 15:46:15",
+    "ket_qua_hwood": [
+      {
+        "position": 1,
+        "title": "Báo giá sàn gỗ nhựa ngoài trời mới nhất 2026",
+        "url": "https://hwood.vn",
+        "source_type": "organic",
+        "source_label": "Top 1",
+        "is_hwood": true,
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "keo dán pvc 3x-bond",
+    "bot_id": "bot_05",
+    "bot_name": "Bot 5 (Mobile)",
+    "thoi_gian": "28/11/2026 15:48:10",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "vách tivi pvc vân đá",
+    "bot_id": "bot_03",
+    "bot_name": "Bot 3",
+    "thoi_gian": "28/11/2026 15:46:53",
+    "ket_qua_hwood": [
+      {
+        "position": 1,
+        "title": "Vách Tivi Vân Đá: Review Chi Tiết 2026",
+        "url": "https://hwood.vn",
+        "source_type": "organic",
+        "source_label": "Top 1",
+        "is_hwood": true,
+        "trang_google": 2
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "quy cách ván sàn gỗ nhựa",
+    "bot_id": "bot_01",
+    "bot_name": "Bot 1",
+    "thoi_gian": "28/11/2026 15:47:33",
+    "ket_qua_hwood": [
+      {
+        "position": 1,
+        "title": "Quy Trình Lắp Đặt Sàn Gỗ Nhựa Ngoài Trời Chi Tiết Từ A-Z",
+        "url": "https://hwood.vn",
+        "source_type": "organic",
+        "source_label": "Top 1",
+        "is_hwood": true,
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "tổng kho gỗ nhựa hwood",
+    "bot_id": "bot_04",
+    "bot_name": "Bot 4 (Mobile)",
+    "thoi_gian": "28/11/2026 15:47:31",
+    "ket_qua_hwood": [
+      {
+        "position": 1,
+        "title": "Địa điểm",
+        "url": "https://hwood.vn",
+        "source_type": "organic",
+        "source_label": "Top 1",
+        "is_hwood": true,
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "báo giá bàn ghế sân vườn",
+    "bot_id": "bot_05",
+    "bot_name": "Bot 5 (Mobile)",
+    "thoi_gian": "28/11/2026 15:49:06",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "vách ngăn lam sóng",
+    "bot_id": "bot_03",
+    "bot_name": "Bot 3",
+    "thoi_gian": "28/11/2026 15:49:07",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "bàn ghế polywood ngoài trời",
+    "bot_id": "bot_02",
+    "bot_name": "Bot 2",
+    "thoi_gian": "28/11/2026 15:48:20",
+    "ket_qua_hwood": [
+      {
+        "position": 1,
+        "title": "Bàn ghế ngoài trời Polywood",
+        "url": "https://hwood.vn/ban-ghe-ngoai-troi/",
+        "source_type": "organic",
+        "source_label": "Top 1",
+        "is_hwood": true,
+        "trang_google": 1
+      },
+      {
+        "position": 2,
+        "title": "Bàn ghế ngoài trời polywood: Giải pháp hoàn hảo cho ...",
+        "url": "https://hwood.vn",
+        "source_type": "organic",
+        "source_label": "Top 2",
+        "is_hwood": true,
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "lam sóng ốp tường",
+    "bot_id": "bot_04",
+    "bot_name": "Bot 4 (Mobile)",
+    "thoi_gian": "28/11/2026 15:49:43",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "bàn ghế ngoài trời chịu nắng mưa",
+    "bot_id": "bot_05",
+    "bot_name": "Bot 5 (Mobile)",
+    "thoi_gian": "28/11/2026 15:49:58",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "lam chắn nắng ngoài trời",
+    "bot_id": "bot_01",
+    "bot_name": "Bot 1",
+    "thoi_gian": "28/11/2026 15:49:34",
+    "ket_qua_hwood": [
+      {
+        "position": 1,
+        "title": "Lam chắn nắng là gì? – Bí quyết tạo không gian xanh mát",
+        "url": "https://hwood.vn",
+        "source_type": "organic",
+        "source_label": "Top 1",
+        "is_hwood": true,
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "vỉ gỗ nhựa ban công",
+    "bot_id": "bot_04",
+    "bot_name": "Bot 4 (Mobile)",
+    "thoi_gian": "28/11/2026 15:50:34",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "hàng rào gỗ nhựa",
+    "bot_id": "bot_05",
+    "bot_name": "Bot 5 (Mobile)",
+    "thoi_gian": "28/11/2026 15:50:54",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "hwood việt nam",
+    "bot_id": "bot_02",
+    "bot_name": "Bot 2",
+    "thoi_gian": "28/11/2026 15:50:18",
+    "ket_qua_hwood": [
+      {
+        "position": 1,
+        "title": "HWOOD VIỆT NAM - Tổng kho gỗ nhựa hàng đầu Việt Nam",
+        "url": "https://hwood.vn",
+        "source_type": "organic",
+        "source_label": "Top 1",
+        "is_hwood": true,
+        "trang_google": 1
+      },
+      {
+        "position": 2,
+        "title": "Trang web",
+        "url": "http://hwood.vn",
+        "source_type": "organic",
+        "source_label": "Top 2",
+        "is_hwood": true,
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "trần nhựa nano giật cấp",
+    "bot_id": "bot_03",
+    "bot_name": "Bot 3",
+    "thoi_gian": "28/11/2026 15:50:10",
+    "ket_qua_hwood": [
+      {
+        "position": 1,
+        "title": "Trần nhựa nano: Giải pháp tối ưu cho ngôi nhà hiện đại",
+        "url": "https://hwood.vn",
+        "source_type": "organic",
+        "source_label": "Top 1",
+        "is_hwood": true,
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "lam sóng ốp trần phòng khách",
+    "bot_id": "bot_04",
+    "bot_name": "Bot 4 (Mobile)",
+    "thoi_gian": "28/11/2026 15:51:28",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "ghế băng công viên",
+    "bot_id": "bot_02",
+    "bot_name": "Bot 2",
+    "thoi_gian": "28/11/2026 15:52:02",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "tấm ốp tường nano phẳng",
+    "bot_id": "bot_04",
+    "bot_name": "Bot 4 (Mobile)",
+    "thoi_gian": "28/11/2026 15:52:23",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "tấm pvc vân đá",
+    "bot_id": "bot_01",
+    "bot_name": "Bot 1",
+    "thoi_gian": "28/11/2026 15:51:20",
+    "ket_qua_hwood": [
+      {
+        "position": 1,
+        "title": "Giá tấm nhựa PVC vân đá 2026: Báo giá chi tiết mới nhất",
+        "url": "https://hwood.vn",
+        "source_type": "organic",
+        "source_label": "Top 1",
+        "is_hwood": true,
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "tấm ốp lam sóng giả gỗ",
+    "bot_id": "bot_04",
+    "bot_name": "Bot 4 (Mobile)",
+    "thoi_gian": "28/11/2026 15:53:17",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "tấm ốp gỗ nhựa ngoài trời",
+    "bot_id": "bot_03",
+    "bot_name": "Bot 3",
+    "thoi_gian": "28/11/2026 15:52:21",
+    "ket_qua_hwood": [
+      {
+        "position": 1,
+        "title": "Tấm ốp ngoài trời HWOOD",
+        "url": "https://hwood.vn/g/",
+        "source_type": "organic",
+        "source_label": "Top 1",
+        "is_hwood": true,
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "độ bền gỗ nhựa ngoài trời",
+    "bot_id": "bot_01",
+    "bot_name": "Bot 1",
+    "thoi_gian": "28/11/2026 15:53:30",
+    "ket_qua_hwood": [
+      {
+        "position": 1,
+        "title": "Gỗ nhựa có bền không? Tuổi thọ thực tế",
+        "url": "https://hwood.vn",
+        "source_type": "organic",
+        "source_label": "Top 1",
+        "is_hwood": true,
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "gỗ nhựa ngoài trời",
+    "bot_id": "bot_02",
+    "bot_name": "Bot 2",
+    "thoi_gian": "28/11/2026 15:53:06",
+    "ket_qua_hwood": [
+      {
+        "position": 1,
+        "title": "Phụ kiện gỗ nhựa ngoài trời HWOOD",
+        "url": "https://hwood.vn/g/",
+        "source_type": "organic",
+        "source_label": "Top 1",
+        "is_hwood": true,
+        "trang_google": 3
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "bàn ghế sân vườn ngoài trời",
+    "bot_id": "bot_05",
+    "bot_name": "Bot 5 (Mobile)",
+    "thoi_gian": "28/11/2026 15:54:36",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "bộ bàn ghế sân vườn cao cấp",
+    "bot_id": "bot_02",
+    "bot_name": "Bot 2",
+    "thoi_gian": "28/11/2026 15:55:17",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "gỗ nhựa phủ asa",
+    "bot_id": "bot_03",
+    "bot_name": "Bot 3",
+    "thoi_gian": "28/11/2026 15:54:17",
+    "ket_qua_hwood": [
+      {
+        "position": 1,
+        "title": "Gỗ nhựa phủ ASA là gì? Đặc điểm và ứng dụng",
+        "url": "https://hwood.vn",
+        "source_type": "organic",
+        "source_label": "Top 1",
+        "is_hwood": true,
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "giàn hoa pergola ngoài trời",
+    "bot_id": "bot_05",
+    "bot_name": "Bot 5 (Mobile)",
+    "thoi_gian": "28/11/2026 15:55:30",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "bàn ghế nhôm đúc ngoài trời",
+    "bot_id": "bot_05",
+    "bot_name": "Bot 5 (Mobile)",
+    "thoi_gian": "28/11/2026 15:56:21",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "báo giá thi công gỗ nhựa ngoài trời",
+    "bot_id": "bot_01",
+    "bot_name": "Bot 1",
+    "thoi_gian": "28/11/2026 15:55:16",
+    "ket_qua_hwood": [
+      {
+        "position": 1,
+        "title": "Báo giá sàn gỗ nhựa ngoài trời mới nhất 2026",
+        "url": "https://hwood.vn",
+        "source_type": "organic",
+        "source_label": "Top 1",
+        "is_hwood": true,
+        "trang_google": 2
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "báo giá thi công tấm nhựa ốp tường",
+    "bot_id": "bot_04",
+    "bot_name": "Bot 4 (Mobile)",
+    "thoi_gian": "28/11/2026 15:57:05",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "báo giá sàn gỗ nhựa ngoài trời",
+    "bot_id": "bot_03",
+    "bot_name": "Bot 3",
+    "thoi_gian": "28/11/2026 15:56:19",
+    "ket_qua_hwood": [
+      {
+        "position": 1,
+        "title": "Báo giá sàn gỗ nhựa ngoài trời mới nhất 2026",
+        "url": "https://hwood.vn",
+        "source_type": "organic",
+        "source_label": "Top 1",
+        "is_hwood": true,
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "tấm ốp nano",
+    "bot_id": "bot_02",
+    "bot_name": "Bot 2",
+    "thoi_gian": "28/11/2026 15:56:16",
+    "ket_qua_hwood": [
+      {
+        "position": 1,
+        "title": "Tấm ốp Nano: Vật liệu hiện đại cho mọi không gian",
+        "url": "https://hwood.vn",
+        "source_type": "organic",
+        "source_label": "Top 1",
+        "is_hwood": true,
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "giá tấm nhựa pvc vân đá",
+    "bot_id": "bot_04",
+    "bot_name": "Bot 4 (Mobile)",
+    "thoi_gian": "28/11/2026 16:20:39",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "tấm ốp vân đá hoa cương",
+    "bot_id": "bot_05",
+    "bot_name": "Bot 5 (Mobile)",
+    "thoi_gian": "28/11/2026 16:20:41",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "tấm ốp vân đá cẩm thạch",
+    "bot_id": "bot_01",
+    "bot_name": "Bot 1",
+    "thoi_gian": "28/11/2026 16:20:35",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "pvc vân đá đối xứng",
+    "bot_id": "bot_02",
+    "bot_name": "Bot 2",
+    "thoi_gian": "28/11/2026 16:20:36",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "tấm pvc vân đá trắng",
+    "bot_id": "bot_05",
+    "bot_name": "Bot 5 (Mobile)",
+    "thoi_gian": "28/11/2026 16:21:30",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "ốp nhựa giả đá phòng khách",
+    "bot_id": "bot_04",
+    "bot_name": "Bot 4 (Mobile)",
+    "thoi_gian": "28/11/2026 16:21:30",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "giá tấm ốp tường pvc",
+    "bot_id": "bot_03",
+    "bot_name": "Bot 3",
+    "thoi_gian": "28/11/2026 16:20:37",
+    "ket_qua_hwood": [
+      {
+        "position": 1,
+        "title": "Giá tấm nhựa PVC vân đá 2026: Báo giá chi tiết mới nhất",
+        "url": "https://hwood.vn",
+        "source_type": "organic",
+        "source_label": "Top 1",
+        "is_hwood": true,
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "vách giả đá",
+    "bot_id": "bot_01",
+    "bot_name": "Bot 1",
+    "thoi_gian": "28/11/2026 16:21:39",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "pvc vân đá vàng",
+    "bot_id": "bot_05",
+    "bot_name": "Bot 5 (Mobile)",
+    "thoi_gian": "28/11/2026 16:22:25",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "tấm ốp 3d vân đá hoa cương",
+    "bot_id": "bot_04",
+    "bot_name": "Bot 4 (Mobile)",
+    "thoi_gian": "28/11/2026 16:22:29",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "vách tivi pvc vân đá",
+    "bot_id": "bot_02",
+    "bot_name": "Bot 2",
+    "thoi_gian": "28/11/2026 16:21:35",
+    "ket_qua_hwood": [
+      {
+        "position": 1,
+        "title": "Vách Tivi Vân Đá: Review Chi Tiết 2026",
+        "url": "https://hwood.vn",
+        "source_type": "organic",
+        "source_label": "Top 1",
+        "is_hwood": true,
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "tấm ốp tường vân đá",
+    "bot_id": "bot_05",
+    "bot_name": "Bot 5 (Mobile)",
+    "thoi_gian": "28/11/2026 16:23:14",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "giá tấm pvc vân đá",
+    "bot_id": "bot_03",
+    "bot_name": "Bot 3",
+    "thoi_gian": "28/11/2026 16:22:34",
+    "ket_qua_hwood": [
+      {
+        "position": 1,
+        "title": "Giá tấm nhựa PVC vân đá 2026: Báo giá chi tiết mới nhất",
+        "url": "https://hwood.vn",
+        "source_type": "organic",
+        "source_label": "Top 1",
+        "is_hwood": true,
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "kích thước tấm pvc vân đá",
+    "bot_id": "bot_01",
+    "bot_name": "Bot 1",
+    "thoi_gian": "28/11/2026 16:22:47",
+    "ket_qua_hwood": [
+      {
+        "position": 1,
+        "title": "Giá tấm nhựa PVC vân đá 2026: Báo giá chi tiết mới nhất",
+        "url": "https://hwood.vn",
+        "source_type": "organic",
+        "source_label": "Top 1",
+        "is_hwood": true,
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "báo giá bàn ghế sân vườn",
+    "bot_id": "bot_02",
+    "bot_name": "Bot 2",
+    "thoi_gian": "30/11/2026 08:44:59",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "hwood việt nam",
+    "bot_id": "bot_01",
+    "bot_name": "Bot 1",
+    "thoi_gian": "30/11/2026 08:44:30",
+    "ket_qua_hwood": [
+      {
+        "position": 1,
+        "title": "HWOOD VIỆT NAM - Tổng kho gỗ nhựa hàng đầu Việt Nam",
+        "url": "https://hwood.vn",
+        "source_type": "organic",
+        "source_label": "Top 1",
+        "is_hwood": true,
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "giàn hoa pergola ngoài trời",
+    "bot_id": "bot_02",
+    "bot_name": "Bot 2",
+    "thoi_gian": "30/11/2026 08:45:57",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "bàn ghế công viên ngoài trời",
+    "bot_id": "bot_01",
+    "bot_name": "Bot 1",
+    "thoi_gian": "30/11/2026 08:46:15",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "ghế băng công viên",
+    "bot_id": "bot_05",
+    "bot_name": "Bot 5 (Mobile)",
+    "thoi_gian": "30/11/2026 08:46:27",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "bàn ăn ngoài trời polywood",
+    "bot_id": "bot_03",
+    "bot_name": "Bot 3",
+    "thoi_gian": "30/11/2026 08:45:29",
+    "ket_qua_hwood": [
+      {
+        "position": 1,
+        "title": "Bàn ghế ngoài trời Polywood",
+        "url": "https://hwood.vn/ban-ghe-ngoai-troi/",
+        "source_type": "organic",
+        "source_label": "Top 1",
+        "is_hwood": true,
+        "trang_google": 1
+      },
+      {
+        "position": 2,
+        "title": "Bàn ghế ngoài trời polywood: Giải pháp hoàn hảo cho ...",
+        "url": "https://hwood.vn",
+        "source_type": "organic",
+        "source_label": "Top 2",
+        "is_hwood": true,
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "bàn ghế cafe ngoài trời",
+    "bot_id": "bot_02",
+    "bot_name": "Bot 2",
+    "thoi_gian": "30/11/2026 08:46:54",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "gỗ nhựa hwood",
+    "bot_id": "bot_04",
+    "bot_name": "Bot 4 (Mobile)",
+    "thoi_gian": "30/11/2026 08:45:41",
+    "ket_qua_hwood": [
+      {
+        "position": 1,
+        "title": "Địa điểm",
+        "url": "https://hwood.vn",
+        "source_type": "organic",
+        "source_label": "Top 1",
+        "is_hwood": true,
+        "trang_google": 1
+      },
+      {
+        "position": 2,
+        "title": "Trang web",
+        "url": "http://hwood.vn",
+        "source_type": "organic",
+        "source_label": "Top 2",
+        "is_hwood": true,
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "bàn ghế nhôm đúc ngoài trời",
+    "bot_id": "bot_05",
+    "bot_name": "Bot 5 (Mobile)",
+    "thoi_gian": "30/11/2026 08:47:18",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "bàn ghế polywood ngoài trời",
+    "bot_id": "bot_02",
+    "bot_name": "Bot 2",
+    "thoi_gian": "30/11/2026 08:47:48",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "báo giá gỗ nhựa hwood 2026",
+    "bot_id": "bot_05",
+    "bot_name": "Bot 5 (Mobile)",
+    "thoi_gian": "30/11/2026 08:48:11",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "bàn ghế ngoài trời chịu nắng mưa",
+    "bot_id": "bot_01",
+    "bot_name": "Bot 1",
+    "thoi_gian": "30/11/2026 08:47:19",
+    "ket_qua_hwood": [
+      {
+        "position": 1,
+        "title": "Bàn ghế ngoài trời Polywood",
+        "url": "https://hwood.vn/ban-ghe-ngoai-troi/",
+        "source_type": "organic",
+        "source_label": "Top 1",
+        "is_hwood": true,
+        "trang_google": 2
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "pergola gỗ nhựa ngoài trời",
+    "bot_id": "bot_02",
+    "bot_name": "Bot 2",
+    "thoi_gian": "30/11/2026 08:48:45",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "bàn ghế sân vườn ngoài trời",
+    "bot_id": "bot_03",
+    "bot_name": "Bot 3",
+    "thoi_gian": "30/11/2026 08:47:32",
+    "ket_qua_hwood": [
+      {
+        "position": 1,
+        "title": "Bàn ghế sân vườn 2026: Hướng dẫn chọn mua tốt nhất",
+        "url": "https://hwood.vn",
+        "source_type": "organic",
+        "source_label": "Top 1",
+        "is_hwood": true,
+        "trang_google": 4
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "tổng kho gỗ nhựa hwood",
+    "bot_id": "bot_04",
+    "bot_name": "Bot 4 (Mobile)",
+    "thoi_gian": "30/11/2026 08:48:02",
+    "ket_qua_hwood": [
+      {
+        "position": 1,
+        "title": "Địa điểm",
+        "url": "https://hwood.vn",
+        "source_type": "organic",
+        "source_label": "Top 1",
+        "is_hwood": true,
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
   }
 ]
