@@ -868,37 +868,39 @@ class BotWorker(threading.Thread):
                 const txt = (c.innerText || '').toLowerCase();
                 const links = Array.from(c.querySelectorAll('a'));
                 let hwoodUrl = '';
+                let homeFallback = '';
                 let clickEl = null;
                 for (const a of links) {
-                    const href = (a.href || a.getAttribute('href') || '').trim();
-                    if (href.toLowerCase().includes('hwood.vn') && !href.includes('google.')) {
-                        hwoodUrl = href.split('?')[0].split('#')[0];
-                        clickEl = a;
-                        break;
-                    }
+                    let href = (a.href || a.getAttribute('href') || '').trim();
                     const m = href.match(/[?&](?:imgrefurl|url|q)=([^&#]+)/i);
                     if (m && m[1]) {
-                        try {
-                            const dec = decodeURIComponent(m[1]);
-                            if (dec.toLowerCase().includes('hwood.vn')) {
-                                hwoodUrl = dec.split('?')[0].split('#')[0];
-                                clickEl = a;
-                                break;
-                            }
-                        } catch(e) {}
+                        try { href = decodeURIComponent(m[1]); } catch(e) {}
+                    }
+                    if (href.toLowerCase().includes('hwood.vn') && !href.includes('google.')) {
+                        const cleanU = href.split('?')[0].split('#')[0].replace(/\/+$/, '');
+                        if (cleanU !== 'https://hwood.vn' && cleanU !== 'http://hwood.vn' && cleanU !== 'https://www.hwood.vn') {
+                            hwoodUrl = cleanU + '/';
+                            clickEl = a;
+                            break;
+                        } else if (!homeFallback) {
+                            homeFallback = cleanU;
+                            clickEl = a;
+                        }
                     }
                 }
+                const finalUrl = hwoodUrl || homeFallback;
                 const isSiteNameHwood = txt.includes('hwood.vn') || txt.includes('hwood việt nam') || txt.includes('hwood viet nam');
-                if (hwoodUrl || isSiteNameHwood) {
+                if (finalUrl || isSiteNameHwood) {
                     const imgEl = c.querySelector('img') || clickEl || c;
-                    if (imgEl && hits.length === 0) {
-                        imgEl.setAttribute('data-bot-img-target', 'true');
+                    if (hits.length === 0) {
+                        c.setAttribute('data-bot-img-card', 'true');
+                        if (imgEl) imgEl.setAttribute('data-bot-img-target', 'true');
                     }
                     const rawTitle = (c.innerText || 'Ảnh HWOOD').trim().split('\n')[0];
                     hits.push({
                         position: pos,
                         title: rawTitle.substring(0, 60),
-                        url: hwoodUrl || 'https://hwood.vn',
+                        url: finalUrl || 'https://hwood.vn',
                         source_type: 'google_images',
                         source_label: `🖼️ Ảnh #${pos}`,
                         trang_google: 1
@@ -945,19 +947,58 @@ class BotWorker(threading.Thread):
             thumb = page.locator("[data-bot-img-target='true']").first
             if thumb.count() > 0:
                 thumb.scroll_into_view_if_needed(timeout=3000)
-                human_sleep(0.8, 1.5)
+                try:
+                    page.evaluate("""(el) => {
+                        const card = el.closest('[data-bot-img-card="true"]') || el;
+                        card.style.outline = '4px solid #ff0055';
+                        card.style.boxShadow = '0 0 18px rgba(255,0,85,0.85)';
+                    }""", thumb.element_handle())
+                except Exception:
+                    pass
+                human_sleep(1.0, 1.8)
                 if self.config.is_mobile:
                     thumb.tap(timeout=3500)
                 else:
                     thumb.click(timeout=3500)
                 self._log("🖼️ Đã bấm mở xem ảnh HWOOD trên Google Images...")
-                human_sleep(2.0, 3.5)
+                human_sleep(2.5, 3.8)
 
-                # Tìm nút Truy cập / Visit trong khung xem trước ảnh
-                visit_btn = page.locator(
-                    "[role='dialog'] a[href*='hwood.vn'], #islsp a[href*='hwood.vn'], #Sva75c a[href*='hwood.vn'], "
-                    "a[href*='hwood.vn']:has-text('Truy cập'), a[href*='hwood.vn']:has-text('Visit')"
-                ).first
+                # Trong khung xem trước ảnh (side panel / dialog), ưu tiên bấm đúng link bài viết chứa ảnh (có slug con) hoặc nút Truy cập
+                try:
+                    page.evaluate("""() => {
+                        const panels = document.querySelectorAll('[role="dialog"], #islsp, #Sva75c, c-wiz[data-p]');
+                        let bestBtn = null;
+                        for (const pnl of panels) {
+                            const links = Array.from(pnl.querySelectorAll('a[href*="hwood.vn"]'));
+                            for (const a of links) {
+                                const txt = (a.innerText || '').toLowerCase();
+                                const href = (a.href || '').split('?')[0].replace(/\\/+$/, '');
+                                const hasSlug = href !== 'https://hwood.vn' && href !== 'http://hwood.vn' && href !== 'https://www.hwood.vn';
+                                if (hasSlug && (txt.includes('truy cập') || txt.includes('visit') || a.querySelector('h1,h2,h3'))) {
+                                    bestBtn = a;
+                                    break;
+                                }
+                                if (hasSlug && !bestBtn) {
+                                    bestBtn = a;
+                                }
+                            }
+                            if (bestBtn) break;
+                        }
+                        if (bestBtn) {
+                            bestBtn.removeAttribute('target');
+                            bestBtn.setAttribute('data-bot-img-visit', 'true');
+                        }
+                    }""")
+                except Exception:
+                    pass
+
+                visit_btn = page.locator("[data-bot-img-visit='true']").first
+                if visit_btn.count() == 0:
+                    visit_btn = page.locator(
+                        "[role='dialog'] a[href*='hwood.vn/'], #islsp a[href*='hwood.vn/'], #Sva75c a[href*='hwood.vn/'], "
+                        "a[href*='hwood.vn']:has-text('Truy cập'), a[href*='hwood.vn']:has-text('Visit')"
+                    ).first
+
                 if visit_btn.count() > 0 and visit_btn.is_visible():
                     try:
                         page.evaluate("(el) => el.removeAttribute('target')", visit_btn.element_handle())
@@ -967,7 +1008,7 @@ class BotWorker(threading.Thread):
                         visit_btn.tap(timeout=3500)
                     else:
                         visit_btn.click(timeout=3500)
-                    self._log("👉 Đã bấm 'Truy cập' từ Google Hình ảnh sang hwood.vn...")
+                    self._log("👉 Đã bấm 'Truy cập' từ Google Hình ảnh sang trang bài viết hwood.vn...")
                     human_sleep(3.0, 5.0)
 
                     for p in page.context.pages:
