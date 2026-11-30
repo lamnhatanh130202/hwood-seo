@@ -979,14 +979,12 @@ class BotWorker(threading.Thread):
                                 pass
                             break
         except Exception as e_img:
-            self._log(f"   ⚠️ Thao tác mở ảnh ({str(e_img)[:50]}), mở trực tiếp URL...")
+            self._log(f"   ⚠️ Không mở được ảnh/nút Truy cập ({str(e_img)[:50]}), bỏ qua chuyển từ khóa khác...")
+            return
 
         if TARGET_DOMAIN not in (active_page.url or "").lower():
-            try:
-                active_page.goto(target_url, timeout=25000, wait_until="domcontentloaded")
-                human_sleep(2.0, 3.0)
-            except Exception:
-                return
+            self._log("⏭️ [Bỏ qua] Không bấm được từ Google Hình ảnh sang hwood.vn, chuyển sang từ khóa khác!")
+            return
 
         # Kiểm tra trang tải thành công và thực hiện đọc + tương tác sâu như bình thường
         try:
@@ -1240,25 +1238,14 @@ class BotWorker(threading.Thread):
                 # ĐÃ Ở TRONG HWOOD (BÀI VIẾT, SẢN PHẨM HOẶC TRANG MỤC TIÊU):
                 # TUYỆT ĐỐI GIỮ NGUYÊN BÀI VIẾT, CẤM GỌI GOTO() HOẶC CHUYỂN HƯỚNG RA TRANG CHỦ!
                 self._log(f"✅ Đang đọc đúng bài viết mục tiêu: {active_page.url[:60]}")
-            elif TARGET_DOMAIN not in curr_url:
-                # Nếu sau 15s vẫn còn kẹt ở Google do click trượt -> mở trực tiếp target_url
-                if TARGET_DOMAIN in target_url.lower():
-                    self._log(f"   ℹ️ Đang vào trực tiếp bài viết HWOOD: {target_url[:60]}")
-                    try:
-                        active_page.goto(target_url, timeout=25000)
-                        active_page.wait_for_load_state("domcontentloaded", timeout=15000)
-                    except Exception:
-                        pass
-                else:
-                    return
+            else:
+                # Không vào được hwood.vn từ cú click Google -> ngắt ngay, không truy cập trực tiếp trang chủ để giữ tính tự nhiên
+                self._log("⏭️ [Bỏ qua] Không bấm được từ Google vào hwood.vn, chuyển sang từ khóa khác!")
+                return
 
         except Exception as e_visit:
-            self._log(f"   ❌ Lỗi mở trang hwood: {str(e_visit)[:80]}")
-            if TARGET_DOMAIN not in (active_page.url or "").lower():
-                try:
-                    active_page.goto(target_url, timeout=30000)
-                except Exception:
-                    pass
+            self._log(f"   ⏭️ Lỗi thao tác click vào hwood ({str(e_visit)[:60]}), chuyển sang từ khóa khác!")
+            return
 
         # 4.5. Kiểm tra trang đã tải nội dung thật chưa (bỏ qua ngay nếu trang trắng/rớt mạng/lỗi Proxy)
         try:
