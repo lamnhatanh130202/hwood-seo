@@ -13,6 +13,18 @@ import traceback
 import ctypes
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+if BASE_DIR not in sys.path:
+    sys.path.insert(0, BASE_DIR)
+
+from modules.app_lifecycle import (
+    write_pid,
+    read_pid,
+    is_pid_alive,
+    is_app_browser_running,
+    stop_entire_app,
+    remove_file_safe,
+)
+
 PORT = 8501
 URL = f"http://localhost:{PORT}"
 LOG_FILE = os.path.join(BASE_DIR, "launcher.log")
@@ -91,6 +103,7 @@ def start_streamlit_server():
         close_fds=True
     )
     log(f"Spawned Streamlit server PID: {proc.pid}")
+    write_pid(BASE_DIR, ".streamlit_server.pid", proc.pid)
     return proc
 
 
@@ -139,8 +152,21 @@ def main():
                 "--app-id=hwood-seo-assistant"
             ]
             # Không dùng cờ DETACHED_PROCESS cho trình duyệt để đảm bảo cửa sổ luôn nổi lên trên cùng (foreground)
-            subprocess.Popen(app_args, close_fds=True)
+            browser_proc = subprocess.Popen(app_args, close_fds=True)
             log("Browser launched.")
+
+            # Chạy watchdog đợi cửa sổ App đóng thì tự động tắt Streamlit + 5 Bot
+            existing_wd = read_pid(BASE_DIR, ".launcher_watchdog.pid")
+            if not (existing_wd and existing_wd != os.getpid() and is_pid_alive(existing_wd)):
+                write_pid(BASE_DIR, ".launcher_watchdog.pid", os.getpid())
+                try:
+                    time.sleep(3.0)
+                    while browser_proc.poll() is None or is_app_browser_running(BASE_DIR):
+                        time.sleep(1.5)
+                    log("App window closed by user -> stopping Streamlit & Bot Farm...")
+                    stop_entire_app(BASE_DIR, close_browser=False)
+                finally:
+                    remove_file_safe(os.path.join(BASE_DIR, ".launcher_watchdog.pid"))
         else:
             log("Opening default browser...")
             import webbrowser
