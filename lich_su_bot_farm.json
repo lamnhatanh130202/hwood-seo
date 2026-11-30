@@ -30810,5 +30810,391 @@
     "thoi_gian": "30/11/2026 10:07:50",
     "ket_qua_hwood": [],
     "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "lam sóng ốp trần phòng khách",
+    "bot_id": "bot_03",
+    "bot_name": "Bot 3",
+    "thoi_gian": "30/11/2026 10:07:56",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "bàn ghế ngoài trời chịu nắng mưa",
+    "bot_id": "bot_01",
+    "bot_name": "Bot 1",
+    "thoi_gian": "30/11/2026 10:08:00",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "ghế băng công viên",
+    "bot_id": "bot_04",
+    "bot_name": "Bot 4 (Mobile)",
+    "thoi_gian": "30/11/2026 10:07:58",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "vỉ gỗ nhựa ban công",
+    "bot_id": "bot_05",
+    "bot_name": "Bot 5 (Mobile)",
+    "thoi_gian": "30/11/2026 10:08:06",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "bộ bàn ghế sân vườn cao cấp",
+    "bot_id": "bot_02",
+    "bot_name": "Bot 2",
+    "thoi_gian": "30/11/2026 10:08:15",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "vách ngăn lam sóng",
+    "bot_id": "bot_03",
+    "bot_name": "Bot 3",
+    "thoi_gian": "30/11/2026 10:08:17",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "thanh lam hộp gỗ nhựa",
+    "bot_id": "bot_01",
+    "bot_name": "Bot 1",
+    "thoi_gian": "30/11/2026 10:08:24",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "keo dán pvc 3x-bond",
+    "bot_id": "bot_04",
+    "bot_name": "Bot 4 (Mobile)",
+    "thoi_gian": "30/11/2026 10:08:26",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "bàn ăn ngoài trời polywood",
+    "bot_id": "bot_05",
+    "bot_name": "Bot 5 (Mobile)",
+    "thoi_gian": "30/11/2026 10:08:31",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "bàn ghế polywood ngoài trời",
+    "bot_id": "bot_03",
+    "bot_name": "Bot 3",
+    "thoi_gian": "30/11/2026 10:08:40",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "báo giá thi công tấm nhựa ốp tường",
+    "bot_id": "bot_02",
+    "bot_name": "Bot 2",
+    "thoi_gian": "30/11/2026 10:08:41",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "tấm pvc vân đá cẩm thạch",
+    "bot_id": "bot_01",
+    "bot_name": "Bot 1",
+    "thoi_gian": "30/11/2026 10:08:49",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "bàn ghế nhôm đúc ngoài trời",
+    "bot_id": "bot_05",
+    "bot_name": "Bot 5 (Mobile)",
+    "thoi_gian": "30/11/2026 10:08:57",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "báo giá tấm pvc vân đá",
+    "bot_id": "bot_04",
+    "bot_name": "Bot 4 (Mobile)",
+    "thoi_gian": "30/11/2026 10:08:53",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "tấm ốp lam sóng giả gỗ",
+    "bot_id": "bot_03",
+    "bot_name": "Bot 3",
+    "thoi_gian": "30/11/2026 10:09:07",
+    "ket_qua_hwood": [],
+    "trang_thai": "loi",
+    "loi": "Page.goto: Target page, context or browser has been closed\nCall log:\n  - navigating to \"https://www.google.com.vn/search?q=t%E1%BA%A5m+%E1%BB%91p+lam+s%C3%B3ng+gi%E1%BA%A3+g%E1%BB%97&udm=2&hl=vi&gl=vn"
+  },
+  {
+    "tu_khoa": "báo giá thi công gỗ nhựa ngoài trời",
+    "bot_id": "bot_02",
+    "bot_name": "Bot 2",
+    "thoi_gian": "30/11/2026 10:09:04",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "hwood việt nam",
+    "bot_id": "bot_05",
+    "bot_name": "Bot 5 (Mobile)",
+    "thoi_gian": "30/11/2026 10:09:11",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "bàn ghế công viên ngoài trời",
+    "bot_id": "bot_01",
+    "bot_name": "Bot 1",
+    "thoi_gian": "30/11/2026 10:09:12",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "quy cách ván sàn gỗ nhựa",
+    "bot_id": "bot_04",
+    "bot_name": "Bot 4 (Mobile)",
+    "thoi_gian": "30/11/2026 10:09:15",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "lam sóng 3 sóng",
+    "bot_id": "bot_02",
+    "bot_name": "Bot 2",
+    "thoi_gian": "30/11/2026 10:09:23",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "báo giá bàn ghế sân vườn",
+    "bot_id": "bot_03",
+    "bot_name": "Bot 3",
+    "thoi_gian": "30/11/2026 10:09:23",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "tấm ốp tường nano phẳng",
+    "bot_id": "bot_05",
+    "bot_name": "Bot 5 (Mobile)",
+    "thoi_gian": "30/11/2026 10:09:28",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "thanh lam gỗ nhựa ngoài trời",
+    "bot_id": "bot_04",
+    "bot_name": "Bot 4 (Mobile)",
+    "thoi_gian": "30/11/2026 10:09:40",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "lam sóng 4 sóng cao",
+    "bot_id": "bot_01",
+    "bot_name": "Bot 1",
+    "thoi_gian": "30/11/2026 10:09:41",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "tấm ốp nano",
+    "bot_id": "bot_04",
+    "bot_name": "Bot 4 (Mobile)",
+    "thoi_gian": "30/11/2026 10:11:34",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "gỗ nhựa hwood",
+    "bot_id": "bot_02",
+    "bot_name": "Bot 2",
+    "thoi_gian": "30/11/2026 10:11:26",
+    "ket_qua_hwood": [
+      {
+        "position": 5,
+        "title": "Báo giá gỗ nhựa ngoài trời mới nhất 2026 - HWOOD VIỆT NAM",
+        "url": "https://hwood.vn",
+        "source_type": "google_images",
+        "source_label": "🖼️ Ảnh #5",
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "quy cách ván sàn gỗ nhựa",
+    "bot_id": "bot_05",
+    "bot_name": "Bot 5 (Mobile)",
+    "thoi_gian": "30/11/2026 10:11:30",
+    "ket_qua_hwood": [
+      {
+        "position": 2,
+        "title": "Tiêu Chuẩn Sàn Gỗ - Khám Phá Yếu Tố Quyết Định Chất Lượng Sà",
+        "url": "https://hwood.vn",
+        "source_type": "google_images",
+        "source_label": "🖼️ Ảnh #2",
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "báo giá tấm pvc vân đá",
+    "bot_id": "bot_04",
+    "bot_name": "Bot 4 (Mobile)",
+    "thoi_gian": "30/11/2026 10:12:04",
+    "ket_qua_hwood": [
+      {
+        "position": 3,
+        "title": "Tấm Nhựa PVC Vân Đá",
+        "url": "https://hwood.vn",
+        "source_type": "google_images",
+        "source_label": "🖼️ Ảnh #3",
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "bàn ghế sân vườn ngoài trời",
+    "bot_id": "bot_01",
+    "bot_name": "Bot 1",
+    "thoi_gian": "30/11/2026 10:11:29",
+    "ket_qua_hwood": [
+      {
+        "position": 5,
+        "title": "Bàn Ghế Sân Vườn Ngoài Trời 2092T – Giải Pháp Gọn Gàng, Đẹp!",
+        "url": "https://hwood.vn",
+        "source_type": "google_images",
+        "source_label": "🖼️ Ảnh #5",
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "tấm ốp lam sóng giả gỗ",
+    "bot_id": "bot_05",
+    "bot_name": "Bot 5 (Mobile)",
+    "thoi_gian": "30/11/2026 10:13:38",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "bàn ghế công viên ngoài trời",
+    "bot_id": "bot_03",
+    "bot_name": "Bot 3",
+    "thoi_gian": "30/11/2026 10:11:33",
+    "ket_qua_hwood": [
+      {
+        "position": 5,
+        "title": "Bộ bàn ghế công viên liền khối composite CPS-LK",
+        "url": "https://hwood.vn",
+        "source_type": "google_images",
+        "source_label": "🖼️ Ảnh #5",
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "tấm ốp gỗ nhựa ngoài trời",
+    "bot_id": "bot_05",
+    "bot_name": "Bot 5 (Mobile)",
+    "thoi_gian": "30/11/2026 10:14:07",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "gỗ nhựa phủ asa",
+    "bot_id": "bot_02",
+    "bot_name": "Bot 2",
+    "thoi_gian": "30/11/2026 10:13:02",
+    "ket_qua_hwood": [
+      {
+        "position": 5,
+        "title": "Gỗ nhựa 2 lớp phủ ASA Kosmos: Tấm ốp nhẹ cho ngoại thất",
+        "url": "https://hwood.vn",
+        "source_type": "google_images",
+        "source_label": "🖼️ Ảnh #5",
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "tấm nhựa ốp tường",
+    "bot_id": "bot_04",
+    "bot_name": "Bot 4 (Mobile)",
+    "thoi_gian": "30/11/2026 10:13:49",
+    "ket_qua_hwood": [
+      {
+        "position": 3,
+        "title": "Tấm Nhựa Giả đá ốp Tường ốp Trần | Mẫu Mới Báo Giá Rẻ Top #1",
+        "url": "https://hwood.vn",
+        "source_type": "google_images",
+        "source_label": "🖼️ Ảnh #3",
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "tấm pvc vân đá",
+    "bot_id": "bot_01",
+    "bot_name": "Bot 1",
+    "thoi_gian": "30/11/2026 10:14:00",
+    "ket_qua_hwood": [
+      {
+        "position": 5,
+        "title": "Tấm ốp nhựa PVC giả đá",
+        "url": "https://hwood.vn",
+        "source_type": "google_images",
+        "source_label": "🖼️ Ảnh #5",
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "vách tivi pvc vân đá",
+    "bot_id": "bot_05",
+    "bot_name": "Bot 5 (Mobile)",
+    "thoi_gian": "30/11/2026 10:14:33",
+    "ket_qua_hwood": [
+      {
+        "position": 2,
+        "title": "Tranh PVC ốp tường - Tranh Vân mây thạch anh | BST04 Tranh P",
+        "url": "https://hwood.vn",
+        "source_type": "google_images",
+        "source_label": "🖼️ Ảnh #2",
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "thanh lam hộp gỗ nhựa",
+    "bot_id": "bot_02",
+    "bot_name": "Bot 2",
+    "thoi_gian": "30/11/2026 10:14:41",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "lam sóng 4 sóng cao",
+    "bot_id": "bot_04",
+    "bot_name": "Bot 4 (Mobile)",
+    "thoi_gian": "30/11/2026 10:15:33",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
   }
 ]
