@@ -323,6 +323,7 @@ class BotWorker(threading.Thread):
         break_minutes: float = 3.0,
         session_state: Optional[Dict] = None,
         session_lock: Optional[threading.Lock] = None,
+        image_mode: bool = False,
     ):
         super().__init__(daemon=True)
         self.config = config
@@ -351,6 +352,7 @@ class BotWorker(threading.Thread):
         self.break_minutes = break_minutes
         self.session_state = session_state
         self.session_lock = session_lock
+        self.image_mode = image_mode
         self.processed = 0
         self.found_count = 0
         self.errors = []
@@ -850,6 +852,171 @@ class BotWorker(threading.Thread):
                 self._write_progress("waiting", f"Giãn nhịp đều (~{int(wait_s)}s)")
                 logged = True
             time.sleep(min(0.5, max(0.1, wait_s)))
+
+    def _scan_google_images(self, page, keyword: str) -> List[Dict]:
+        """Quét tìm ảnh thuộc nguồn hwood.vn trên Google Hình ảnh (udm=2)."""
+        js_img = r"""
+        () => {
+            const hits = [];
+            const cards = Array.from(document.querySelectorAll('div[data-ri], div[data-id], div.eA0Zlc, div.F0uyec, div.isv-r'));
+            let pos = 0;
+            for (const c of cards) {
+                pos += 1;
+                const txt = (c.innerText || '').toLowerCase();
+                const links = Array.from(c.querySelectorAll('a'));
+                let hwoodUrl = '';
+                let clickEl = null;
+                for (const a of links) {
+                    const href = (a.href || a.getAttribute('href') || '').trim();
+                    if (href.toLowerCase().includes('hwood.vn') && !href.includes('google.')) {
+                        hwoodUrl = href.split('?')[0].split('#')[0];
+                        clickEl = a;
+                        break;
+                    }
+                    const m = href.match(/[?&](?:imgrefurl|url|q)=([^&#]+)/i);
+                    if (m && m[1]) {
+                        try {
+                            const dec = decodeURIComponent(m[1]);
+                            if (dec.toLowerCase().includes('hwood.vn')) {
+                                hwoodUrl = dec.split('?')[0].split('#')[0];
+                                clickEl = a;
+                                break;
+                            }
+                        } catch(e) {}
+                    }
+                }
+                if (hwoodUrl || /(?:^|[\s\/.])hwood\.vn\b/i.test(txt)) {
+                    const imgEl = c.querySelector('img') || clickEl || c;
+                    if (imgEl && hits.length === 0) {
+                        imgEl.setAttribute('data-bot-img-target', 'true');
+                    }
+                    hits.push({
+                        position: pos,
+                        title: (c.innerText || 'Ảnh HWOOD').trim().split('\n')[0][:60],
+                        url: hwoodUrl || 'https://hwood.vn',
+                        source_type: 'google_images',
+                        source_label: `🖼️ Ảnh #${pos}`,
+                        trang_google: 1
+                    });
+                }
+            }
+            return hits;
+        }
+        """
+        for step in range(max(3, self.max_pages)):
+            self._write_progress("running", f"Đang tìm ảnh '{TARGET_DOMAIN}' trên Google Hình ảnh (Lần cuộn {step+1})...")
+            try:
+                hits = page.evaluate(js_img)
+                if hits:
+                    return hits
+            except Exception:
+                pass
+            if step < max(3, self.max_pages) - 1:
+                try:
+                    if self.config.is_mobile:
+                        page.evaluate("window.scrollBy({top: 900, behavior: 'smooth'})")
+                    else:
+                        page.mouse.wheel(0, 900)
+                    human_sleep(1.2, 2.0)
+                except Exception:
+                    pass
+        return []
+
+    def _visit_hwood_from_image(self, page, hit: Dict):
+        """Mở ảnh xem trước trên Google Hình ảnh rồi bấm nút 'Truy cập' sang hwood.vn và đọc bài."""
+        if self.max_clicks_session > 0 and self.session_lock is not None and self.session_state is not None:
+            with self.session_lock:
+                if self.session_state.get("clicks", 0) >= self.max_clicks_session:
+                    self._log(f"🛑 [Giới hạn phiên] Đã đạt đủ {self.max_clicks_session} lượt nhấp! Dừng an toàn.")
+                    self.stop_event.set()
+                    return
+        self._wait_for_pacing_slot()
+        if self.stop_event.is_set():
+            return
+
+        target_url = hit.get("url", "https://hwood.vn")
+        active_page = page
+        try:
+            thumb = page.locator("[data-bot-img-target='true']").first
+            if thumb.count() > 0:
+                thumb.scroll_into_view_if_needed(timeout=3000)
+                human_sleep(0.8, 1.5)
+                if self.config.is_mobile:
+                    thumb.tap(timeout=3500)
+                else:
+                    thumb.click(timeout=3500)
+                self._log("🖼️ Đã bấm mở xem ảnh HWOOD trên Google Images...")
+                human_sleep(2.0, 3.5)
+
+                # Tìm nút Truy cập / Visit trong khung xem trước ảnh
+                visit_btn = page.locator(
+                    "[role='dialog'] a[href*='hwood.vn'], #islsp a[href*='hwood.vn'], #Sva75c a[href*='hwood.vn'], "
+                    "a[href*='hwood.vn']:has-text('Truy cập'), a[href*='hwood.vn']:has-text('Visit')"
+                ).first
+                if visit_btn.count() > 0 and visit_btn.is_visible():
+                    try:
+                        page.evaluate("(el) => el.removeAttribute('target')", visit_btn.element_handle())
+                    except Exception:
+                        pass
+                    if self.config.is_mobile:
+                        visit_btn.tap(timeout=3500)
+                    else:
+                        visit_btn.click(timeout=3500)
+                    self._log("👉 Đã bấm 'Truy cập' từ Google Hình ảnh sang hwood.vn...")
+                    human_sleep(3.0, 5.0)
+
+                    for p in page.context.pages:
+                        if TARGET_DOMAIN in (p.url or "").lower():
+                            active_page = p
+                            try:
+                                active_page.bring_to_front()
+                            except Exception:
+                                pass
+                            break
+        except Exception as e_img:
+            self._log(f"   ⚠️ Thao tác mở ảnh ({str(e_img)[:50]}), mở trực tiếp URL...")
+
+        if TARGET_DOMAIN not in (active_page.url or "").lower():
+            try:
+                active_page.goto(target_url, timeout=25000, wait_until="domcontentloaded")
+                human_sleep(2.0, 3.0)
+            except Exception:
+                return
+
+        # Kiểm tra trang tải thành công và thực hiện đọc + tương tác sâu như bình thường
+        try:
+            if TARGET_DOMAIN not in (active_page.url or "").lower():
+                return
+            body_len = len((active_page.locator("body").inner_text(timeout=3000) or "").strip())
+            if body_len < 50:
+                return
+            if self.session_lock is not None and self.session_state is not None:
+                with self.session_lock:
+                    self.session_state["clicks"] = self.session_state.get("clicks", 0) + 1
+            self._log(f"📖 [Từ Google Hình ảnh] Đang đọc bài HWOOD: {active_page.url[:60]}")
+            dwell = random.randint(self.dwell_min, self.dwell_max)
+            elapsed = 0
+            explored_next = False
+            explore_threshold = int(dwell * random.uniform(0.35, 0.45)) if (self.deep_browse and dwell >= 40) else -1
+            while elapsed < dwell and not self.stop_event.is_set():
+                chunk = min(random.randint(4, 7), dwell - elapsed)
+                time.sleep(chunk)
+                elapsed += chunk
+                self._write_progress("dwelling", f"Đọc từ Google Ảnh: {elapsed}/{dwell}s")
+                if random.random() < 0.65:
+                    try:
+                        dy = random.randint(180, 440)
+                        if self.config.is_mobile:
+                            active_page.evaluate(f"window.scrollBy({{top: {dy}, behavior: 'smooth'}})")
+                        else:
+                            active_page.mouse.wheel(0, dy)
+                    except Exception:
+                        pass
+                if self.deep_browse and not explored_next and explore_threshold > 0 and elapsed >= explore_threshold:
+                    explored_next = True
+                    self._deep_browse_explore(active_page)
+        except Exception:
+            pass
 
     def _visit_hwood_page(self, page, result: Dict):
         """Click vào kết quả hwood.vn (AI Overview, Cụm hình ảnh, hay Organic) để tăng traffic chuẩn Google."""
@@ -1437,8 +1604,11 @@ class BotWorker(threading.Thread):
                             except Exception:
                                 browser, context, page = _create_browser_session(proxy)
 
-                            # Bước 1: Mở thẳng trang tìm kiếm của từ khóa (chính xác 100%, không bị kẹt ở ô gõ)
-                            search_url = f"https://www.google.com.vn/search?q={urllib.parse.quote_plus(keyword)}&hl=vi&gl=vn"
+                            # Bước 1: Mở thẳng trang tìm kiếm của từ khóa (Web hoặc Google Hình ảnh udm=2)
+                            if self.image_mode:
+                                search_url = f"https://www.google.com.vn/search?q={urllib.parse.quote_plus(keyword)}&udm=2&hl=vi&gl=vn"
+                            else:
+                                search_url = f"https://www.google.com.vn/search?q={urllib.parse.quote_plus(keyword)}&hl=vi&gl=vn"
                             try:
                                 page.goto(search_url, timeout=30000)
                             except Exception as e_step1:
@@ -1495,88 +1665,101 @@ class BotWorker(threading.Thread):
 
                             # Đảm bảo phần tử kết quả tìm kiếm đã thực sự xuất hiện trên màn hình
                             try:
-                                page.wait_for_selector("#search, #rso, div.g, div.MjjYud, [data-attrid*='overview']", timeout=12000)
+                                page.wait_for_selector("#search, #rso, div.g, div.MjjYud, div.eA0Zlc, div[data-ri], [data-attrid*='overview']", timeout=12000)
                             except Exception:
                                 pass
                             human_sleep(1.0, 1.8)
 
-                            # Bước 2: Quét tìm kiếm trên trang kết quả Google (bắt ngay Top 1, 2, 3)
-                            all_hwood = []
-                            for page_num in range(1, self.max_pages + 1):
-                                self._write_progress("running", f"Đang tìm kiếm '{TARGET_DOMAIN}' trên Google (Trang {page_num})...")
-
-                                # 1. Quét ngay vị trí đầu trang (bắt ngay Top 1, 2, 3, AI Overview, Featured Snippet)
-                                serp = self._extract_serp_results(page)
-                                hwood_hits = self._find_hwood_results(serp)
-
-                                # 2. Nếu chưa thấy ở ngay đầu trang (Top 1, 2, 3):
-                                # Cuộn nhẹ xuống từ từ như người thật để quét tiếp các kết quả bên dưới
-                                if not hwood_hits:
-                                    for _ in range(4):
-                                        page.mouse.wheel(0, random.randint(350, 500))
-                                        human_sleep(0.7, 1.3)
-                                        serp = self._extract_serp_results(page)
-                                        hwood_hits = self._find_hwood_results(serp)
-                                        if hwood_hits:
-                                            break
-
-                                for h in hwood_hits:
-                                    h["trang_google"] = page_num
-                                all_hwood.extend(hwood_hits)
-                                if hwood_hits:
-                                    self._log(f"   ✅ Trang {page_num}: thấy {len(hwood_hits)} kết quả hwood.vn")
-                                    break
-
-                                # Nếu chưa thấy: cuộn thêm hoặc bấm chuyển trang (hỗ trợ cả Desktop #pnnext và Mobile "Xem thêm kết quả")
-                                if page_num < self.max_pages:
-                                    try:
-                                        if self.config.is_mobile:
-                                            page.evaluate("window.scrollBy({top: 900, behavior: 'smooth'})")
-                                        else:
-                                            page.mouse.wheel(0, 800)
-                                        human_sleep(1.0, 1.8)
-                                        next_btn = page.locator(
-                                            "#pnnext, a#pnnext, a[aria-label*='Next'], a[aria-label*='Tiếp'], [jsname='TeSSvd'], "
-                                            "a[aria-label*='Xem thêm'], a[aria-label*='More results'], "
-                                            "button:has-text('Xem thêm kết quả'), a:has-text('Xem thêm kết quả'), "
-                                            "button:has-text('More results'), a:has-text('More results')"
-                                        )
-                                        if next_btn.count() > 0 and next_btn.first.is_visible():
-                                            next_btn.first.scroll_into_view_if_needed(timeout=3000)
-                                            human_sleep(0.8, 1.5)
-                                            if self.config.is_mobile:
-                                                next_btn.first.tap(timeout=5000)
-                                            else:
-                                                next_btn.first.click(timeout=5000)
-                                            human_sleep(2.0, 3.5)
-                                            if not self._handle_captcha_if_needed(page, keyword):
-                                                break
-                                        else:
-                                            # Hỗ trợ giao diện cuộn vô tận của Google (đặc biệt trên Mobile)
-                                            if self.config.is_mobile:
-                                                page.evaluate("window.scrollBy({top: 1200, behavior: 'smooth'})")
-                                            else:
-                                                page.mouse.wheel(0, 1000)
-                                            human_sleep(1.5, 2.5)
-                                    except Exception:
-                                        pass
-
-                            record["ket_qua_hwood"] = all_hwood
-                            if all_hwood:
-                                self.found_count += len(all_hwood)
-                                def _hit_score(item):
-                                    raw_u = item.get("url", "").lower().rstrip("/")
-                                    is_home = raw_u in ["https://hwood.vn", "http://hwood.vn", "https://www.hwood.vn"]
-                                    # Ưu tiên bài viết chi tiết (is_home = 0) trước trang chủ (is_home = 1)
-                                    return (1 if is_home else 0, item.get("position", 999))
-
-                                top_hit = min(all_hwood, key=_hit_score)
-                                self._log(f"🎯 TÌM THẤY {len(all_hwood)} KẾT QUẢ HWOOD! Thứ hạng: TOP {top_hit['position']} ({top_hit['url'][:55]})")
-                                if self.visit_pages:
-                                    self._visit_hwood_page(page, top_hit)
+                            # Bước 2: Quét tìm kiếm (Google Hình ảnh hoặc Google Web)
+                            if self.image_mode:
+                                all_hwood = self._scan_google_images(page, keyword)
+                                record["ket_qua_hwood"] = all_hwood
+                                if all_hwood:
+                                    self.found_count += len(all_hwood)
+                                    top_hit = all_hwood[0]
+                                    self._log(f"🖼️ TÌM THẤY ẢNH HWOOD #{top_hit['position']} trên Google Hình ảnh! ({top_hit['url'][:55]})")
+                                    if self.visit_pages:
+                                        self._visit_hwood_from_image(page, top_hit)
+                                else:
+                                    record["trang_thai"] = "ngoai_top_50"
+                                    self._log(f"⚪ Không thấy ảnh hwood.vn trong Google Hình ảnh cho '{keyword}'")
                             else:
-                                record["trang_thai"] = "ngoai_top_50"
-                                self._log(f"⚪ Không thấy hwood.vn trong Top {self.max_pages*10} cho '{keyword}'")
+                                all_hwood = []
+                                for page_num in range(1, self.max_pages + 1):
+                                    self._write_progress("running", f"Đang tìm kiếm '{TARGET_DOMAIN}' trên Google (Trang {page_num})...")
+
+                                    # 1. Quét ngay vị trí đầu trang (bắt ngay Top 1, 2, 3, AI Overview, Featured Snippet)
+                                    serp = self._extract_serp_results(page)
+                                    hwood_hits = self._find_hwood_results(serp)
+
+                                    # 2. Nếu chưa thấy ở ngay đầu trang (Top 1, 2, 3):
+                                    # Cuộn nhẹ xuống từ từ như người thật để quét tiếp các kết quả bên dưới
+                                    if not hwood_hits:
+                                        for _ in range(4):
+                                            page.mouse.wheel(0, random.randint(350, 500))
+                                            human_sleep(0.7, 1.3)
+                                            serp = self._extract_serp_results(page)
+                                            hwood_hits = self._find_hwood_results(serp)
+                                            if hwood_hits:
+                                                break
+
+                                    for h in hwood_hits:
+                                        h["trang_google"] = page_num
+                                    all_hwood.extend(hwood_hits)
+                                    if hwood_hits:
+                                        self._log(f"   ✅ Trang {page_num}: thấy {len(hwood_hits)} kết quả hwood.vn")
+                                        break
+
+                                    # Nếu chưa thấy: cuộn thêm hoặc bấm chuyển trang (hỗ trợ cả Desktop #pnnext và Mobile "Xem thêm kết quả")
+                                    if page_num < self.max_pages:
+                                        try:
+                                            if self.config.is_mobile:
+                                                page.evaluate("window.scrollBy({top: 900, behavior: 'smooth'})")
+                                            else:
+                                                page.mouse.wheel(0, 800)
+                                            human_sleep(1.0, 1.8)
+                                            next_btn = page.locator(
+                                                "#pnnext, a#pnnext, a[aria-label*='Next'], a[aria-label*='Tiếp'], [jsname='TeSSvd'], "
+                                                "a[aria-label*='Xem thêm'], a[aria-label*='More results'], "
+                                                "button:has-text('Xem thêm kết quả'), a:has-text('Xem thêm kết quả'), "
+                                                "button:has-text('More results'), a:has-text('More results')"
+                                            )
+                                            if next_btn.count() > 0 and next_btn.first.is_visible():
+                                                next_btn.first.scroll_into_view_if_needed(timeout=3000)
+                                                human_sleep(0.8, 1.5)
+                                                if self.config.is_mobile:
+                                                    next_btn.first.tap(timeout=5000)
+                                                else:
+                                                    next_btn.first.click(timeout=5000)
+                                                human_sleep(2.0, 3.5)
+                                                if not self._handle_captcha_if_needed(page, keyword):
+                                                    break
+                                            else:
+                                                # Hỗ trợ giao diện cuộn vô tận của Google (đặc biệt trên Mobile)
+                                                if self.config.is_mobile:
+                                                    page.evaluate("window.scrollBy({top: 1200, behavior: 'smooth'})")
+                                                else:
+                                                    page.mouse.wheel(0, 1000)
+                                                human_sleep(1.5, 2.5)
+                                        except Exception:
+                                            pass
+
+                                record["ket_qua_hwood"] = all_hwood
+                                if all_hwood:
+                                    self.found_count += len(all_hwood)
+                                    def _hit_score(item):
+                                        raw_u = item.get("url", "").lower().rstrip("/")
+                                        is_home = raw_u in ["https://hwood.vn", "http://hwood.vn", "https://www.hwood.vn"]
+                                        # Ưu tiên bài viết chi tiết (is_home = 0) trước trang chủ (is_home = 1)
+                                        return (1 if is_home else 0, item.get("position", 999))
+
+                                    top_hit = min(all_hwood, key=_hit_score)
+                                    self._log(f"🎯 TÌM THẤY {len(all_hwood)} KẾT QUẢ HWOOD! Thứ hạng: TOP {top_hit['position']} ({top_hit['url'][:55]})")
+                                    if self.visit_pages:
+                                        self._visit_hwood_page(page, top_hit)
+                                else:
+                                    record["trang_thai"] = "ngoai_top_50"
+                                    self._log(f"⚪ Không thấy hwood.vn trong Top {self.max_pages*10} cho '{keyword}'")
 
                         except Exception as e:
                             record["trang_thai"] = "loi"
@@ -1658,6 +1841,7 @@ def chay_5_bot(
     max_clicks_session: int = 0,
     break_every: int = 10,
     break_minutes: float = 3.0,
+    image_mode: bool = False,
 ) -> Tuple[List[Dict], List[BotWorker]]:
     """
     Khởi chạy 5 bot song song. Trả về (danh_sach_ket_qua, danh_sach_thread_bot).
@@ -1738,6 +1922,7 @@ def chay_5_bot(
             break_minutes=break_minutes,
             session_state=session_state,
             session_lock=session_lock,
+            image_mode=image_mode,
         )
         bots.append(bot)
 
