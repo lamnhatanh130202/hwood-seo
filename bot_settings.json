@@ -13,5 +13,6 @@
   "break_every": 10,
   "break_minutes": 3.0,
   "click_zalo": false,
-  "headless": false
+  "headless": false,
+  "image_mode": false
 }
