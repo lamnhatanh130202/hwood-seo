@@ -58,6 +58,7 @@ def doc_cai_dat() -> dict:
         "dwell_min": 60,
         "dwell_max": 90,
         "visit_pages": True,
+        "image_mode": False,
         "deep_browse": True,
         "steady_pacing": True,
         "save_profile": True,
@@ -102,6 +103,7 @@ if __name__ == "__main__":
         max_clicks_session=int(settings.get("max_clicks_session", 0)),
         break_every=int(settings.get("break_every", 10)),
         break_minutes=float(settings.get("break_minutes", 3.0)),
+        image_mode=bool(settings.get("image_mode", False)),
     )
 
     for b in bots:
