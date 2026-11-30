@@ -1,47 +1,47 @@
 {
   "_summary": {
-    "total_keywords": 50,
-    "started_at": "10:11:24",
+    "total_keywords": 19,
+    "started_at": "13:41:01",
     "status": "finished"
   },
   "bot_01": {
     "name": "Bot 1",
-    "status": "resting",
-    "detail": "Tạm dừng chờ bot khác giải Captcha...",
-    "processed": 6,
-    "found": 5,
-    "updated_at": "2026-11-30T10:21:36.487933"
+    "status": "done",
+    "detail": "Hoàn thành 3 từ khóa",
+    "processed": 3,
+    "found": 3,
+    "updated_at": "2026-11-30T13:47:02.012087"
   },
   "bot_02": {
     "name": "Bot 2",
-    "status": "resting",
-    "detail": "Tạm dừng chờ bot khác giải Captcha...",
-    "processed": 9,
-    "found": 5,
-    "updated_at": "2026-11-30T10:21:42.995028"
+    "status": "done",
+    "detail": "Hoàn thành 4 từ khóa",
+    "processed": 4,
+    "found": 2,
+    "updated_at": "2026-11-30T13:47:52.563731"
   },
   "bot_03": {
     "name": "Bot 3",
-    "status": "resting",
-    "detail": "Tạm dừng chờ bot khác giải Captcha...",
-    "processed": 7,
-    "found": 4,
-    "updated_at": "2026-11-30T10:21:40.767849"
+    "status": "done",
+    "detail": "Hoàn thành 3 từ khóa",
+    "processed": 3,
+    "found": 3,
+    "updated_at": "2026-11-30T13:48:20.026547"
   },
   "bot_04": {
     "name": "Bot 4 (Mobile)",
-    "status": "resting",
-    "detail": "Nghỉ giải lao 3.0 phút sau 10 từ",
-    "processed": 10,
-    "found": 4,
-    "updated_at": "2026-11-30T10:19:09.981604"
+    "status": "done",
+    "detail": "Hoàn thành 5 từ khóa",
+    "processed": 5,
+    "found": 0,
+    "updated_at": "2026-11-30T13:47:01.949458"
   },
   "bot_05": {
     "name": "Bot 5 (Mobile)",
-    "status": "waiting_captcha",
-    "detail": "⚠️ CẦN GIẢI CAPTCHA trên màn hình cho Bot 5 (Mobile)!",
-    "processed": 14,
-    "found": 2,
-    "updated_at": "2026-11-30T10:20:58.753846"
+    "status": "done",
+    "detail": "Hoàn thành 4 từ khóa",
+    "processed": 4,
+    "found": 0,
+    "updated_at": "2026-11-30T13:47:01.940090"
   }
 }
