@@ -1,47 +1,47 @@
 {
   "_summary": {
-    "total_keywords": 15,
-    "started_at": "08:44:27",
-    "status": "finished"
+    "total_keywords": 50,
+    "started_at": "10:05:48",
+    "status": "running"
   },
   "bot_01": {
     "name": "Bot 1",
-    "status": "done",
-    "detail": "Hoàn thành 3 từ khóa",
-    "processed": 3,
-    "found": 2,
-    "updated_at": "2026-11-30T08:49:13.946070"
+    "status": "resting",
+    "detail": "Nghỉ an toàn 12.2s trước từ tiếp theo",
+    "processed": 5,
+    "found": 0,
+    "updated_at": "2026-11-30T10:07:48.442478"
   },
   "bot_02": {
     "name": "Bot 2",
-    "status": "done",
-    "detail": "Hoàn thành 5 từ khóa",
-    "processed": 5,
+    "status": "running",
+    "detail": "Đang tìm ảnh 'hwood.vn' trên Google Hình ảnh (Lần cuộn 4)...",
+    "processed": 6,
     "found": 0,
-    "updated_at": "2026-11-30T08:49:33.011326"
+    "updated_at": "2026-11-30T10:07:59.306021"
   },
   "bot_03": {
     "name": "Bot 3",
-    "status": "done",
-    "detail": "Hoàn thành 2 từ khóa",
-    "processed": 2,
-    "found": 3,
-    "updated_at": "2026-11-30T08:49:38.363427"
+    "status": "running",
+    "detail": "Đang tra: lam sóng ốp trần phòng khách",
+    "processed": 6,
+    "found": 0,
+    "updated_at": "2026-11-30T10:07:56.104362"
   },
   "bot_04": {
     "name": "Bot 4 (Mobile)",
-    "status": "done",
-    "detail": "Hoàn thành 2 từ khóa",
-    "processed": 2,
-    "found": 3,
-    "updated_at": "2026-11-30T08:50:40.322478"
+    "status": "running",
+    "detail": "Đang tra: ghế băng công viên",
+    "processed": 6,
+    "found": 0,
+    "updated_at": "2026-11-30T10:07:58.954162"
   },
   "bot_05": {
     "name": "Bot 5 (Mobile)",
-    "status": "done",
-    "detail": "Hoàn thành 3 từ khóa",
-    "processed": 3,
+    "status": "resting",
+    "detail": "Nghỉ an toàn 11.6s trước từ tiếp theo",
+    "processed": 5,
     "found": 0,
-    "updated_at": "2026-11-30T08:48:55.080380"
+    "updated_at": "2026-11-30T10:07:55.014972"
   }
 }
