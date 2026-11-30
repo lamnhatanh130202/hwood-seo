@@ -1,47 +1,47 @@
 {
   "_summary": {
-    "total_keywords": 18,
-    "started_at": "14:53:32",
-    "status": "running"
+    "total_keywords": 15,
+    "started_at": "08:44:27",
+    "status": "finished"
   },
   "bot_01": {
     "name": "Bot 1",
     "status": "done",
     "detail": "Hoàn thành 3 từ khóa",
     "processed": 3,
-    "found": 3,
-    "updated_at": "2026-11-27T15:00:41.531624"
+    "found": 2,
+    "updated_at": "2026-11-30T08:49:13.946070"
   },
   "bot_02": {
     "name": "Bot 2",
     "status": "done",
-    "detail": "Hoàn thành 3 từ khóa",
-    "processed": 3,
-    "found": 2,
-    "updated_at": "2026-11-27T14:58:59.581461"
+    "detail": "Hoàn thành 5 từ khóa",
+    "processed": 5,
+    "found": 0,
+    "updated_at": "2026-11-30T08:49:33.011326"
   },
   "bot_03": {
     "name": "Bot 3",
     "status": "done",
-    "detail": "Hoàn thành 3 từ khóa",
-    "processed": 3,
-    "found": 2,
-    "updated_at": "2026-11-27T14:59:55.065716"
+    "detail": "Hoàn thành 2 từ khóa",
+    "processed": 2,
+    "found": 3,
+    "updated_at": "2026-11-30T08:49:38.363427"
   },
   "bot_04": {
     "name": "Bot 4 (Mobile)",
     "status": "done",
-    "detail": "Hoàn thành 5 từ khóa",
-    "processed": 5,
-    "found": 0,
-    "updated_at": "2026-11-27T14:59:15.465838"
+    "detail": "Hoàn thành 2 từ khóa",
+    "processed": 2,
+    "found": 3,
+    "updated_at": "2026-11-30T08:50:40.322478"
   },
   "bot_05": {
     "name": "Bot 5 (Mobile)",
-    "status": "dwelling",
-    "detail": "Đang xem sản phẩm liên quan: 37/67s (cuộn chuột)",
-    "processed": 4,
-    "found": 65,
-    "updated_at": "2026-11-27T15:00:40.562387"
+    "status": "done",
+    "detail": "Hoàn thành 3 từ khóa",
+    "processed": 3,
+    "found": 0,
+    "updated_at": "2026-11-30T08:48:55.080380"
   }
 }
