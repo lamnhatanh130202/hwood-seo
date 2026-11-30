@@ -31196,5 +31196,332 @@
     "thoi_gian": "30/11/2026 10:15:33",
     "ket_qua_hwood": [],
     "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "tấm pvc vân đá cẩm thạch",
+    "bot_id": "bot_05",
+    "bot_name": "Bot 5 (Mobile)",
+    "thoi_gian": "30/11/2026 10:16:13",
+    "ket_qua_hwood": [],
+    "trang_thai": "bi_chan_captcha"
+  },
+  {
+    "tu_khoa": "bàn ăn ngoài trời polywood",
+    "bot_id": "bot_02",
+    "bot_name": "Bot 2",
+    "thoi_gian": "30/11/2026 10:16:17",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "tấm nhựa ốp tường phòng khách",
+    "bot_id": "bot_03",
+    "bot_name": "Bot 3",
+    "thoi_gian": "30/11/2026 10:14:31",
+    "ket_qua_hwood": [
+      {
+        "position": 5,
+        "title": "Tấm ốp nhựa pvc vân đá - Thế giới nhà đẹp 3D",
+        "url": "https://hwood.vn",
+        "source_type": "google_images",
+        "source_label": "🖼️ Ảnh #5",
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "cổng gỗ nhựa ngoài trời",
+    "bot_id": "bot_04",
+    "bot_name": "Bot 4 (Mobile)",
+    "thoi_gian": "30/11/2026 10:16:17",
+    "ket_qua_hwood": [
+      {
+        "position": 2,
+        "title": "Mẫu cửa 4 cánh cổng ốp gỗ nhựa cao cấp có ASA chống tia UV",
+        "url": "https://hwood.vn",
+        "source_type": "google_images",
+        "source_label": "🖼️ Ảnh #2",
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "lam sóng ốp trần phòng khách",
+    "bot_id": "bot_05",
+    "bot_name": "Bot 5 (Mobile)",
+    "thoi_gian": "30/11/2026 10:16:43",
+    "ket_qua_hwood": [],
+    "trang_thai": "loi",
+    "loi": "Browser.new_context: Error setting storage state:\nnet::ERR_ABORTED; maybe frame was detached?\nCall log:\n  - navigating to \"https://www.google.com.vn\", waiting until \"load\"\n"
+  },
+  {
+    "tu_khoa": "lam sóng 3 sóng",
+    "bot_id": "bot_02",
+    "bot_name": "Bot 2",
+    "thoi_gian": "30/11/2026 10:16:46",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "tấm ốp tường nano phẳng",
+    "bot_id": "bot_04",
+    "bot_name": "Bot 4 (Mobile)",
+    "thoi_gian": "30/11/2026 10:16:53",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "báo giá thi công gỗ nhựa ngoài trời",
+    "bot_id": "bot_05",
+    "bot_name": "Bot 5 (Mobile)",
+    "thoi_gian": "30/11/2026 10:16:56",
+    "ket_qua_hwood": [],
+    "trang_thai": "bi_chan_captcha"
+  },
+  {
+    "tu_khoa": "bàn ghế nhôm đúc ngoài trời",
+    "bot_id": "bot_04",
+    "bot_name": "Bot 4 (Mobile)",
+    "thoi_gian": "30/11/2026 10:17:16",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "hwood việt nam",
+    "bot_id": "bot_01",
+    "bot_name": "Bot 1",
+    "thoi_gian": "30/11/2026 10:15:52",
+    "ket_qua_hwood": [
+      {
+        "position": 5,
+        "title": "HWOOD VIỆT NAM - Tổng kho gỗ nhựa hàng đầu Việt Nam",
+        "url": "https://hwood.vn",
+        "source_type": "google_images",
+        "source_label": "🖼️ Ảnh #5",
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "bàn ghế polywood ngoài trời",
+    "bot_id": "bot_02",
+    "bot_name": "Bot 2",
+    "thoi_gian": "30/11/2026 10:17:02",
+    "ket_qua_hwood": [
+      {
+        "position": 5,
+        "title": "Bộ bàn ghế ngoài trời polywood khung nhôm- Mã: T1901-4×2801",
+        "url": "https://hwood.vn",
+        "source_type": "google_images",
+        "source_label": "🖼️ Ảnh #5",
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "báo giá thi công tấm nhựa ốp tường",
+    "bot_id": "bot_05",
+    "bot_name": "Bot 5 (Mobile)",
+    "thoi_gian": "30/11/2026 10:17:46",
+    "ket_qua_hwood": [],
+    "trang_thai": "bi_chan_captcha"
+  },
+  {
+    "tu_khoa": "giàn hoa pergola ngoài trời",
+    "bot_id": "bot_04",
+    "bot_name": "Bot 4 (Mobile)",
+    "thoi_gian": "30/11/2026 10:17:49",
+    "ket_qua_hwood": [
+      {
+        "position": 3,
+        "title": "Giàn Hoa Leo Pergola Ngoài Trời - Gỗ Nhựa Thăng Long",
+        "url": "https://hwood.vn",
+        "source_type": "google_images",
+        "source_label": "🖼️ Ảnh #3",
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "keo dán pvc 3x-bond",
+    "bot_id": "bot_05",
+    "bot_name": "Bot 5 (Mobile)",
+    "thoi_gian": "30/11/2026 10:18:16",
+    "ket_qua_hwood": [],
+    "trang_thai": "bi_chan_captcha"
+  },
+  {
+    "tu_khoa": "gỗ nhựa ngoài trời",
+    "bot_id": "bot_04",
+    "bot_name": "Bot 4 (Mobile)",
+    "thoi_gian": "30/11/2026 10:18:45",
+    "ket_qua_hwood": [],
+    "trang_thai": "loi",
+    "loi": "Page.goto: Target page, context or browser has been closed\nCall log:\n  - navigating to \"https://www.google.com.vn/search?q=g%E1%BB%97+nh%E1%BB%B1a+ngo%C3%A0i+tr%E1%BB%9Di&udm=2&hl=vi&gl=vn\", waiting u"
+  },
+  {
+    "tu_khoa": "báo giá sàn gỗ nhựa ngoài trời",
+    "bot_id": "bot_03",
+    "bot_name": "Bot 3",
+    "thoi_gian": "30/11/2026 10:16:49",
+    "ket_qua_hwood": [
+      {
+        "position": 5,
+        "title": "Báo Giá Sàn Gỗ Nhựa Ngoài Trời 2026: Giá Vật Tư & Thi Công",
+        "url": "https://hwood.vn",
+        "source_type": "google_images",
+        "source_label": "🖼️ Ảnh #5",
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "tấm nhựa pvc vân đá tráng gương",
+    "bot_id": "bot_04",
+    "bot_name": "Bot 4 (Mobile)",
+    "thoi_gian": "30/11/2026 10:19:01",
+    "ket_qua_hwood": [],
+    "trang_thai": "loi",
+    "loi": "Page.goto: net::ERR_ABORTED; maybe frame was detached?\nCall log:\n  - navigating to \"https://www.google.com.vn/search?q=t%E1%BA%A5m+nh%E1%BB%B1a+pvc+v%C3%A2n+%C4%91%C3%A1+tr%C3%A1ng+g%C6%B0%C6%A1ng&udm"
+  },
+  {
+    "tu_khoa": "vỉ gỗ nhựa ban công",
+    "bot_id": "bot_05",
+    "bot_name": "Bot 5 (Mobile)",
+    "thoi_gian": "30/11/2026 10:18:54",
+    "ket_qua_hwood": [],
+    "trang_thai": "bi_chan_captcha"
+  },
+  {
+    "tu_khoa": "lam chắn nắng ngoài trời",
+    "bot_id": "bot_02",
+    "bot_name": "Bot 2",
+    "thoi_gian": "30/11/2026 10:17:49",
+    "ket_qua_hwood": [
+      {
+        "position": 5,
+        "title": "Báo giá lam chắn nắng gỗ nhựa ngoài trời giá rẻ mới nhất 202",
+        "url": "https://hwood.vn",
+        "source_type": "google_images",
+        "source_label": "🖼️ Ảnh #5",
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "trần nhựa nano giật cấp",
+    "bot_id": "bot_03",
+    "bot_name": "Bot 3",
+    "thoi_gian": "30/11/2026 10:19:05",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "lam sóng ốp tường",
+    "bot_id": "bot_05",
+    "bot_name": "Bot 5 (Mobile)",
+    "thoi_gian": "30/11/2026 10:19:20",
+    "ket_qua_hwood": [],
+    "trang_thai": "loi",
+    "loi": "Page.goto: Target page, context or browser has been closed\nCall log:\n  - navigating to \"https://www.google.com.vn/search?q=lam+s%C3%B3ng+%E1%BB%91p+t%C6%B0%E1%BB%9Dng&udm=2&hl=vi&gl=vn\", waiting until"
+  },
+  {
+    "tu_khoa": "thanh lam gỗ nhựa ngoài trời",
+    "bot_id": "bot_01",
+    "bot_name": "Bot 1",
+    "thoi_gian": "30/11/2026 10:17:44",
+    "ket_qua_hwood": [
+      {
+        "position": 5,
+        "title": "Thanh lam hộp gỗ nhựa 30x60x2400mm – lam trang trí ngoài trờ",
+        "url": "https://hwood.vn",
+        "source_type": "google_images",
+        "source_label": "🖼️ Ảnh #5",
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "sàn gỗ nhựa hồ bơi",
+    "bot_id": "bot_03",
+    "bot_name": "Bot 3",
+    "thoi_gian": "30/11/2026 10:19:30",
+    "ket_qua_hwood": [],
+    "trang_thai": "ngoai_top_50"
+  },
+  {
+    "tu_khoa": "tổng kho gỗ nhựa hwood",
+    "bot_id": "bot_05",
+    "bot_name": "Bot 5 (Mobile)",
+    "thoi_gian": "30/11/2026 10:19:33",
+    "ket_qua_hwood": [],
+    "trang_thai": "bi_chan_captcha"
+  },
+  {
+    "tu_khoa": "vách ngăn lam sóng",
+    "bot_id": "bot_05",
+    "bot_name": "Bot 5 (Mobile)",
+    "thoi_gian": "30/11/2026 10:19:53",
+    "ket_qua_hwood": [],
+    "trang_thai": "bi_chan_captcha"
+  },
+  {
+    "tu_khoa": "hàng rào gỗ nhựa",
+    "bot_id": "bot_01",
+    "bot_name": "Bot 1",
+    "thoi_gian": "30/11/2026 10:19:42",
+    "ket_qua_hwood": [
+      {
+        "position": 5,
+        "title": "Hàng rào gỗ nhựa ngoài trời - giá hoàn thiện (khu vực Bắc Bộ",
+        "url": "https://hwood.vn",
+        "source_type": "google_images",
+        "source_label": "🖼️ Ảnh #5",
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "thanh đa năng gỗ nhựa",
+    "bot_id": "bot_03",
+    "bot_name": "Bot 3",
+    "thoi_gian": "30/11/2026 10:19:50",
+    "ket_qua_hwood": [
+      {
+        "position": 5,
+        "title": "Thanh Đa Năng SD142x10 Giá Rẻ - HTH SÀI GÒN",
+        "url": "https://hwood.vn",
+        "source_type": "google_images",
+        "source_label": "🖼️ Ảnh #5",
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
+  },
+  {
+    "tu_khoa": "độ bền gỗ nhựa ngoài trời",
+    "bot_id": "bot_02",
+    "bot_name": "Bot 2",
+    "thoi_gian": "30/11/2026 10:19:31",
+    "ket_qua_hwood": [
+      {
+        "position": 5,
+        "title": "Gỗ nhựa ngoài trời: 3 dòng WPC, ứng dụng và giá 2026",
+        "url": "https://hwood.vn",
+        "source_type": "google_images",
+        "source_label": "🖼️ Ảnh #5",
+        "trang_google": 1
+      }
+    ],
+    "trang_thai": "ok"
   }
 ]
