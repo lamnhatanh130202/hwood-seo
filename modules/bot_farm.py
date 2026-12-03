@@ -435,10 +435,22 @@ class BotWorker(threading.Thread):
                 }
             }
 
+            // Hàm kiểm tra phần tử có thực sự hiển thị trên màn hình (tránh bắt nhầm thẻ ẩn trên Mobile SERP)
+            function isVisibleEl(el) {
+                if (!el) return false;
+                const style = window.getComputedStyle(el);
+                if (!style || style.display === 'none' || style.visibility === 'hidden' || style.opacity === '0') return false;
+                const rects = el.getClientRects();
+                if (!rects || rects.length === 0) return false;
+                const r = el.getBoundingClientRect();
+                return r.width > 5 && r.height > 5;
+            }
+
             // Quét tất cả các khối kết quả xuất hiện trên trang (hỗ trợ cả Desktop & Mobile Google SERP), lọc sạch để tránh trùng lặp giữa card cha và con
-            const rawCards = Array.from(document.querySelectorAll('[data-attrid*="overview"], [aria-label*="AI"], .c2xzTb, .xpdopen, div.MjjYud, div.g, div.tF2Cxc, div.mnr-c, div.xpd, div.ezO2md'));
+            const rawCards = Array.from(document.querySelectorAll('[data-attrid*="overview"], [aria-label*="AI"], .c2xzTb, .xpdopen, div.MjjYud, div.g, div.tF2Cxc, div.mnr-c, div.xpd, div.ezO2md, div.Gx5Zad, div.Ww4FFb, div.vt6azd, div.N54PNb'));
             const cards = [];
             rawCards.forEach(c => {
+                if (!isVisibleEl(c)) return;
                 if (cards.some(other => other.contains(c))) return;
                 cards.push(c);
             });
@@ -453,7 +465,7 @@ class BotWorker(threading.Thread):
                 if (cardTextRaw.startsWith('Bạn nói:') || cardTextRaw.includes('Tìm kiếm có liên quan')) return;
                 if (/^(Được tài trợ|Sponsored|Quảng cáo)\b/i.test(cardTextRaw)) return;
 
-                const links = Array.from(card.querySelectorAll('a'));
+                const links = Array.from(card.querySelectorAll('a')).filter(a => isVisibleEl(a));
                 if (links.length === 0) return;
 
                 const citeEl = card.querySelector('cite');
@@ -592,14 +604,15 @@ class BotWorker(threading.Thread):
                 if (bestIsHwood && bestUrl) {
                     card.setAttribute('data-bot-hwood-card', 'true');
                     if (bestLink) {
-                        bestLink.setAttribute('data-bot-hwood-target', 'true');
-                        bestLink.setAttribute('data-bot-url', bestUrl);
+                        const actualA = bestLink.tagName === 'A' ? bestLink : (bestLink.closest('a') || bestLink.querySelector('a') || bestLink);
+                        actualA.setAttribute('data-bot-hwood-target', 'true');
+                        actualA.setAttribute('data-bot-url', bestUrl);
                     }
-                    if (heading) {
+                    if (heading && isVisibleEl(heading)) {
                         heading.setAttribute('data-bot-hwood-target', 'true');
                         heading.setAttribute('data-bot-url', bestUrl);
                         const headingParentA = heading.closest('a');
-                        if (headingParentA) {
+                        if (headingParentA && isVisibleEl(headingParentA)) {
                             headingParentA.setAttribute('data-bot-hwood-target', 'true');
                             headingParentA.setAttribute('data-bot-url', bestUrl);
                         }
@@ -1105,16 +1118,17 @@ class BotWorker(threading.Thread):
             except Exception:
                 pass
 
-            # 2. Tìm phần tử HWOOD trên DOM theo độ ưu tiên tuyệt đối:
+            # 2. Tìm phần tử HWOOD hiển thị thật trên DOM theo độ ưu tiên tuyệt đối:
             target_locator = None
             candidate_selectors = []
 
-            # Ưu tiên số 1: Tìm chính xác phần tử có slug hoặc data-bot-url của bài viết
+            # Ưu tiên số 1: Tìm chính xác phần tử có slug hoặc data-bot-url của bài viết (ưu tiên thẻ <a> trước)
             if slug:
                 candidate_selectors.extend([
                     f"a[data-bot-url*='{slug}']",
-                    f"h3[data-bot-url*='{slug}']",
                     f"a[href*='{slug}']:has(h3)",
+                    f"a[href*='{slug}']:has([role='heading'])",
+                    f"h3[data-bot-url*='{slug}']",
                     f"h3:has(a[href*='{slug}'])",
                     f"div.MjjYud:has(a[href*='{slug}']) h3",
                     f"div.g:has(a[href*='{slug}']) h3",
@@ -1125,6 +1139,7 @@ class BotWorker(threading.Thread):
                     "a[data-bot-url='https://hwood.vn']",
                     "h3[data-bot-url='https://hwood.vn']",
                     "a:has(h3)[href*='hwood.vn']",
+                    "a:has([role='heading'])[href*='hwood.vn']",
                     "div.MjjYud:has-text('hwood.vn') a:has(h3)",
                     "div.g:has-text('hwood.vn') a:has(h3)",
                 ])
@@ -1133,26 +1148,75 @@ class BotWorker(threading.Thread):
             candidate_selectors.extend([
                 f"a[data-bot-url='{target_url}']",
                 f"a[href*='{clean_target}']",
+                "a[data-bot-hwood-target='true']",
                 "[data-bot-hwood-target='true']:has(h3)",
                 "h3[data-bot-hwood-target='true']",
                 "[data-bot-hwood-target='true']",
+                "[data-bot-hwood-card='true'] a[href*='hwood.vn']",
+                "[data-bot-hwood-card='true'] a",
             ])
 
             for sel in candidate_selectors:
                 try:
-                    loc = page.locator(sel).first
-                    if loc.count() > 0:
-                        target_locator = loc
+                    locs = page.locator(sel)
+                    cnt = min(locs.count(), 5)
+                    for idx in range(cnt):
+                        cand = locs.nth(idx)
+                        if cand.is_visible():
+                            box = cand.bounding_box()
+                            if box and box.get("width", 0) > 5 and box.get("height", 0) > 5:
+                                target_locator = cand
+                                break
+                    if target_locator is not None:
                         break
                 except Exception:
                     continue
+
+            # Fallback cho Mobile SERP nếu Google tự re-render DOM sau khi chờ pacing
+            if target_locator is None:
+                try:
+                    found_live = page.evaluate("""(slugArg) => {
+                        const isVis = (el) => {
+                            if (!el) return false;
+                            const st = window.getComputedStyle(el);
+                            if (!st || st.display === 'none' || st.visibility === 'hidden' || st.opacity === '0') return false;
+                            const r = el.getBoundingClientRect();
+                            return r.width > 5 && r.height > 5;
+                        };
+                        const allA = Array.from(document.querySelectorAll('a[href*="hwood.vn"], [data-bot-hwood-card="true"] a'));
+                        let best = null;
+                        for (const a of allA) {
+                            if (!isVis(a)) continue;
+                            if (a.closest('#tads, #bottomads, [data-text-ad], [aria-label="Ads"]')) continue;
+                            const href = (a.href || a.getAttribute('href') || '').toLowerCase();
+                            if (slugArg && href.includes(slugArg.toLowerCase())) {
+                                best = a;
+                                break;
+                            }
+                            if (!best && href.includes('hwood.vn')) best = a;
+                        }
+                        if (best) {
+                            best.setAttribute('data-bot-hwood-live', 'true');
+                            return true;
+                        }
+                        return false;
+                    }""", slug)
+                    if found_live:
+                        live_loc = page.locator("a[data-bot-hwood-live='true']").first
+                        if live_loc.count() > 0:
+                            target_locator = live_loc
+                except Exception:
+                    pass
 
             clicked = False
 
             # 3. Nếu tìm thấy phần tử trên màn hình: Cuộn mượt tới, Highlight nổi bật rồi Click
             if target_locator is not None:
                 try:
-                    target_locator.scroll_into_view_if_needed(timeout=2500)
+                    try:
+                        target_locator.scroll_into_view_if_needed(timeout=2500)
+                    except Exception:
+                        pass
 
                     # Tự động đọc URL thực tế từ thẻ liên kết chuẩn bị click để tránh bị kẹt ở trang chủ
                     try:
@@ -1186,47 +1250,59 @@ class BotWorker(threading.Thread):
                     try:
                         page.evaluate("""(el) => {
                             if (!el) return;
-                            el.scrollIntoView({behavior: 'smooth', block: 'center'});
+                            el.scrollIntoView({behavior: 'instant', block: 'center'});
                             el.style.outline = '4px solid #ff0055';
                             el.style.backgroundColor = '#fff3cd';
                             el.style.boxShadow = '0 0 20px rgba(255, 0, 85, 0.9)';
-                            el.style.transition = 'all 0.5s ease';
+                            el.style.transition = 'all 0.3s ease';
                         }""", target_locator.element_handle())
                     except Exception:
                         pass
 
                     self._log(f"🎯 Đã khóa vị trí bài viết HWOOD ({source_label}), chuẩn bị click vào trang...")
-                    human_sleep(1.2, 2.0)
+                    human_sleep(1.0, 1.8)
 
-                    # Bấm chuẩn xác: trên Mobile dùng tap() cảm ứng thật, trên Desktop dùng click() thật, fallback sang JS click nếu bị che
-                    try:
-                        if self.config.is_mobile:
-                            target_locator.tap(timeout=3500)
-                        else:
-                            target_locator.click(timeout=3500)
-                        clicked = True
-                    except Exception:
+                    # Bấm chuẩn xác: trên Mobile ưu tiên tap() -> touchscreen.tap(x,y) -> JS a.click(); trên Desktop dùng click()
+                    if self.config.is_mobile:
                         try:
-                            target_locator.click(timeout=3000)
+                            target_locator.tap(timeout=3000)
                             clicked = True
                         except Exception:
                             try:
-                                page.evaluate("""(el) => {
-                                    if (!el) return;
-                                    const a = el.closest('a') || el.querySelector('a') || el;
-                                    a.click();
-                                }""", target_locator.element_handle())
+                                box = target_locator.bounding_box()
+                                if box and box.get("width", 0) > 2 and box.get("height", 0) > 2:
+                                    cx = box["x"] + box["width"] / 2.0
+                                    cy = box["y"] + min(box["height"] / 2.0, 24.0)
+                                    page.touchscreen.tap(cx, cy)
+                                    clicked = True
+                            except Exception:
+                                pass
+                    else:
+                        try:
+                            target_locator.click(timeout=3500)
+                            clicked = True
+                        except Exception:
+                            pass
+
+                    if not clicked:
+                        try:
+                            page.evaluate("""(el) => {
+                                if (!el) return;
+                                const a = el.closest('a') || el.querySelector('a') || el;
+                                a.removeAttribute('target');
+                                a.click();
+                            }""", target_locator.element_handle())
+                            clicked = True
+                        except Exception:
+                            try:
+                                target_locator.click(force=True, timeout=2500)
                                 clicked = True
                             except Exception:
-                                try:
-                                    target_locator.click(force=True, timeout=2500)
-                                    clicked = True
-                                except Exception:
-                                    clicked = False
+                                clicked = False
 
-                    # Chờ hoàn tất chuyển hướng sang domain hwood.vn
-                    # Sử dụng wait_for_timeout để Playwright CDP event loop cập nhật URL và tab mới kịp thời
+                    # Chờ hoàn tất chuyển hướng sang domain hwood.vn; trên Mobile nếu tap chỉ focus chưa chuyển trang thì fallback JS a.click()
                     start_wait = time.time()
+                    js_retried = False
                     while time.time() - start_wait < 15.0:
                         try:
                             page.wait_for_timeout(400)
@@ -1248,6 +1324,20 @@ class BotWorker(threading.Thread):
                         curr_check = (active_page.url or "").lower()
                         if TARGET_DOMAIN in curr_check:
                             break
+
+                        if self.config.is_mobile and not js_retried and (time.time() - start_wait) > 3.5:
+                            js_retried = True
+                            try:
+                                page.evaluate("""(el) => {
+                                    if (!el) return;
+                                    const a = el.closest('a') || el.querySelector('a') || el;
+                                    if (a && a.click) {
+                                        a.removeAttribute('target');
+                                        a.click();
+                                    }
+                                }""", target_locator.element_handle())
+                            except Exception:
+                                pass
 
                     curr_u = (active_page.url or "").lower()
                     if TARGET_DOMAIN in curr_u:
@@ -1729,7 +1819,10 @@ class BotWorker(threading.Thread):
                                     # Cuộn nhẹ xuống từ từ như người thật để quét tiếp các kết quả bên dưới
                                     if not hwood_hits:
                                         for _ in range(4):
-                                            page.mouse.wheel(0, random.randint(350, 500))
+                                            if self.config.is_mobile:
+                                                page.evaluate(f"window.scrollBy({{top: {random.randint(350, 500)}, behavior: 'smooth'}})")
+                                            else:
+                                                page.mouse.wheel(0, random.randint(350, 500))
                                             human_sleep(0.7, 1.3)
                                             serp = self._extract_serp_results(page)
                                             hwood_hits = self._find_hwood_results(serp)
