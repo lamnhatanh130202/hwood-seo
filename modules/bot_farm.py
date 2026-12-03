@@ -469,7 +469,18 @@ class BotWorker(threading.Thread):
                 if (links.length === 0) return;
 
                 const citeEl = card.querySelector('cite');
-                const citeText = (citeEl ? citeEl.innerText : '').toLowerCase();
+                let citeText = (citeEl ? citeEl.innerText : '').toLowerCase();
+                if (!citeText || !citeText.includes('hwood.vn')) {
+                    // Mobile Google thường đặt URL hiển thị (https://hwood.vn...) trong <span> hoặc <div role="text"> thay vì <cite>
+                    const headerEls = Array.from(card.querySelectorAll('cite, span, div[role="text"], .VuuXrf, .qLRx3b, .tjvcx'));
+                    for (const he of headerEls) {
+                        const ht = (he.innerText || '').trim().toLowerCase();
+                        if (ht && ht.length <= 160 && /(?:^|[\s\/.])hwood\.vn\b/i.test(ht)) {
+                            citeText = ht;
+                            break;
+                        }
+                    }
+                }
 
                 // Hàm lọc URL HWOOD chuẩn: phân tách bài viết thật vs trang chủ
                 function isRealHwoodArticle(u) {
@@ -513,7 +524,7 @@ class BotWorker(threading.Thread):
                 // 2. Quét qua các link khác nếu tiêu đề h3 chưa có link trực tiếp
                 if (!articleUrl && !homeUrl) {
                     for (let a of links) {
-                        let u = cleanGoogleUrl(a.href || a.getAttribute('href') || a.getAttribute('data-url') || '');
+                        let u = cleanGoogleUrl(a.href || a.getAttribute('href') || a.getAttribute('data-url') || a.getAttribute('ping') || '');
                         if (isRealHwoodArticle(u)) {
                             if (!articleUrl) {
                                 articleUrl = u;
@@ -629,8 +640,66 @@ class BotWorker(threading.Thread):
                 });
             });
 
+            // 2.5. Fallback toàn cục cho Mobile Google SERP (khi Google dùng /goto?url=CAES... + <span>hwood.vn</span> hoặc đổi class card)
+            if (!results.some(r => r.is_hwood)) {
+                const domainNodes = Array.from(document.querySelectorAll('cite, span, div[role="text"]'));
+                for (const node of domainNodes) {
+                    if (!isVisibleEl(node)) continue;
+                    const txt = (node.innerText || '').trim().toLowerCase();
+                    if (!txt || txt.length > 140) continue;
+                    if (!/(?:^|[\s\/.])hwood\.vn\b/i.test(txt)) continue;
+                    if (node.closest('#tads, #bottomads, [data-text-ad], [aria-label="Ads"], input, form, [role="search"]')) continue;
+
+                    let card = node.closest('[data-hveid], div.MjjYud, div.g, div.xpd, div.Gx5Zad, div.Ww4FFb, div.mnr-c') || node.parentElement;
+                    let depth = 0;
+                    while (card && depth < 5 && card.querySelectorAll('a').length === 0) {
+                        card = card.parentElement;
+                        depth++;
+                    }
+                    if (!card || card.id === 'rso' || card.id === 'search' || card === document.body) continue;
+                    const cardTxt = (card.innerText || '').trim();
+                    if (/^(Được tài trợ|Sponsored|Quảng cáo)\b/i.test(cardTxt)) continue;
+
+                    const visLinks = Array.from(card.querySelectorAll('a')).filter(a => isVisibleEl(a));
+                    if (visLinks.length === 0) continue;
+
+                    const hEl = card.querySelector('h3, [role="heading"]');
+                    let targetA = (hEl ? (hEl.closest('a') || hEl.querySelector('a')) : null) || visLinks[0];
+                    let bestUrl = 'https://hwood.vn';
+                    for (const a of visLinks) {
+                        const cu = cleanGoogleUrl(a.href || a.getAttribute('href') || a.getAttribute('data-url') || a.getAttribute('ping') || '');
+                        if (isHwoodHost(cu)) {
+                            bestUrl = cu;
+                            targetA = a;
+                            break;
+                        }
+                    }
+
+                    card.setAttribute('data-bot-hwood-card', 'true');
+                    targetA.setAttribute('data-bot-hwood-target', 'true');
+                    targetA.setAttribute('data-bot-url', bestUrl);
+                    if (hEl && isVisibleEl(hEl)) {
+                        hEl.setAttribute('data-bot-hwood-target', 'true');
+                        hEl.setAttribute('data-bot-url', bestUrl);
+                    }
+
+                    pos += 1;
+                    const title = hEl ? hEl.innerText.trim() : (targetA.innerText || 'HWOOD Việt Nam').trim().split('\n')[0];
+                    results.push({
+                        position: pos,
+                        title: title || 'HWOOD Việt Nam',
+                        url: bestUrl,
+                        source_type: 'organic',
+                        source_label: `Top ${pos}`,
+                        is_hwood: true
+                    });
+                    break;
+                }
+            }
+
             // 3. Quét dự phòng toàn bộ các liên kết hwood.vn còn lại trên trang (đảm bảo không bao giờ bỏ sót, trừ quảng cáo)
             document.querySelectorAll('a').forEach(a => {
+                if (!isVisibleEl(a)) return;
                 if (a.closest('#tads, #bottomads, [data-text-ad], [aria-label="Ads"]')) return;
                 let u = cleanGoogleUrl(a.href || a.getAttribute('href') || a.getAttribute('data-url') || '');
                 if (!isHwoodHost(u)) return;
