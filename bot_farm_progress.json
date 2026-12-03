@@ -1,47 +1,47 @@
 {
   "_summary": {
-    "total_keywords": 50,
-    "started_at": "08:08:14",
-    "status": "running"
+    "total_keywords": 18,
+    "started_at": "08:20:17",
+    "status": "finished"
   },
   "bot_01": {
     "name": "Bot 1",
-    "status": "resting",
-    "detail": "Nghỉ an toàn 13.2s trước từ tiếp theo",
-    "processed": 2,
-    "found": 1,
-    "updated_at": "2026-12-03T08:13:53.858038"
+    "status": "done",
+    "detail": "Hoàn thành 3 từ khóa",
+    "processed": 3,
+    "found": 3,
+    "updated_at": "2026-12-03T08:26:07.177940"
   },
   "bot_02": {
     "name": "Bot 2",
-    "status": "dwelling",
-    "detail": "Đang xem sản phẩm liên quan: 45/73s (cuộn chuột)",
+    "status": "done",
+    "detail": "Hoàn thành 4 từ khóa",
     "processed": 4,
-    "found": 3,
-    "updated_at": "2026-12-03T08:14:03.054877"
+    "found": 2,
+    "updated_at": "2026-12-03T08:27:34.554683"
   },
   "bot_03": {
     "name": "Bot 3",
-    "status": "dwelling",
-    "detail": "Đang đọc: https://hwood.vn/danh-muc-san-pham/san-g",
+    "status": "done",
+    "detail": "Hoàn thành 2 từ khóa",
     "processed": 2,
-    "found": 3,
-    "updated_at": "2026-12-03T08:13:52.915982"
+    "found": 2,
+    "updated_at": "2026-12-03T08:25:52.969059"
   },
   "bot_04": {
     "name": "Bot 4 (Mobile)",
-    "status": "running",
-    "detail": "Đang tìm kiếm 'hwood.vn' trên Google (Trang 4)...",
-    "processed": 4,
-    "found": 68,
-    "updated_at": "2026-12-03T08:13:59.695886"
+    "status": "done",
+    "detail": "Hoàn thành 5 từ khóa",
+    "processed": 5,
+    "found": 0,
+    "updated_at": "2026-12-03T08:26:31.876780"
   },
   "bot_05": {
     "name": "Bot 5 (Mobile)",
-    "status": "running",
-    "detail": "Đang tìm kiếm 'hwood.vn' trên Google (Trang 5)...",
+    "status": "done",
+    "detail": "Hoàn thành 4 từ khóa",
     "processed": 4,
-    "found": 66,
-    "updated_at": "2026-12-03T08:14:04.268733"
+    "found": 0,
+    "updated_at": "2026-12-03T08:25:55.657890"
   }
 }
