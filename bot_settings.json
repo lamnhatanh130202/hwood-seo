@@ -7,7 +7,7 @@
   "visit_pages": true,
   "image_mode": false,
   "deep_browse": true,
-  "steady_pacing": false,
+  "steady_pacing": true,
   "save_profile": true,
   "mobile_pct": 0,
   "max_clicks_session": 5,
