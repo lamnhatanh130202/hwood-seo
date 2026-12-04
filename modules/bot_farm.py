@@ -2058,7 +2058,7 @@ def chay_5_bot(
     
     prog_init = {
         "_summary": {
-            "total_keywords": len(unique_kw),
+            "total_keywords": len(unique_kw) * len(danh_sach_bot),
             "started_at": datetime.now().strftime("%H:%M:%S"),
             "status": "running",
         }
@@ -2092,10 +2092,17 @@ def chay_5_bot(
 
     bots = []
     for idx, cfg in enumerate(danh_sach_bot):
+        # Mỗi bot (mỗi proxy) chạy đủ toàn bộ danh sách từ khóa theo thứ tự ngẫu nhiên riêng
+        bot_kw_queue = queue.Queue()
+        bot_kws = list(unique_kw)
+        random.shuffle(bot_kws)
+        for kw_item in bot_kws:
+            bot_kw_queue.put(kw_item)
+
         s_delay = (idx * random.uniform(22.0, 35.0)) if (steady_pacing and idx > 0) else 0.0
         bot = BotWorker(
             config=cfg,
-            keyword_queue=kw_queue,
+            keyword_queue=bot_kw_queue,
             result_store=store,
             max_pages=max_pages,
             dwell_min=dwell_min,
