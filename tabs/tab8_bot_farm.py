@@ -180,10 +180,12 @@ def _render_dashboard_content(is_running: bool):
         pct = min(1.0, max(0.0, total_processed / total_kws))
         st.progress(pct, text=f"📊 Tiến độ quét: {total_processed}/{total_kws} từ khóa ({int(pct*100)}%) — Thấy HWOOD: {total_found} lượt")
 
-    # 3. Trạng Thái 5 Bot Live Cards (Trực quan, thời gian thực)
-    st.markdown("##### 🤖 Trạng thái 5 Bot thời gian thực:")
-    bot_cols = st.columns(5)
-    for idx in range(5):
+    # 3. Trạng Thái các Bot Live Cards (Trực quan, thời gian thực)
+    from modules.bot_farm import doc_proxy_config
+    num_bots = max(len(doc_proxy_config()), 5)
+    st.markdown(f"##### 🤖 Trạng thái {num_bots} Bot thời gian thực:")
+    bot_cols = st.columns(num_bots)
+    for idx in range(num_bots):
         b_id = f"bot_{idx+1:02d}"
         b_name = f"Bot {idx+1}"
         info = prog.get(b_id, {})
@@ -207,6 +209,8 @@ def _render_dashboard_content(is_running: bool):
             icon, color, stt_label = "⏸️", "#d97706", "Nghỉ an toàn"
         elif stt == "done":
             icon, color, stt_label = "✅", "#16a34a", "Hoàn thành"
+        elif stt == "error":
+            icon, color, stt_label = "❌", "#dc2626", "LỖI / CHẾT PROXY"
         else:
             icon, color, stt_label = "⚪", "#64748b", "Sẵn sàng"
 
@@ -648,7 +652,7 @@ def render_tab8():
 
         col_n_bot, col_share = st.columns([1, 1])
         with col_n_bot:
-            so_bot = st.number_input("Số lượng Bot muốn chạy song song (1 - 5):", min_value=1, max_value=5, value=5)
+            so_bot = st.number_input("Số lượng Bot muốn chạy song song (1 - 10):", min_value=1, max_value=10, value=7)
         with col_share:
             dung_chung_p1 = st.checkbox("Áp dụng Proxy của Bot 1 cho tất cả các bot", value=False, help="Tiện lợi khi bạn chỉ có 1 proxy và muốn các bot khác cùng dùng chung proxy đó.")
 
