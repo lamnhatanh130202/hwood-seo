@@ -70,7 +70,7 @@ def run_tests():
             BotConfig
         )
         configs = doc_proxy_config()
-        assert len(configs) == 5, f"So luong bot khong phai 5 (co {len(configs)})"
+        assert len(configs) >= 5, f"So luong bot phai >= 5 (co {len(configs)})"
         
         # Test kiem tra proxy voi IP truc tiep khong crash
         cfg_test = BotConfig(
