@@ -1,24 +1,24 @@
 {
   "_summary": {
     "total_keywords": 18,
-    "started_at": "08:20:17",
-    "status": "finished"
+    "started_at": "13:35:49",
+    "status": "stopped"
   },
   "bot_01": {
     "name": "Bot 1",
     "status": "done",
-    "detail": "Hoàn thành 3 từ khóa",
-    "processed": 3,
-    "found": 3,
-    "updated_at": "2026-12-03T08:26:07.177940"
+    "detail": "Hoàn thành 2 từ khóa",
+    "processed": 2,
+    "found": 2,
+    "updated_at": "2026-12-04T13:38:19.672357"
   },
   "bot_02": {
     "name": "Bot 2",
     "status": "done",
-    "detail": "Hoàn thành 4 từ khóa",
-    "processed": 4,
-    "found": 2,
-    "updated_at": "2026-12-03T08:27:34.554683"
+    "detail": "Hoàn thành 1 từ khóa",
+    "processed": 1,
+    "found": 1,
+    "updated_at": "2026-12-04T13:38:19.883933"
   },
   "bot_03": {
     "name": "Bot 3",
@@ -26,22 +26,22 @@
     "detail": "Hoàn thành 2 từ khóa",
     "processed": 2,
     "found": 2,
-    "updated_at": "2026-12-03T08:25:52.969059"
+    "updated_at": "2026-12-04T13:38:22.919225"
   },
   "bot_04": {
-    "name": "Bot 4 (Mobile)",
+    "name": "Bot 4",
     "status": "done",
-    "detail": "Hoàn thành 5 từ khóa",
-    "processed": 5,
-    "found": 0,
-    "updated_at": "2026-12-03T08:26:31.876780"
+    "detail": "Hoàn thành 3 từ khóa",
+    "processed": 3,
+    "found": 1,
+    "updated_at": "2026-12-04T13:38:19.890303"
   },
   "bot_05": {
-    "name": "Bot 5 (Mobile)",
+    "name": "Bot 5",
     "status": "done",
-    "detail": "Hoàn thành 4 từ khóa",
-    "processed": 4,
-    "found": 0,
-    "updated_at": "2026-12-03T08:25:55.657890"
+    "detail": "Hoàn thành 3 từ khóa",
+    "processed": 3,
+    "found": 1,
+    "updated_at": "2026-12-04T13:38:20.072753"
   }
 }
