@@ -83,7 +83,13 @@ def render_tab2(api_key, chon_model, ket_noi_wp, wp_site_url, royal_api_key, kho
         st.markdown(f"#### 📑 1. Danh sách ({len(danh_sach_hien_thi_wp)} mục):")
         if danh_sach_hien_thi_wp:
             from modules.wp_seo_auditor import audit_wp_posts_batch
-            audit_map = audit_wp_posts_batch(danh_sach_hien_thi_wp, current_post_type)
+            audit_map = audit_wp_posts_batch(
+                danh_sach_hien_thi_wp,
+                current_post_type,
+                wp_site_url=wp_site_url,
+                wp_username=wp_username,
+                royal_api_key=royal_api_key,
+            )
 
             cnt_good = sum(1 for p in danh_sach_hien_thi_wp if audit_map.get(p.get("id"), {}).get("status") == "good")
             cnt_warn = sum(1 for p in danh_sach_hien_thi_wp if audit_map.get(p.get("id"), {}).get("status") == "warn")
