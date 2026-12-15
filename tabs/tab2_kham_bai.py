@@ -82,15 +82,45 @@ def render_tab2(api_key, chon_model, ket_noi_wp, wp_site_url, royal_api_key, kho
     with col_audit_left:
         st.markdown(f"#### 📑 1. Danh sách ({len(danh_sach_hien_thi_wp)} mục):")
         if danh_sach_hien_thi_wp:
+            from modules.wp_seo_auditor import audit_wp_posts_batch
+            audit_map = audit_wp_posts_batch(danh_sach_hien_thi_wp, current_post_type)
+
+            cnt_good = sum(1 for p in danh_sach_hien_thi_wp if audit_map.get(p.get("id"), {}).get("status") == "good")
+            cnt_warn = sum(1 for p in danh_sach_hien_thi_wp if audit_map.get(p.get("id"), {}).get("status") == "warn")
+            cnt_weak = sum(1 for p in danh_sach_hien_thi_wp if audit_map.get(p.get("id"), {}).get("status") == "weak")
+            st.caption(f"📊 **Đã chấm điểm sẵn:** ✅ Chuẩn SEO: `{cnt_good}` | ⚠️ Cần cải thiện: `{cnt_warn}` | ❌ Yếu: `{cnt_weak}`")
+
             tim_kiem_wp = st.text_input(
                 "🔎 Tìm theo tên / từ khóa:",
                 placeholder="Nhập tên sản phẩm hoặc bài viết...",
                 key="search_old_wp"
             )
-            
+            c_flt1, c_flt2 = st.columns(2)
+            with c_flt1:
+                loc_seo = st.selectbox(
+                    "Lọc chuẩn SEO:",
+                    ["Tất cả", "⚠️ Cần cải thiện (< 80đ)", "❌ Yếu (< 55đ)", "✅ Chuẩn SEO (≥ 80đ)"],
+                    key="filter_seo_wp"
+                )
+            with c_flt2:
+                sap_xep_seo = st.selectbox(
+                    "Sắp xếp:",
+                    ["Điểm thấp nhất trước", "Mặc định (Mới nhất)"],
+                    key="sort_seo_wp"
+                )
+
             danh_sach_loc = danh_sach_hien_thi_wp
             if tim_kiem_wp.strip():
-                danh_sach_loc = [p for p in danh_sach_hien_thi_wp if tim_kiem_wp.lower() in p.get("title", {}).get("rendered", "").lower()]
+                danh_sach_loc = [p for p in danh_sach_loc if tim_kiem_wp.lower() in p.get("title", {}).get("rendered", "").lower()]
+            if loc_seo == "⚠️ Cần cải thiện (< 80đ)":
+                danh_sach_loc = [p for p in danh_sach_loc if audit_map.get(p.get("id"), {}).get("score", 100) < 80]
+            elif loc_seo == "❌ Yếu (< 55đ)":
+                danh_sach_loc = [p for p in danh_sach_loc if audit_map.get(p.get("id"), {}).get("score", 100) < 55]
+            elif loc_seo == "✅ Chuẩn SEO (≥ 80đ)":
+                danh_sach_loc = [p for p in danh_sach_loc if audit_map.get(p.get("id"), {}).get("score", 0) >= 80]
+
+            if sap_xep_seo == "Điểm thấp nhất trước":
+                danh_sach_loc = sorted(danh_sach_loc, key=lambda p: audit_map.get(p.get("id"), {}).get("score", 0))
 
             WP_PER_PAGE = 6
             total_wp = len(danh_sach_loc)
@@ -115,7 +145,22 @@ def render_tab2(api_key, chon_model, ket_noi_wp, wp_site_url, royal_api_key, kho
                 card_border = "#3b8632" if is_selected else "#e0e0e0"
 
                 with st.container():
+                    au = audit_map.get(pid, {})
+                    au_score = au.get("score", 0)
+                    au_words = au.get("word_count", 0)
+                    au_label = au.get("status_label", "")
+                    au_issues = au.get("issues", [])
+                    badge_color = "#16a34a" if au_score >= 80 else ("#d97706" if au_score >= 55 else "#dc2626")
+
                     st.markdown(f"<div style='border-left: 4px solid {card_border}; padding-left: 8px;'><b>{ptitle}</b></div>", unsafe_allow_html=True)
+                    st.markdown(
+                        f"<div style='font-size: 0.82em; margin: 2px 0;'>"
+                        f"<span style='color:{badge_color}; font-weight:700;'>{au_label} ({au_score}/100)</span> • "
+                        f"<b>{au_words} từ</b>"
+                        + (f" • <span style='color:#64748b;'>{' • '.join(au_issues[:2])}</span>" if au_issues else "")
+                        + "</div>",
+                        unsafe_allow_html=True
+                    )
                     st.caption(f"ID: `{pid}` | Ngày: `{pdate}` | [🔗 Xem web]({plink})")
                     
                     btn_text = "✅ Đang Chọn Mục Này" if is_selected else "⚡ Xem & Chỉnh Sửa"
