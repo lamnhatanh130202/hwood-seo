@@ -2,63 +2,23 @@
   "cookies": [
     {
       "name": "_GRECAPTCHA",
-      "value": "09AKhCRwg109Ql0z3onCt0x73cXMI2qM00WFGYO6Js5crswGbpQnIXI_lBVT2JwsH4eLIseb0ioKB6BFoW5R0hs_A",
+      "value": "09AKhCRwijBLmjd7tZGKjwxTM9lj0OHRkwSodi7rx2raCr1vp5mwF3hzZUkbAili8P5ro0lKKNxs6oyG4Mpl5i_Ek",
       "domain": "www.google.com",
       "path": "/recaptcha",
-      "expires": 1811928048.171797,
+      "expires": 1812598681.638985,
       "httpOnly": true,
       "secure": true,
       "sameSite": "None"
     },
     {
       "name": "SNID",
-      "value": "AMVnvojYpNKM269i_6XYEwsoykER0dfjqUAtAZeFE4cwUlU82MB_z64gOQgwbJzINyF-nCpkoEzzean6AJzK-8pAemaL6udXGQ",
+      "value": "AMVnvoiY63iN3L3wHQtxp55EONuFG55HyR2LLYEO_Q_vS79w9Uqw9LmY9VSZ9bS_3Ff-u-sjQ34pQgdOOBs8poepBn-01xD3hA",
       "domain": ".google.com.vn",
       "path": "/verify",
-      "expires": 1812187246.303911,
+      "expires": 1813039585.35171,
       "httpOnly": true,
       "secure": true,
       "sameSite": "Lax"
-    },
-    {
-      "name": "SEARCH_SAMESITE",
-      "value": "CgQIt6IB",
-      "domain": ".google.com.vn",
-      "path": "/",
-      "expires": 1811928046.745474,
-      "httpOnly": false,
-      "secure": false,
-      "sameSite": "Strict"
-    },
-    {
-      "name": "AEC",
-      "value": "Aaa9EJrpKc5A0e6FKOFdffn08sLAycXmw694uOkXNs6vgImEIW9NLIxtOA",
-      "domain": ".google.com.vn",
-      "path": "/",
-      "expires": 1811928046.74549,
-      "httpOnly": true,
-      "secure": true,
-      "sameSite": "Lax"
-    },
-    {
-      "name": "__Secure-STRP",
-      "value": "ABNhA6j5BVW_OzhlhybXVx8-WgF7qjzvEvHywM7QfahqHIYL7-g6Z-hRs43koedh_4MaZERDyhLHzBX_pmYaV5OqN4ZJhQT69EUc",
-      "domain": ".google.com.vn",
-      "path": "/",
-      "expires": 1796378312.48382,
-      "httpOnly": false,
-      "secure": true,
-      "sameSite": "Strict"
-    },
-    {
-      "name": "NID",
-      "value": "CugBCAESmgEBM9Agl9lDHXZ_nPZQE3naTcvHlKwvlXj8a4lpNByAEbbhvfwT1UJeM5gbjiG10gujj4xw3rLXwZHgIernuG668ZsJpiMJKdSFPEf8L41UBDHBbMnslBUDiSokrFeKpUoJQHgxtlYrkyzQyorGRUALYVX2Bx-Y5Twm_v7c7LGj70fUyxgm34uS0qwM8K7X3lGQ_rOJhtqJ3jGlKAEyRQFwSkLP4LySMsuyVIR48n3AVErPs8HvvpjwhKK9cGIhV77r7gYQe1Z1w7TMibXwC7l_L_ETNAdz0fjyuERbO4EBlu-6BQ",
-      "domain": ".google.com",
-      "path": "/",
-      "expires": 1812189215.602031,
-      "httpOnly": true,
-      "secure": true,
-      "sameSite": "None"
     },
     {
       "name": "YSC",
@@ -73,11 +33,101 @@
       "_crHasCrossSiteAncestor": true
     },
     {
-      "name": "VISITOR_INFO1_LIVE",
-      "value": "67ev7jTHueo",
+      "name": "sbjs_migrations",
+      "value": "1418474375998%3D1",
+      "domain": ".hwood.vn",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "sbjs_first_add",
+      "value": "fd%3D2026-12-05%2001%3A06%3A37%7C%7C%7Cep%3Dhttps%3A%2F%2Fhwood.vn%2Ftru-go-nhua-ngoai-troi%2F%7C%7C%7Crf%3Dhttps%3A%2F%2Fwww.google.com.vn%2F",
+      "domain": ".hwood.vn",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "sbjs_current",
+      "value": "typ%3Dorganic%7C%7C%7Csrc%3Dgoogle%7C%7C%7Cmdm%3Dorganic%7C%7C%7Ccmp%3D%28none%29%7C%7C%7Ccnt%3D%28none%29%7C%7C%7Ctrm%3D%28none%29%7C%7C%7Cid%3D%28none%29%7C%7C%7Cplt%3D%28none%29%7C%7C%7Cfmt%3D%28none%29%7C%7C%7Ctct%3D%28none%29",
+      "domain": ".hwood.vn",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "sbjs_first",
+      "value": "typ%3Dorganic%7C%7C%7Csrc%3Dgoogle%7C%7C%7Cmdm%3Dorganic%7C%7C%7Ccmp%3D%28none%29%7C%7C%7Ccnt%3D%28none%29%7C%7C%7Ctrm%3D%28none%29%7C%7C%7Cid%3D%28none%29%7C%7C%7Cplt%3D%28none%29%7C%7C%7Cfmt%3D%28none%29%7C%7C%7Ctct%3D%28none%29",
+      "domain": ".hwood.vn",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_gcl_au",
+      "value": "1.1.1020386875.1796432797",
+      "domain": ".hwood.vn",
+      "path": "/",
+      "expires": 1804208797,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ga",
+      "value": "GA1.1.1744199388.1796432798",
+      "domain": ".hwood.vn",
+      "path": "/",
+      "expires": 1831867679.440465,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "YSC",
+      "value": "Wrr7ZDJQ2Gc",
       "domain": ".youtube.com",
       "path": "/",
-      "expires": 1811930099.111135,
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "VISITOR_INFO1_LIVE",
+      "value": "Qne-4OdT41A",
+      "domain": ".youtube.com",
+      "path": "/",
+      "expires": 1812261176.400126,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "VISITOR_PRIVACY_METADATA",
+      "value": "CgJVUxIEGgAgaw%3D%3D",
+      "domain": ".youtube.com",
+      "path": "/",
+      "expires": 1812261176.40016,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "VISITOR_INFO1_LIVE",
+      "value": "Qne-4OdT41A",
+      "domain": ".youtube.com",
+      "path": "/",
+      "expires": 1812859589.513745,
       "httpOnly": true,
       "secure": true,
       "sameSite": "None",
@@ -86,10 +136,10 @@
     },
     {
       "name": "VISITOR_PRIVACY_METADATA",
-      "value": "CgJVUxIEGgAgNg%3D%3D",
+      "value": "CgJVUxIEGgAgaw%3D%3D",
       "domain": ".youtube.com",
       "path": "/",
-      "expires": 1811930099.111232,
+      "expires": 1812859589.513972,
       "httpOnly": true,
       "secure": true,
       "sameSite": "None",
@@ -97,11 +147,99 @@
       "_crHasCrossSiteAncestor": true
     },
     {
-      "name": "__Secure-YNID",
-      "value": "Ct8BCAUSkQEBrdpOCQ5j8guZ5gDBAfiFfWWm_IuLJ-HobXCnRykc8KBh8MHXxMDYvn8sXHxWsdqXcWTdAOqyQcghTI4vADEjzOVE2R5QW88b2QmEuj7SfUuBm7g7h7AKk4GkbdQ8wmIU14YqoqkpOXjXA9R2gOyza4zo2iWo9ejtGm_4gLOzmml7Qlspgjocrdub9ZPlL4wLKAUyRQHPHzDqsqG_W-iahnTPeSRfZfxHnspgdXUZNinKHvbFnfmAIwzCClPs4kyTbKR8IUZkRkXdNdX_9HeDZFYXzn1pubgvAA",
+      "name": "VISITOR_INFO1_LIVE",
+      "value": "Qne-4OdT41A",
       "domain": ".youtube.com",
       "path": "/",
-      "expires": 1811930089.642171,
+      "expires": 1812784147.658625,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://hwood.vn",
+      "_crHasCrossSiteAncestor": true
+    },
+    {
+      "name": "VISITOR_PRIVACY_METADATA",
+      "value": "CgJVUxIEGgAgaw%3D%3D",
+      "domain": ".youtube.com",
+      "path": "/",
+      "expires": 1812784147.658721,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://hwood.vn",
+      "_crHasCrossSiteAncestor": true
+    },
+    {
+      "name": "__Secure-YNID",
+      "value": "Ct8BCAUSkQEBrdpOCW2QS8sdMZJ6AmrvTb4Fge8QVQs3NbRsvq9YrRhF8WFy6e5lFoaE6mih5wrJwZ5eByr0lwIZ6o7HocrFelOJXuk44i5kTACWdO_iFAVYfj3AiqpZPJklfe0WcFgEAEb46mi3I8u2qGhhTrF7as7FZc6SBC--nk3Bjilc8uv0WNylPP3kX_7Vws2vVDPAKAUyRQHPHzDqgr-H5NNoYDUrOzFZb5EfrzBPj1tXd_0lPN4yJjnY5HQxeWDosCgN4i3tafrxY0YLuXOrfSvbPNCPBeVHUkeCCg",
+      "domain": ".youtube.com",
+      "path": "/",
+      "expires": 1812258212.917927,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "SEARCH_SAMESITE",
+      "value": "CgQIv6IB",
+      "domain": ".google.com.vn",
+      "path": "/",
+      "expires": 1812598695.519362,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Strict"
+    },
+    {
+      "name": "AEC",
+      "value": "Aaa9EJrwCyk61ZYqru5DSb5O0OTPYoLuFF_HHy663a2HyrHN3oMzv07vnA",
+      "domain": ".google.com.vn",
+      "path": "/",
+      "expires": 1811928023.92383,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__Secure-YNID",
+      "value": "Ct8BCAUSkQEBrdpOCVTiuxuO87LS-dNH3xRKJaX9f8p897gjyaHtF5oUjMkg2RmLaZ-49KCAVVkLsMbhJ7OSbLsXGaTJwUR5ewOCI6pxewyeRYt6JmXh5ArA_5EjUAuVRs-7BATjvfc0d357QcR7ZkRQO_QYKe4VcCuXz-KfM2tRz9g_9xd5GKLeEVU42HobYSbgk9_xD61EKAUyRQHPHzDq4KbvpOpeUoK67jCAe-icn9beXb4H4R9HIEZ7FLnoXdSR7fpi4cLXXf__OQJASXyRNpPrM91xfH5HxjcHqibDBQ",
+      "domain": ".youtube.com",
+      "path": "/",
+      "expires": 1812781048.78308,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://hwood.vn",
+      "_crHasCrossSiteAncestor": true
+    },
+    {
+      "name": "__Secure-ROLLOUT_TOKEN",
+      "value": "CJ3FjsbiyNbdnAEQ5-Dz94q7mAMYmbv4jKDSmAM%3D",
+      "domain": ".youtube.com",
+      "path": "/",
+      "expires": 1812781048.783295,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://hwood.vn",
+      "_crHasCrossSiteAncestor": true
+    },
+    {
+      "name": "IDE",
+      "value": "AHWqTUk8Er9tbAMWiY17aK9sztYq-TgyJYrcbCNJM3qe2z9gUXJgfnO-8vm65_6f",
+      "domain": ".doubleclick.net",
+      "path": "/",
+      "expires": 1831789052.820664,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "__Secure-YNID",
+      "value": "Ct8BCAUSkQEBrdpOCUGn9KjELz58Hf-rqST5c8G4ZGO-mTseEvG491cT_XamouI8dTZJvtmlFPGPsbQD6KINw3MMK-GqNrnjD4xOfBNUwRGWkaQ1pj4p7-IMLB6i03DFOcZkzuMJBjUPNWgiFmbNN2b2kBig4NaUFHyBPph8Moc5M2537ZfQfTLaaTeQR6PkYMxTItcSQT8aKAUyRQHPHzDqyZTpXlt9XdSVLfxjPwyxz8A3Lxz39OJ8hHJYwZYaSnNJXrDOq8KbwNwFQKyNe50o9RdXl3su8PSRljblVAhlAw",
+      "domain": ".youtube.com",
+      "path": "/",
+      "expires": 1812781317.715504,
       "httpOnly": true,
       "secure": true,
       "sameSite": "None",
@@ -110,10 +248,10 @@
     },
     {
       "name": "__Secure-ROLLOUT_TOKEN",
-      "value": "CMb-n5WE9cewtQEQrvei-b25mAMYuoq8-b25mAM%3D",
+      "value": "CMb-n5WE9cewtQEQrvei-b25mAMYktibjaHSmAM%3D",
       "domain": ".youtube.com",
       "path": "/",
-      "expires": 1811930089.642451,
+      "expires": 1812781317.715709,
       "httpOnly": true,
       "secure": true,
       "sameSite": "None",
@@ -122,20 +260,80 @@
     },
     {
       "name": "NID",
-      "value": "CrACCAES4gEBktb8T7EYBsl_TukcCX7NRY_N7Wi4a3dpSpK_5Aph5llgaAHzV6n5cBbFnO05L_dW2u4DYvqDQePkBr0-nalqvgZtEu6Ir2NHM12jx9seNlN4-hpt-ItXhW7tFoHZNShPCXktX4iRC_WjsspfghDWDyWhMsQiK8IMuahovxlnVp5hXHLnGEfn4B12uCitiJs0mVpfjo_O-BYhYnd6ahVZdfVKb6hb4LpGfewuim669yJEF7pAj50nguiKhXMXaOgPwwIuFXkCYJDIdIWtvu9yxE2Cn2F2ZS8BqTsldwgZlhsgKAEyRQFG1o4fL0WH1iLIayf1qlE67o4sBBt10cNQZh9jDeIOZ6g9jmA7Q9zRxSl8-Q8toltzsfj8qNxWnZZM8iTag-gWdfY_AQ",
-      "domain": ".google.com.vn",
+      "value": "CugBCAESmgEBktb8Txkj0Qaimhvj-nXdCIQkgXvzk5Uy8N7cEyKZGTE5k7iZMj2MJfB6Wnq-TqbUmnngQctdH6HKujkdUtIVifYFs7yrd-K5ACx9PTx4oJ3yL3YhPbFdTJpXS8MsBsxT8ELxX7mlSZ2HVK2D6mpuhTrkzTnUYPXyuzmoXSB1JdcUttE_3L03szqOlo4D_M64UgNc_rrUomPiKAEyRQFG1o4fznPpLfhmmHjCR80pnLX8gNjIpKL4oKFJ3Ar09LYS9RDU1XhGbhqbDtvuLKMR_r76OPR3e95-B8ExzQ6rmIVFBg",
+      "domain": ".google.com",
       "path": "/",
-      "expires": 1812187246.40555,
+      "expires": 1813039593.784298,
       "httpOnly": true,
       "secure": true,
       "sameSite": "None"
     },
     {
+      "name": "sbjs_udata",
+      "value": "vst%3D12%7C%7C%7Cuip%3D%28none%29%7C%7C%7Cuag%3DMozilla%2F5.0%20%28Linux%3B%20Android%2014%3B%20SM-S918B%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F126.0.0.0%20Mobile%20Safari%2F537.36",
+      "domain": ".hwood.vn",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "NID",
+      "value": "CsACCAES8gEBktb8T5nA6doivoKLMYDOhDX1Slr3_Cius9IhZiub8_EA-FYNCLs1-eA8nIgL-LsSq49zPkT-5YX3alB_P0pOVUhXepa4nYS6SiXn6D92w58D0YIG0-OJS5JMWcL1HOvc-wFfuRmT7KymMZBp-jhgzGWHhTeDlHdESSxMiLOWqV2NFSkguHFtPVzFC_Bkp-B6K6tvcadyCBJV2bCODZa1eR-ZejA4NQ-YHv4MrKIebQ3iBwX9S9zxx2mgUPVngyapLiDO_2HnRX7uAUBKgxBKSvW89pGLP-xAM2_CS1KEnSVcnwSRKclspJFEhIk65A_LoigBMkUBRtaOH4_DIvGrKmokarHxHJ8iejJOcJuco8d-4UxAz0UtNmA-Y7WyG5smv202c7i22f9LBhHOF0x_fuaWrWaJ75QA1A4",
+      "domain": ".google.com.vn",
+      "path": "/",
+      "expires": 1813039585.158476,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "sbjs_current_add",
+      "value": "fd%3D2026-12-15%2004%3A07%3A01%7C%7C%7Cep%3Dhttps%3A%2F%2Fhwood.vn%2Fbao-gia-san-go-nhua-ngoai-troi%2F%7C%7C%7Crf%3Dhttps%3A%2F%2Fwww.google.com.vn%2F",
+      "domain": ".hwood.vn",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "sbjs_session",
+      "value": "pgs%3D20%7C%7C%7Ccpg%3Dhttps%3A%2F%2Fhwood.vn%2Fban-tin-san-go%2F",
+      "domain": ".hwood.vn",
+      "path": "/",
+      "expires": 1797309479,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__Secure-STRP",
+      "value": "ABNhA6h08p5W9mBVcEz6oJRz2wJEcLHXw2csm27ASctKbO-XLv8reUYb2UHwXcSn-W0iN16evUkkacfGTsJdCK1yo7p9mE3cVkvs",
+      "domain": ".google.com.vn",
+      "path": "/",
+      "expires": 1797308056.042048,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Strict"
+    },
+    {
+      "name": "_ga_Z9198DF1XP",
+      "value": "GS2.1.s1797305712$o12$g1$t1797307756$j60$l0$h0",
+      "domain": ".hwood.vn",
+      "path": "/",
+      "expires": 1831867756.100292,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
       "name": "DV",
-      "value": "092wcrZO5KUn0J-HU_sc0edid6wHJJqvh8cTyUhSb0QWAAA",
+      "value": "092wcrZO5KUn4Ovh8UQyktTbHUp-J1p_Hk7tc0SfSwYAAAA",
       "domain": "www.google.com.vn",
       "path": "/",
-      "expires": 1796378698,
+      "expires": 1797308362,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -143,40 +341,93 @@
   ],
   "origins": [
     {
-      "origin": "https://www.google.com",
-      "localStorage": [
-        {
-          "name": "rc::a",
-          "value": "cDNvMzh6ZThxaA=="
-        }
-      ]
-    },
-    {
       "origin": "https://www.google.com.vn",
       "localStorage": [
         {
-          "name": "rkLudSA403",
-          "value": "1SR0go10iKG0ePwDe52pFZWScsOKylFS0pAWwmwryc6sUs1E-1JVmJMFu-WmxrdiWTaOwFmHyNX1rJ5SvA_dvp-C1Z40N1Bv0MBeCZ3CVB4svuf-794_1D4Q2Tc3Icpfj7n6e1t-rb2mLS2sXI46mfN6JxfykCi_vQG8AoCggfc75HQtWQiU1T7ildipezkOjT1bFpOCy7kC-ngN2oFzg3TJ4ZPwXQNPvStsUVXtguhMjL82h3n7DbkH1ZP6IK8znb-I3w3vSUJNQ1mobwMI-6kYrP7bb6uR2MOvMfqzzDEy-FHjlcQ1qeY8fN0wYL31vq4WHAQ4ijPXfBInTmJMkXdZpLMSYcK4zBQNxAFymX4kSSOEddlsTHTnBunC00GLe2N5rLDq5GOCie0ZQLc0mP-dq7wSHrEnaSTz-1e5VpcdHCMTf-87JgigtOZfeeq9Hnbm32xAmrZ6ifVfbiI0L4Qma5mt7mcMSVGERsgXiNBZxx0r_OV9_CldSUtxTwzuRG7xsKXhoaC0Dxx6F_YR2YmJaLZ7ZABQ0iV5X1uvZCdg7TWBMs4hxW0CVq_I_DdBBW2NTosVoauz4rSnMggvJNvtcINKd7rrCGcuHKuJSqIZmqkF89k-Qv1ViElM4RnvQWN98XOxj-JbNOg4TRtjGSMUWHNwiNaEbPn_ItmpYAuqsSC2qqDx2kD_ymRkBo2xyqpfbm7feId44tsIW26ddcuP2KAy7rB3Fe2rafsX5sRnRJBumoMtLO1TP1GjJvkMRQosUzZkqIOSYV0Tur80IewBw84CKVWtKT0CxJoctFXibeAHXRtBdXJR8MInYJ-ZDXR8Tin4u4O85gJU12u8NVvVVWP8Q_AZH8lHeJB9aoLCWAYKBGmEnHw0E2Ivi-uzc-7mYTLYrt2LLoxvrKOmPA-T8UI_AW16AhFoKqKGy6lDr82F8UyXj7clnNC66jN4TYZVEPKW-5Kbcpn0udqOi7GNLj3lypyTdKu6j5Oaji_ZysEL3JDsL-Te1GEaDdIewuB7oIGYC6NEXsBtr7wFx8IgCZ2ph_725aBDIInao2tcRI_WbnBnkfFbxe2vdkZBOVemd2J9z6yjTAmECRJyIk8JECoR4ecRIfqaknCGvc7ZxmsCJWGzw5cS2-Ex9XSY7ZUE6saSCqvjAWVXrfYUmuP9Tj-sJzlu1cPVSSpQOMJbGRmKFB4IJMFNHnTdR4gSH6j8gYYXVWgSULnyANRogmGDVYTSZJT5HAuJzcQn"
+          "name": "udla::lstot",
+          "value": "1797043854889"
         },
         {
-          "name": "sb_wiz.zpc.gws-wiz-serp.",
-          "value": "{\"0\":[[\"tấm nhựa giả gỗ ngoài trời\",0,[869,394,871,362,308],{\"zl\":90000}],[\"tấm ốp gỗ nhựa ngoài trời\",0,[869,394,871,362,308],{\"zl\":90000}],[\"giá thanh lam gỗ nhựa ngoài trời\",0,[869,394,871,362,308],{\"zl\":90000}],[\"báo giá trần gỗ nhựa ngoài trời\",0,[869,394,871,362,308],{\"zl\":90000}],[\"giá gỗ nhựa ngoài trời kosmos\",0,[869,394,871,362,308],{\"zl\":90000}],[\"giá cổng gỗ nhựa ngoài trời\",0,[869,394,871,362,308],{\"zl\":90000}],[\"tấm nhựa giả gỗ ốp tường trong nhà\",0,[869,394,871,362,308],{\"zl\":90000}],[\"tấm nhựa giả gỗ ốp trần ngoài trời\",0,[869,394,871,362,308],{\"zl\":90000}],[\"nhựa giả gỗ ốp tường\",0,[869,394,871,362,308],{\"zl\":90000}],[\"gỗ nhựa ốp tường ngoài trời\",0,[869,394,871,362,308],{\"zl\":90000}]],\"1\":{\"ag\":{\"a\":{\"90000\":[\"Liên quan đến nội dung tìm kiếm gần đây\",\"\",\"\",7]}},\"av\":\"13305858127786255747\",\"by\":[{\"umid\":\"751158034\",\"icon_uri\":\"https://www.gstatic.com/apigee-edge/connectors/viator.png\",\"name\":\"viator\"},{\"icon_uri\":\"https://www.google.com/s2/favicons?domain=experian.com&sz=64\",\"umid\":\"825646013\",\"name\":\"experian\"},{\"umid\":\"576370425\",\"name\":\"hrblock\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=hrblock.com&sz=64\"},{\"name\":\"localiza\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=localiza.com&sz=64\",\"umid\":\"611861196\"},{\"umid\":\"132100238\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=adobe.com&sz=64\",\"name\":\"adobe\"},{\"icon_uri\":\"https://www.google.com/s2/favicons?domain=albertsons.com&sz=64\",\"name\":\"albertsons\",\"umid\":\"331715476\"},{\"umid\":\"965231999\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=bigbasket.com&sz=64\",\"name\":\"bigbasket\"},{\"icon_uri\":\"https://www.google.com/s2/favicons?domain=carrefour.com.br&sz=64\",\"umid\":\"899058104\",\"name\":\"carrefour\"},{\"name\":\"calm\",\"umid\":\"843319859\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=calm.com&sz=64\"},{\"umid\":\"956064194\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=fandango.com&sz=64\",\"name\":\"fandango\"},{\"icon_uri\":\"https://www.google.com/s2/favicons?domain=fredmeyer.com&sz=64\",\"umid\":\"577505061\",\"name\":\"fredmeyer\"},{\"icon_uri\":\"https://www.google.com/s2/favicons?domain=instamart.in&sz=64\",\"umid\":\"622141986\",\"name\":\"instamart\"},{\"umid\":\"535446415\",\"name\":\"kingsoopers\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=kingsoopers.com&sz=64\"},{\"icon_uri\":\"https://www.google.com/s2/favicons?domain=kroger.com&sz=64\",\"name\":\"kroger\",\"umid\":\"760635250\"},{\"name\":\"peloton\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=onepeloton.com&sz=64\",\"umid\":\"472861794\"},{\"name\":\"safeway\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=safeway.com&sz=64\",\"umid\":\"762910803\"},{\"name\":\"shaws\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=shaws.com&sz=64\",\"umid\":\"492828547\"},{\"icon_uri\":\"https://www.google.com/s2/favicons?domain=swiggy.com&sz=64\",\"umid\":\"612584656\",\"name\":\"swiggy\"},{\"name\":\"target\",\"umid\":\"452264765\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=target.com&sz=64\"},{\"umid\":\"191396498\",\"name\":\"zepto\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=zepto.com&sz=64\"},{\"umid\":\"508961876\",\"name\":\"androiddevsummit\",\"icon_uri\":\"https://lh3.googleusercontent.com/3GpU00eA8LUyIcRlR9TuX317QPT7VxX0e6iuA7ZX_yBXKX1vXWma9btmH757ievZBLw\"},{\"icon_uri\":\"https://www.google.com/s2/favicons?domain=urbancompany.com&sz=64\",\"umid\":\"905961806\",\"name\":\"urbancompany\"},{\"name\":\"alltrails\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=alltrails.com&sz=64\",\"umid\":\"394817265\"},{\"name\":\"angi\",\"umid\":\"480828052\",\"icon_uri\":\"https://lh3.googleusercontent.com/74CjZGJK-G0t85oGWVaRWkphK_sY8bai4ZGhz_QBjnbta20fGFDbwKs6u-7NnxZ48ls\"},{\"icon_uri\":\"https://lh3.googleusercontent.com/O9FB7V1j6kxgeYyo0jOHWSJqn8U-qDcNemJ_KQbkZMqTNOPzXZX7QDbmsFLJmlR0Imo\",\"name\":\"apartmentlist\",\"umid\":\"181894810\"},{\"umid\":\"412746582\",\"icon_uri\":\"https://lh3.googleusercontent.com/VsmVcTF0gHfajjlKTcH-ROa-2M8UHbGOXX4HSxNzmZk-ipMQ7l5VfBCRoYkl7tomHA\",\"name\":\"apartmentscom\"},{\"umid\":\"229336575\",\"name\":\"bandsintown\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=bandsintown.com&sz=64\"},{\"umid\":\"700782567\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=clickbus.com.br&sz=64\",\"name\":\"clickbus\"},{\"name\":\"coinbase\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=coinbase.com&sz=64\",\"umid\":\"692992785\"},{\"umid\":\"900883004\",\"icon_uri\":\"https://www.gstatic.com/lamda/images/tools/logo_fever_2dda28d8d96d128169489.jpg\",\"name\":\"fever\"},{\"name\":\"getninjas\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=getninjas.com.br&sz=64\",\"umid\":\"906780208\"},{\"name\":\"getyourguide\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=getyourguide.com&sz=64\",\"umid\":\"521132125\"},{\"umid\":\"170468956\",\"name\":\"goodrx\",\"icon_uri\":\"https://images.ctfassets.net/4f3rgqwzdznj/6aPqDDuIpaMZcg8Gqqc59E/cdfb20f2037dee689c3a6b27deb3bed6/GoodRx_logo.png?w=512&h=512&fm=png\"},{\"icon_uri\":\"https://lh3.googleusercontent.com/3qNnT3-Ez81EmD9PglQeOBXhC0_MljxKeLwZYczq3NHa3_ZhomjM_2FYxIna7kTZ9ek\",\"umid\":\"400712977\",\"name\":\"homh\"},{\"name\":\"interactivebrokers\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=ibkr.com&sz=64\",\"umid\":\"377356219\"},{\"name\":\"movida\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=movida.com.br&sz=64\",\"umid\":\"982099113\"},{\"icon_uri\":\"https://lh3.googleusercontent.com/SmKvTxrnfwWhAY-AmjqMASteU7WyCj5uz86Ag_5CQl9GO2EexFiXL8Yv7l1HYdQj2w\",\"umid\":\"609609983\",\"name\":\"olx\"},{\"icon_uri\":\"https://www.gstatic.com/lamda/images/tools/logo_picsart_47fb14ba1ad15c0ae9662.png\",\"name\":\"picsart\",\"umid\":\"106152521\"},{\"name\":\"realtor\",\"umid\":\"875856631\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=realtor.com&sz=64\"},{\"name\":\"seatgeek\",\"icon_uri\":\"https://lh3.googleusercontent.com/UQPL8lZMCan1nojOTQN1b4dYqVxWCShrCSUdLkQ1yoq5KaEEEjimnoDT3C41YRwPXZk\",\"umid\":\"681971427\"},{\"umid\":\"788271576\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=strava.com&sz=64\",\"name\":\"strava\"},{\"icon_uri\":\"https://www.gstatic.com/lamda/images/tools/logo_thumbtack_light_cddb78567f46a154ca30.png\",\"name\":\"thumbtack\",\"umid\":\"218040109\"},{\"umid\":\"438860541\",\"icon_uri\":\"https://www.gstatic.com/lamda/images/tools/logo_ticketmaster_5903d8fb81ed6cdf74e29ba7e235f5ce.webp\",\"name\":\"ticketmaster\"},{\"icon_uri\":\"https://www.google.com/s2/favicons?domain=turbotax.intuit.com&sz=64\",\"name\":\"turbotax\",\"umid\":\"428519637\"},{\"icon_uri\":\"https://www.google.com/s2/favicons?domain=zillow.com&sz=64\",\"name\":\"zillow\",\"umid\":\"628684133\"},{\"icon_uri\":\"https://www.google.com/s2/favicons?domain=zocdoc.com&sz=64\",\"name\":\"zocdoc\",\"umid\":\"648291735\"}]}}"
+          "name": "udla::last-ei",
+          "value": "[\"qswca47bMsDg1e8P89zd4AI\",\"6Mwca5nzI-Kevr0PqJ67kQ4\",\"hc0ca-ixKffDvr0PmevzKA\"]"
+        },
+        {
+          "name": "sb_wiz.pq_tm_hp",
+          "value": "1797307759657"
+        },
+        {
+          "name": "udla::iks",
+          "value": "1"
+        },
+        {
+          "name": "sb_wiz.pq",
+          "value": "báo giá trần nhựa nano"
+        },
+        {
+          "name": "rkLudSA403",
+          "value": "DcAvZxyPabM2l_qCuMUFYkKpHz50OlIomNFhG8xAqDbX1Egs07xjWbanMhkaawRLf9_QUCeqCSox5rhpHpxZbIDFdO0T9whY5nHRmtGTTF0uq6-k4mq4HS6MMOKIGJ1cm7-7JfWeFZa0QUV2mUtbuLO2STEjE0eTsLI2TFmfpRmgrLtP5S01Vn6h0UrbT3fZx1K33AGdqt9_RsZCBcWU2M5eUUEoTgPXrGEd-cSsx-wdHykvxnE5_nrontKdOSHZ0NQQPR_pabxZ9NFQIJntRULWPunmAAlgGFkPFQ2OBLGl_wSrJUmD67mq6E7fLc-R_xXNAAnaZtxYy6d4jGWlO_jNeYlbWTgPoTLQw0p5M_krVo-8wRvN5_N3QvEF0cVgzGufx6lmqdwTSNFsTEFYw__hgQarxdQBTN4xURJwd5qSjUeL4i22dwBwRs-H1RAJLZrz3UqCTTjX_rypgubF5X6xbpjXy425dUo2Vig0rZ4ozhI7Nc_e0Hznw0K9274qsgGRAx5BQaSJyG7xtTOsUy20JNIeb0_2N7ejUubMvvOMrf-wnr5Xur46pq0qr_DIT6mNdqM0VkjnLQr7xvjO-UTPI7dtECZNoMjXgFu_4D5b8wh3K4PHMzTQTLLuz7gC0eFe-tss-hBC_5sBkFqoHyVUqlFIW2JzEP4ZQWu4av0jzy7Kb11040xuN9PYJb3GPhxNCowSRVjWLtTkibHZWhfCSgGiJvBRpD8m0Bzyf9XRO4f0yVNSwkf6h9sunMOUB4Gt3Eb80n3WF16kA6GVt_ztng03u4f2-QR3A2sQqMPCUctuH2W-3VzNexHmfQLZL93ZWHYiDml3Pvz74PYC3OAdnGar8wTWba7c3NANWnjltwa4TQkapUWCsVHd3cF_2hhdfS4uE_D0KL-EXp2JDDBgcecGSiiYfjhnDPyYQWvPJQ5RjancNFd3Adq6ulmtJGbW34mcAL58nj86BKkgmzWvVToB4dRtFefa0usJXSiFa2AUpC6BLyipzW__0F_HERE92cb2WXJdtOgEUMmwHJxry8D1EvIyojNGWiqntPsDEImzGIL5_Owa7hf4JqBFDfr5nFmv8i2lEXnfj9I1YJnjDW41orf4w6VFgV9sQ8ZM7X2QOb9BUKKJ_DgOqYPFHeqlAXEBI5l5RIGHrKNzg6xxl3ULOE17Bh7MhyNHbobRXW0lGmXzDwM9fx1OHrSJMilDnmBb3-RuzFGESPwLfSfDtfsrzplPA83HR4_iHsaHfwU5D7GZMnQhmnqhWGH0Y0dOD9OCX6xsg9VCi5Ai9AS9wswmtDkyfWcPc4u9fL3U-_pMHZnAIJupd9SBZPotNYGLR5Gh1Uhr-QHaeQExhZNNU2wB8tkxpOS5mOxvzLqw9YCHl6Sq-LQYiTuWBT2eDf47dlzmoqAddD83QKJgkDfmurE_4e4VZC_6aYaxsX6WsqvI2D6_Saw6Jx6O-qjfOwdU3QwnDqh8C_RIi7b1tCw-dMKdoh_88P1NzOPo3ND-MjhpF1E2Ccbuve4Y9R0Bc6Dwv2fQZXJeMnH_UMaOQuusXa4gkS7FMgATx0RKVbrbG0ziT5bQpnntCpNn5ItieEURN9MMyC_iSQwDlZ5ZdTEFsrsddJHNMMxznxyhW3zdpqRYl9fVlS_xl37eJBhXjgmNdKjjZ9pUOfMkwkMvOnbDFQlnO-DyictuOlwJEOrxxlubaVI2PHlPEDNNOVs52k4V3_T4aMfz-fDi8hvBjSHgVMiqJP60blKu8wEUYdfiXIC5QD9aUr1VbQO1oJVZM-Zs3qNsUnErNh48HixgD71oST5NCuDxgqWJHGCbZurm3l10uxLYYzhIvh6aoWlyJRniFKZBmYMsYeWEu6fCreahhlp02ineJB2TP1t2fBidIABrEwoHwIIilbjV27_zpMGwPMaSB5PhRCQYTPCha0HNAie2uU5-ZS8EleNhAcXVPId3bApfnBMICwxKPFPzZBGF_H50cFkJvqxB9hENTG9gOUV6p07f7G82nPqux443JWqvUQFFb-V-j695JTLsOpQw9YEXBmtB6hmaGiwTXYEHwtPEofl7JBdYZbtgEbQD86rvC1j7EDTXKJ9BYsLL7Ic0lEjNdX0D65_LblFsrszslry1RXdOH-CXfJT-UpS_yFzqOPMk6TQLlUmnbgO-MJjS3OjCYv2BdM61JvE0d5wkfg6oGGOEbTsLIHzPL8HGwm9yOu5RRYGoWSQG3utdX5gxxkDeX3QCfnPFBnd3TYP909RZU4CDYTxrjIDOXlnM48LCpVInQZOyeyFC-igInk8aOCcnqnXiOiW55QT0AttalqxNvl3S7DMxHgFs-o4etbI0GDlQJD-X03STLSJqvBBCBOvKaTTarxCMLwZYPVqxBsMbUILSbfSsOY5Jbzkm4dTqzmLcJG0e3QOEHFzBFdgJ3mwZujioeHHEYXqzKgRL8SYo6T6BpIyXCIlpkeLGs5uSYDsxVFQdrI3Qy50uBHoWq-6rjEEunKxVEJ0tsxpBfBHShJd16Hx1ovYfgDcdR2Tu5pHxrLJojg9PZ13ZR96Ed18qcYjgrKaltRwZANgKgbYDfMcy5h8jAVspvQn8rqRRVxWdTjDLxquqGTRXB9Iwqdxc_im8iIgMQ2SlxeGDeCzGYclVi2YWzIHLFU2inZg3xDtlfn1GQRfJenkpwWONymIhEujgPAr3HiCEX1nMRPA2kVmky11gtUuAfKCRzVGh1R3ACaDWvwTW2dUaXWr0NvzYJP-odtxLXgunoEimjJyyS27azpDP_7eLIgWWb4u03wR1e1uvgValJKorwIzCrooXm1_ZWZ4LfBaBs_EAphXVE83u_mGhEi81vEHc7Q4R2e3-vVklXd_Be4C19NoyeMBE4qylNrPuhrayA_2b_0bwAzHYpGNYVsrfEgQVGQ0cr1ASkZnKADBGJvEcOv3nq_d0RzEavczi2T-amu-9bhZHObLMieBsPn65mYaOvS0-kFxxK_1WQwqqbGth6R6-pxlRUMC-5FbtmxhrNC8zUK-RYzbAZFjIv_j-DPR7Sj0e14VcwONG0HjgEbCli2EbCWeOcl6MbL4GXLyKSzZWVKK3kMj0dj1OywzDpLdaUXculi9EEV-bJTX2GDAeeBWtx8uLL9SZI6KZYGA5aOBo-Fdj3IrBhG1RfRRGg9qm2G_6xk8zqFuP8YxFbk67elo0a4JbxHSxUOPK_xiqv5BcWw4839SFHWvFc5tskxPvjcS_nIWydj8_JLeP6mvA-L-j8-EC2vou2Q5OnLufVGZCcjCzDrxVFbKBIR28zlp2fU2aTGzTWRmarTeFWLdB4uX2C5QoBxeofHsiQmjzYSC4ycetWkZ7gugkfwnS9fy8L6Zj5plEyxdqDz6oRgp7F-xV5bmfsVda2ycEns4BD0Ugy0ZkNckUn-A6WsZX_AHs9KESXL5H0vc_39auwO5gPiZjy0JC13AGe8Wn4hgvviyeKDX4dzy7HBxY0zc"
         },
         {
           "name": "sb_wiz.sr_di",
           "value": "GMP4y9qQpuHFWBiZqYvjkM7q-BwYvYfu7IuNgK1OGIzcmcyH7MqJbxiB-vrdzbzvqxA"
         },
         {
-          "name": "sb_wiz.pq_tm_hp",
-          "value": "1796378097776"
+          "name": "udla::lltsa",
+          "value": "1797043854889"
+        },
+        {
+          "name": "udla::loot",
+          "value": "1797043794865"
+        },
+        {
+          "name": "udla::sr",
+          "value": "0"
+        },
+        {
+          "name": "sb_wiz.zpc.gws-wiz-serp.",
+          "value": "{\"0\":[[\"tấm nhựa giả gỗ ngoài trời\",0,[869,394,871,362,308],{\"zl\":90000}],[\"tấm ốp gỗ nhựa ngoài trời\",0,[869,394,871,362,308],{\"zl\":90000}],[\"giá thanh lam gỗ nhựa ngoài trời\",0,[869,394,871,362,308],{\"zl\":90000}],[\"báo giá trần gỗ nhựa ngoài trời\",0,[869,394,871,362,308],{\"zl\":90000}],[\"giá gỗ nhựa ngoài trời kosmos\",0,[869,394,871,362,308],{\"zl\":90000}],[\"giá cổng gỗ nhựa ngoài trời\",0,[869,394,871,362,308],{\"zl\":90000}],[\"tấm nhựa giả gỗ ốp tường trong nhà\",0,[869,394,871,362,308],{\"zl\":90000}],[\"tấm nhựa giả gỗ ốp trần ngoài trời\",0,[869,394,871,362,308],{\"zl\":90000}],[\"nhựa giả gỗ ốp tường\",0,[869,394,871,362,308],{\"zl\":90000}],[\"gỗ nhựa ốp tường ngoài trời\",0,[869,394,871,362,308],{\"zl\":90000}]],\"1\":{\"ag\":{\"a\":{\"90000\":[\"Liên quan đến nội dung tìm kiếm gần đây\",\"\",\"\",7]}},\"av\":\"13305858127786255747\",\"by\":[{\"umid\":\"751158034\",\"icon_uri\":\"https://www.gstatic.com/apigee-edge/connectors/viator.png\",\"name\":\"viator\"},{\"icon_uri\":\"https://www.google.com/s2/favicons?domain=experian.com&sz=64\",\"umid\":\"825646013\",\"name\":\"experian\"},{\"umid\":\"576370425\",\"name\":\"hrblock\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=hrblock.com&sz=64\"},{\"name\":\"localiza\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=localiza.com&sz=64\",\"umid\":\"611861196\"},{\"umid\":\"132100238\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=adobe.com&sz=64\",\"name\":\"adobe\"},{\"icon_uri\":\"https://www.google.com/s2/favicons?domain=albertsons.com&sz=64\",\"name\":\"albertsons\",\"umid\":\"331715476\"},{\"umid\":\"965231999\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=bigbasket.com&sz=64\",\"name\":\"bigbasket\"},{\"icon_uri\":\"https://www.google.com/s2/favicons?domain=carrefour.com.br&sz=64\",\"umid\":\"899058104\",\"name\":\"carrefour\"},{\"name\":\"calm\",\"umid\":\"843319859\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=calm.com&sz=64\"},{\"umid\":\"956064194\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=fandango.com&sz=64\",\"name\":\"fandango\"},{\"icon_uri\":\"https://www.google.com/s2/favicons?domain=fredmeyer.com&sz=64\",\"umid\":\"577505061\",\"name\":\"fredmeyer\"},{\"icon_uri\":\"https://www.google.com/s2/favicons?domain=instamart.in&sz=64\",\"umid\":\"622141986\",\"name\":\"instamart\"},{\"umid\":\"535446415\",\"name\":\"kingsoopers\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=kingsoopers.com&sz=64\"},{\"icon_uri\":\"https://www.google.com/s2/favicons?domain=kroger.com&sz=64\",\"name\":\"kroger\",\"umid\":\"760635250\"},{\"name\":\"peloton\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=onepeloton.com&sz=64\",\"umid\":\"472861794\"},{\"name\":\"safeway\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=safeway.com&sz=64\",\"umid\":\"762910803\"},{\"name\":\"shaws\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=shaws.com&sz=64\",\"umid\":\"492828547\"},{\"icon_uri\":\"https://www.google.com/s2/favicons?domain=swiggy.com&sz=64\",\"umid\":\"612584656\",\"name\":\"swiggy\"},{\"name\":\"target\",\"umid\":\"452264765\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=target.com&sz=64\"},{\"umid\":\"191396498\",\"name\":\"zepto\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=zepto.com&sz=64\"},{\"umid\":\"508961876\",\"name\":\"androiddevsummit\",\"icon_uri\":\"https://lh3.googleusercontent.com/3GpU00eA8LUyIcRlR9TuX317QPT7VxX0e6iuA7ZX_yBXKX1vXWma9btmH757ievZBLw\"},{\"icon_uri\":\"https://www.google.com/s2/favicons?domain=urbancompany.com&sz=64\",\"umid\":\"905961806\",\"name\":\"urbancompany\"},{\"name\":\"alltrails\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=alltrails.com&sz=64\",\"umid\":\"394817265\"},{\"name\":\"angi\",\"umid\":\"480828052\",\"icon_uri\":\"https://lh3.googleusercontent.com/74CjZGJK-G0t85oGWVaRWkphK_sY8bai4ZGhz_QBjnbta20fGFDbwKs6u-7NnxZ48ls\"},{\"icon_uri\":\"https://lh3.googleusercontent.com/O9FB7V1j6kxgeYyo0jOHWSJqn8U-qDcNemJ_KQbkZMqTNOPzXZX7QDbmsFLJmlR0Imo\",\"name\":\"apartmentlist\",\"umid\":\"181894810\"},{\"umid\":\"412746582\",\"icon_uri\":\"https://lh3.googleusercontent.com/VsmVcTF0gHfajjlKTcH-ROa-2M8UHbGOXX4HSxNzmZk-ipMQ7l5VfBCRoYkl7tomHA\",\"name\":\"apartmentscom\"},{\"umid\":\"229336575\",\"name\":\"bandsintown\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=bandsintown.com&sz=64\"},{\"umid\":\"700782567\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=clickbus.com.br&sz=64\",\"name\":\"clickbus\"},{\"name\":\"coinbase\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=coinbase.com&sz=64\",\"umid\":\"692992785\"},{\"umid\":\"900883004\",\"icon_uri\":\"https://www.gstatic.com/lamda/images/tools/logo_fever_2dda28d8d96d128169489.jpg\",\"name\":\"fever\"},{\"name\":\"getninjas\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=getninjas.com.br&sz=64\",\"umid\":\"906780208\"},{\"name\":\"getyourguide\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=getyourguide.com&sz=64\",\"umid\":\"521132125\"},{\"umid\":\"170468956\",\"name\":\"goodrx\",\"icon_uri\":\"https://images.ctfassets.net/4f3rgqwzdznj/6aPqDDuIpaMZcg8Gqqc59E/cdfb20f2037dee689c3a6b27deb3bed6/GoodRx_logo.png?w=512&h=512&fm=png\"},{\"icon_uri\":\"https://lh3.googleusercontent.com/3qNnT3-Ez81EmD9PglQeOBXhC0_MljxKeLwZYczq3NHa3_ZhomjM_2FYxIna7kTZ9ek\",\"umid\":\"400712977\",\"name\":\"homh\"},{\"name\":\"interactivebrokers\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=ibkr.com&sz=64\",\"umid\":\"377356219\"},{\"name\":\"movida\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=movida.com.br&sz=64\",\"umid\":\"982099113\"},{\"icon_uri\":\"https://lh3.googleusercontent.com/SmKvTxrnfwWhAY-AmjqMASteU7WyCj5uz86Ag_5CQl9GO2EexFiXL8Yv7l1HYdQj2w\",\"umid\":\"609609983\",\"name\":\"olx\"},{\"icon_uri\":\"https://www.gstatic.com/lamda/images/tools/logo_picsart_47fb14ba1ad15c0ae9662.png\",\"name\":\"picsart\",\"umid\":\"106152521\"},{\"name\":\"realtor\",\"umid\":\"875856631\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=realtor.com&sz=64\"},{\"name\":\"seatgeek\",\"icon_uri\":\"https://lh3.googleusercontent.com/UQPL8lZMCan1nojOTQN1b4dYqVxWCShrCSUdLkQ1yoq5KaEEEjimnoDT3C41YRwPXZk\",\"umid\":\"681971427\"},{\"umid\":\"788271576\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=strava.com&sz=64\",\"name\":\"strava\"},{\"icon_uri\":\"https://www.gstatic.com/lamda/images/tools/logo_thumbtack_light_cddb78567f46a154ca30.png\",\"name\":\"thumbtack\",\"umid\":\"218040109\"},{\"umid\":\"438860541\",\"icon_uri\":\"https://www.gstatic.com/lamda/images/tools/logo_ticketmaster_5903d8fb81ed6cdf74e29ba7e235f5ce.webp\",\"name\":\"ticketmaster\"},{\"icon_uri\":\"https://www.google.com/s2/favicons?domain=turbotax.intuit.com&sz=64\",\"name\":\"turbotax\",\"umid\":\"428519637\"},{\"icon_uri\":\"https://www.google.com/s2/favicons?domain=zillow.com&sz=64\",\"name\":\"zillow\",\"umid\":\"628684133\"},{\"icon_uri\":\"https://www.google.com/s2/favicons?domain=zocdoc.com&sz=64\",\"name\":\"zocdoc\",\"umid\":\"648291735\"}]}}"
+        },
+        {
+          "name": "sb_wiz.zpc.",
+          "value": "{\"0\":[[\"tử vi 12 cung hoàng đạo\",0,[3,143,362,308],{\"zf\":33,\"zl\":90000,\"zp\":{\"gs_ss\":\"1\"}}],[\"metro\",0,[3,143,362,308],{\"zl\":90000,\"zp\":{\"gs_ss\":\"1\"},\"zf\":33}],[\"ibrahim maza\",46,[3,143,362,308],{\"zs\":\"data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3N//AABEIACoAKgMBIgACEQEDEQH/xAAcAAEAAQQDAAAAAAAAAAAAAAAHBQEDBAYAAgj/xAAuEAACAQMDAgUDAwUAAAAAAAABAgMABBEFEiEGMRMiQVGBMmFxFBWRByOhscH/xAAYAQACAwAAAAAAAAAAAAAAAAADBAECBf/EABwRAAICAwEBAAAAAAAAAAAAAAECAAMREiExE//aAAwDAQACEQMRAD8APdoq01oZ3WONSzuwVVHck8AVfSRJlyver+nSiDU7OWTIWOdHJDbSMMD39PzWUpZWmicESM13SNS0CWOLVrD9MZMlQzhiQO/0k4PasTYAQVztIyM0yahb6dqFvHZXdsn98hnjldi2/wBSMnj4oq1GzW3v7uKGPw0Sd1EYOdmGIxn4p/6A8MXNZU+zBxiuZrsRiqVJWWDSqs8TDaeKQ+kehbrqGwg1C7uI7W0mz4S8+JKo4LDggD7859u1HbpNL5IlZpHO1FA5JPAAr1Ja2yaZBaaeu1Rb2scQCjAUKADR7qUZgSIklja4BmjXXS1xp2pLHpunyTuikCdju8TnIZmY8Hkg554GPQVW/wCgEvRLNfSW/wCskLSStExjKnuccEP+WA+K2iy1GS66gvVW8j/S2yoskIjIKu2GBLevHoPfn7YGr6wVLw2zZ8wDnvwzY/7VBUveSWdioGTyDXUXT82kXCK7CSKUExSAYzjupHowyMj7ioQxN7Uu/wBVLFT0dJfwoEe2vEmkIz5lbKH+S6miJdSiwM0JtkOAMiFrbZRseyZ6N086l1Tp8OVCRyid8nusfnI+cY+aU9IYx9Ym0jLiCW2ldostsRlkjAwMkDgntihO2lkhuo5IZHjkVwVdGwR+DSX0bcTSde7ZJpHAsJThmJ5Lx5NM25Ngg6tfk3OzbdLkJ1Zdl1bl7q4k8QHwgzqgUbWA53DnC8kLjceMVItbARSnapV1GSByR6DPuT/Hes64Y7jyfpX/AFVu7VUgQIoUHcSAMZO3vUiBVSPTD3qf9w1XQuoLaW+lkjtlljSJI1RGMTZPlHfhD3zjuPShKnjpcl9b1lWO5f3yYYPsVXI/yaB1+kfihKTk5jLgAAif/9k=\",\"zf\":33,\"zp\":{\"gs_ssp\":\"eJzj4tVP1zc0LLQ0rkiKrzQyYPTiyUwqSszIzFXITaxKBACA0wks\"},\"zh\":\"Ibrahim Maza\",\"zi\":\"Cầu thủ bóng đá\",\"zl\":90000,\"lm\":[]}],[\"thời tiết tphcm\",0,[3,143,362,308],{\"zf\":33,\"zl\":90000,\"zp\":{\"gs_ss\":\"1\"}}],[\"sa mạc atacama chile\",46,[3,143,362,308],{\"zp\":{\"gs_ssp\":\"eJzj4tDP1TcwNDRPN2D0EitOVMh9uGthskJiSWJyYm6iQnJGZk4qALmKC6w\"},\"zf\":33,\"zs\":\"data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3N//AABEIACoAKgMBIgACEQEDEQH/xAAaAAABBQEAAAAAAAAAAAAAAAAGAgMEBQcB/8QAMBAAAQMDAwEGBAcBAAAAAAAAAQIDEQAEIRIxQQUGEyJRcYFhkaHwIyRDU6Kx4RT/xAAZAQADAQEBAAAAAAAAAAAAAAABBAUCAwD/xAAgEQACAQMEAwAAAAAAAAAAAAAAAQIRITEDBBIyIkHw/9oADAMBAAIRAxEAPwAJUlu+tgSrKxpUefgaobllds8UOA+vBqT2dv2rR0N3+r/nUCkLG4miG4tG3VpWXNSN0uoyP84rO5hwnySswafnGjygRE+URSwVHA25iiZ6yt1sK7xIUgSQvTkY4O/tQ28hLLiVNKLrCsoXGFCBPyml06hlpuIosOaCUjE8c0nUf3/7qS0+Ftr044E0wpbknw8+QombEJ90aNA2p3pfVr7pTgVbvLDc5TM/TmoCzmaShRmaqN1ZhKho3TepW/V2RpS23dETjAcAHHkquv8AR2bu3KVNqQCSoL0YKo8/vahfsi4G+tNoB8BIMeuDWl9JRZBm5tr24caJMtHu58UGAfpU/c6ajJONqjOjJyi1L0ZzedNFsr8uuZ3QTHyPNcF21Am3QT8UAmrzrag2i4GkSjAIyDVAnQEgGJA8q4xurgnBJ2B+JNOttyQVbVynf0PeqyQuyz7Itd72hbAI8InPMZrRLhPePrd2kwTO+5n2iKz/ALGY63I3CDFH7/iuzqzjn1pHd9kvssa2+GD3ab8G2aZbUlLjxJUZyU5+/cVSBgx4QSOD51Y9aE3sHbWkfzqqUTqOTvS8cHp9j//Z\",\"zl\":90000,\"zh\":\"sa mạc atacama chile\",\"zi\":\"Hoang mạc Atacama — Hoang mạc ở Chile\",\"lm\":[]}],[\"ios 27.3\",0,[3,143,362,308],{\"zf\":33,\"zl\":90000,\"zp\":{\"gs_ss\":\"1\"}}],[\"tỷ giá usd\",0,[3,143,362,308],{\"zl\":90000,\"zp\":{\"gs_ss\":\"1\"},\"zf\":33}],[\"nhận định adelaide united\",0,[3,143,362,308],{\"zf\":33,\"zp\":{\"gs_ss\":\"1\"},\"zl\":90000}],[\"thời tiết miền bắc\",0,[3,143,362,308],{\"zf\":33,\"zl\":90000,\"zp\":{\"gs_ss\":\"1\"}}],[\"hạnh phúc nào cũng đẹp lyrics\",0,[3,143,362,308],{\"zf\":33,\"zl\":90000,\"zp\":{\"gs_ss\":\"1\"}}],[\"thi vào 10\",0,[3,143,362,308],{\"zp\":{\"gs_ss\":\"1\"},\"zl\":90000,\"zf\":33}],[\"xsmn hôm xổ số miền nam\",0,[3,143,362,308],{\"zl\":90000,\"zp\":{\"gs_ss\":\"1\"},\"zf\":33}],[\"man city vs bradford city\",0,[3,143,362,308],{\"zf\":33,\"zl\":90000,\"zp\":{\"gs_ss\":\"1\"}}],[\"phim vân sở lệnh\",0,[3,143,362,308],{\"zf\":33,\"zp\":{\"gs_ss\":\"1\"},\"zl\":90000}],[\"viện pháp y tâm thần trung ương\",0,[3,143,362,308],{\"zl\":90000,\"zp\":{\"gs_ss\":\"1\"},\"zf\":33}]],\"1\":{\"av\":\"7154225761339696792\",\"ag\":{\"a\":{\"8\":[\"Nội dung tìm kiếm thịnh hành\"],\"90000\":[\"Nội dung tìm kiếm thịnh hành\",\"\",\"\",10]}}}}"
+        },
+        {
+          "name": "udla::ltp",
+          "value": "1797043609947"
+        },
+        {
+          "name": "sb_wiz.dhp.",
+          "value": "CjMKKGLDoW8gZ2nDoSBzw6BuIGfhu5cgbmjhu7FhIG5nb8OgaSB0cuG7nWkgBSiJuoW_pzQKJwocYsOhbyBnacOhIHRy4bqnbiBuaOG7sWEgbmFubyABKKz4j7-nNAo0Ciliw6FvIGdpw6EgZ2nDoG4gaG9hIHBlcmdvbGEgbmdvw6BpIHRy4budaSABKNLOgL-nNAovCiRiw6FvIGdpw6EgduG7iSBn4buXIG5o4buxYSBiYW4gY8O0bmcgASi9__a-pzQKKQoeZ2nDoSB24bqtdCB0xrAgaHdvb2QgdOG6oWkga2hvIAEouZbpvqc0CjUKKmLDoW8gZ2nDoSB0cuG6p24gZ-G7lyBuaOG7sWEgbmdvw6BpIHRy4budaSABKMzS5b6nNAoqCh9nacOhIHbhu4kgZ-G7lyBuaOG7sWEgbMOzdCBzw6BuIAEotdHdvqc0CjgKLWLDoW8gZ2nDoSBsYW0gc8OzbmcgZ-G7lyBuaOG7sWEgbmdvw6BpIHRy4budaSABKPmP176nNAosCiFnacOhIHRoaSBjw7RuZyB0cuG6p24gbmjhu7FhIG5hbm8gAyjWyLq-pzQKKwogYsOhbyBnacOhIGfhu5cgbmjhu7FhIGh3b29kIDIwMjYgASj2ocG-pzQKLAohYsOhbyBnacOhIGLDoG4gZ2jhur8gc8OibiB2xrDhu51uIAQoqvyvvqc0CjMKKGdpw6EgdGhhbmggbGFtIGfhu5cgbmjhu7FhIG5nb8OgaSB0cuG7nWkgASi0gr6-pzQKNQoqYsOhbyBnacOhIGPhu5VuZyBn4buXIG5o4buxYSBuZ2_DoGkgdHLhu51pIAEoj463vqc0CikKHmdpw6EgZ-G7lyBuaOG7sWEgbmdvw6BpIHRy4budaSABKMjLs76nNAo4Ci1iw6FvIGdpw6EgdGhpIGPDtG5nIGfhu5cgbmjhu7FhIG5nb8OgaSB0cuG7nWkgAyjv06C-pzQKLgojZ2nDoSBzw6BuIGfhu5cgbmjhu7FhIG5nb8OgaSB0cuG7nWkgASjK9aa-pzQKLgojYsOhbyBnacOhIGfhu5cgbmjhu7FhIG5nb8OgaSB0cuG7nWkgASjdvpm-pzQKKQoeZ2nDoSBzw6BuIG5o4buxYSBuZ2_DoGkgdHLhu51pIAEoorOJvqc0CioKH3Ry4bqnbiBuaOG7sWEgbmFubyBnaeG6rXQgY-G6pXAgBSjTzIibpzQKIwoYdHLhuqduIG5o4buxYSBnaeG6oyBn4buXIAIojtmAm6c0CisKIGtodW5nIHjGsMahbmcgdHLhuqduIG5o4buxYSBuYW5vIAIojvv4mqc0CicKHHRoaSBjw7RuZyB0cuG6p24gbmjhu7FhIG5hbm8gAijyk_GapzQKIgoXbmjhu7FhIG5hbm8g4buRcCB0cuG6p24gAii7-OmapzQKGwoQdHLhuqduIGxhbSBzw7NuZyACKN_x4ZqnNAooCh3hu5FwIHRy4bqnbiBuaOG7sWEgZ2nhuqMgZ-G7lyACKNH8zZqnNAolChp0cuG6p24gbmjhu7FhIG5hbm8gcGjhurNuZyACKKXJwpqnNAocChF04bqlbSDhu5FwIHRy4bqnbiACKMyVkpqnNAoiChd0cuG6p24gbmjhu7FhIHbDom4gZ-G7lyACKOj-ipqnNAodChJnacOhIHRy4bqnbiBuaOG7sWEgAijn1oeapzQKIwoYdOG6pW0gbmjhu7FhIOG7kXAgdHLhuqduIAIo7cb_mac0ChYKC3Ry4bqnbiBuYW5vIAIopLTymac0CicKHGLDoW8gZ2nDoSB0cuG6p24gZ-G7lyBuaOG7sWEgAiiP6e6ZpzQKIwoYdOG6pW0gdHLhuqduIG5o4buxYSBuYW5vIAIosaTcmac0CiMKGG3huqt1IHRy4bqnbiBuYW5vIMSR4bq5cCACKMLQ05mnNAodChJ0cuG6p24gZ-G7lyBuaOG7sWEgAiiv_aOZpzQKJgobdGhhbmggxJFhIG7Eg25nIGfhu5cgbmjhu7FhIAMolvnhxKY0Ci4KI3RoYW5oIGxhbSBn4buXIG5o4buxYSBuZ2_DoGkgdHLhu51pIAUotO7axKY0CjYKK2LDoG4gZ2jhur8gbmdvw6BpIHRy4budaSBjaOG7i3UgbuG6r25nIG3GsGEgAijJydfEpjQKKwogdOG6pW0g4buRcCB0xrDhu51uZyBuYW5vIHBo4bqzbmcgAyiXtMzEpjQKLgojbGFtIHPDs25nIOG7kXAgdHLhuqduIHBow7JuZyBraMOhY2ggAyjsj8TEpjQKHgoTdOG6pW0gcHZjIHbDom4gxJHDoSADKOu_jMSmNAokChln4buXIG5o4buxYSBuZ2_DoGkgdHLhu51pIAUoid37w6Y0Ci8KJGLDoG4gZ2jhur8gY8O0bmcgdmnDqm4gbmdvw6BpIHRy4budaSABKIiOicSmNAo5Ci5iw6FvIGdpw6EgdGhpIGPDtG5nIHThuqVtIG5o4buxYSDhu5FwIHTGsOG7nW5nIAIo9IX4w6Y0CjAKJWLDoG4gZ2jhur8gc8OibiB2xrDhu51uIG5nb8OgaSB0cuG7nWkgAyib8NbDpjQKIAoVdsOhY2ggbmfEg24gbGFtIHPDs25nIAQoyIDBw6Y0CicKHHThu5VuZyBraG8gZ-G7lyBuaOG7sWEgaHdvb2QgAyiQh7rDpjQKGgoPdOG6pW0g4buRcCBuYW5vIAQozNCtw6Y0CjQKKXThuqVtIG5o4buxYSBwdmMgdsOibiDEkcOhIHRyw6FuZyBnxrDGoW5nIAMorfypw6Y0CiAKFWfhu5cgbmjhu7FhIHBo4bunIGFzYSACKKeNksOmNAoiChdnaOG6vyBixINuZyBjw7RuZyB2acOqbiADKLT9icOmNAolChp24buJIGfhu5cgbmjhu7FhIGJhbiBjw7RuZyADKPrN-cKmNAogChVsYW0gc8OzbmcgNCBzw7NuZyBjYW8gAiiy-ePCpjQKHwoUa2VvIGTDoW4gcHZjIDN4LWJvbmQgAiiD8tHCpjQKIQoWaMOgbmcgcsOgbyBn4buXIG5o4buxYSADKOmgzcKmNAopCh5zw6BuIGfhu5cgbmjhu7FhIG5nb8OgaSB0cuG7nWkgBCiWw8DCpjQKKgofbGFtIGNo4bqvbiBu4bqvbmcgbmdvw6BpIHRy4budaSADKIKavcKmNAooCh1iw6FvIGdpw6EgdOG6pW0gcHZjIHbDom4gxJHDoSAEKIiutMKmNAoxCiZiw6FvIGdpw6EgdGhpIGPDtG5nIHRy4bqnbiBuaOG7sWEgbmFubyACKMWLscKmNAoiChdsYW0gc8Ozbmcg4buRcCB0xrDhu51uZyACKJDJgsKmNAovCiRiw6BuIGdo4bq_IG5ow7RtIMSRw7pjIG5nb8OgaSB0cuG7nWkgAiiZt__BpjQKKgofdOG6pW0g4buRcCBsYW0gc8OzbmcgZ2nhuqMgZ-G7lyADKIje8cGmNAoqCh9iw6BuIMSDbiBuZ2_DoGkgdHLhu51pIHBvbHl3b29kIAIo4ZPlwaY0CiwKIXThuqVtIHB2YyB2w6JuIMSRw6EgY-G6qW0gdGjhuqFjaCADKMXB4cGmNAoxCiZi4buZIGLDoG4gZ2jhur8gc8OibiB2xrDhu51uIGNhbyBj4bqlcCACKIOl3sGmNAocChFsYW0gc8OzbmcgMyBzw7NuZyADKNSE28GmNAomCht0aGFuaCBsYW0gaOG7mXAgZ-G7lyBuaOG7sWEgAii2wtfBpjQKKAodYsOgbiBnaOG6vyBjYWZlIG5nb8OgaSB0cuG7nWkgAyishtTBpjQKMwoodOG6pW0gbmjhu7FhIOG7kXAgdMaw4budbmcgcGjDsm5nIGtow6FjaCADKOPKwsGmNAosCiFiw6BuIGdo4bq_IHBvbHl3b29kIG5nb8OgaSB0cuG7nWkgAijgmLjBpjQKHAoRZ-G7lyBuaOG7sWEgaHdvb2QgBCiR56DBpjQKKgofZ2nDoG4gaG9hIHBlcmdvbGEgbmdvw6BpIHRy4budaSACKIntkcGmNAolChpzw6BuIGfhu5cgbmjhu7FhIGjhu5MgYsahaSACKOXPisGmNAovCiR04bqlbSDhu5FwIGfhu5cgbmjhu7FhIG5nb8OgaSB0cuG7nWkgAyiVw4LBpjQKMAolxJHhu5kgYuG7gW4gZ-G7lyBuaOG7sWEgbmdvw6BpIHRy4budaSADKOrJ6cCmNAoqCh9xdXkgY8OhY2ggdsOhbiBzw6BuIGfhu5cgbmjhu7FhIAIok8HcwKY0Ci0KInThuqVtIOG7kXAgYmFuIGPDtG5nIG5nb8OgaSB0cuG7nWkgAyj-3MPApjQKJQoadOG6pW0gbmjhu7FhIOG7kXAgdMaw4budbmcgAyiL37fApjQKGwoQaHdvb2Qgdmnhu4d0IG5hbSACKLS9r8CmNAojChh2w6FjaCB0aXZpIHB2YyB2w6JuIMSRw6EgAyilgKzApjQKKwogY-G7lW5nIGfhu5cgbmjhu7FhIG5nb8OgaSB0cuG7nWkgAii-sKjApjQKMgonYsOhbyBnacOhIHRoaSBjw7RuZyB04bqlbSDhu5FwIHTGsOG7nW5nIAIolLHxxKU0CigKHWdpw6EgdOG6pW0g4buRcCBuZ2_DoGkgdHLhu51pIAIo5bXpxKU0Ch8KFGdpw6EgdOG6pW0g4buRcCBuYW5vIAIo6YjmxKU0CikKHmLDoW8gZ2nDoSB04bqlbSDhu5FwIGxhbSBzw7NuZyACKIao3sSlNAokChlnacOhIHThuqVtIOG7kXAgbGFtIHPDs25nIAIo7YHXxKU0CjYKK2LhuqNuZyBnacOhIHThuqVtIOG7kXAgdMaw4budbmcgbmjhu7FhIDIwMjYgASjhw8zEpTQKIwoYZ2nDoSB04bqlbSDhu5FwIHTGsOG7nW5nIAIo64rBxKU0CiAKFWdpw6EgY-G7p2EgdOG6pW0g4buRcCACKJvvmcSlNAooCh1iw6FvIGdpw6EgdOG6pW0g4buRcCB0xrDhu51uZyACKIWG_8OlNAoyCidnacOhIHThuqVtIOG7kXAgdMaw4budbmcgYmFvIG5oacOqdSAxbTIgAiij9vXDpTQKGgoPZ2nDoSB04bqlbSDhu5FwIAIoiffsw6U0CiQKGWLDoW8gZ2nDoSB04bqlbSDhu5FwIG5hbm8gAyim393DpTQKIwoYZ2nDoSB04bqlbSBwdmMgdsOibiDEkcOhIAIohtvVw6U0CikKHmdpw6EgdGhpIGPDtG5nIHThuqVtIOG7kXAgbmFubyABKKmT0sOlNAouCiNnacOhIHThuqVtIOG7kXAgdMaw4budbmcgZ2nhuqMgZ-G7lyABKPPRzsOlNAofChRiw6FvIGdpw6EgdOG6pW0g4buRcCACKM6gxcOlNAotCiJiw6FvIGdpw6EgdOG6pW0g4buRcCBuZ2_DoGkgdHLhu51pIAEos4XSpaU0CiAKFWfhu5cgbmjhu7FhIGNvbXBvc2l0ZSABKLG54pylNAowCiVjw6FjaCBsw6BtIHRy4bqnbiBuaOG7sWEgbmFubyBwaOG6s25nIAEooPjZnKU0"
         },
         {
           "name": "sb_wiz.sc_pq",
           "value": ""
+        }
+      ]
+    },
+    {
+      "origin": "https://hwood.vn",
+      "localStorage": [
+        {
+          "name": "_gcl_ls",
+          "value": "{\"schema\":\"gcl\",\"version\":1,\"gcl_ctr\":{\"value\":{\"value\":0,\"timeouts\":0,\"errors\":0,\"eopCount\":0,\"creationTimeMs\":1796432797411},\"expires\":1804208797411},\"gsid_dc\":{\"value\":{\"joinId\":\"ua6ZkEmEqWInpGdERVT_vB2qklUSdDcWSA\",\"lastJoinedTimeMs\":1797307622041},\"expires\":1797307922041},\"last_convs\":{\"value\":[],\"expires\":1804399000512}}"
+        }
+      ]
+    },
+    {
+      "origin": "https://www.google.com",
+      "localStorage": [
+        {
+          "name": "_grecaptcha",
+          "value": "09AKhCRwgoKKbKV2iHgrOOy9sKoO6XdiYMHUpHzSzdBsO9WXKLvSoqWucrOXBLOdL6rlpPy02nIhuBDttfVmn8vTWbjzonV8GzATukB6XuCb-JA6LqI-nnZ-si5fRZk1Gg"
         },
         {
-          "name": "sb_wiz.pq",
-          "value": "tấm nhựa giả gỗ ngoài trời"
+          "name": "rc::a",
+          "value": "cDNvMzh6ZThxaA=="
+        },
+        {
+          "name": "rc::f",
+          "value": "0aAI0srIvlRdQKM7Sh9v5wfDddNeNen3I4S9vtGZpzZFmwUfPc-613o2zle6q0UdbEJQrelbw"
         }
       ]
     },
@@ -184,12 +435,21 @@
       "origin": "https://www.youtube.com",
       "localStorage": [
         {
-          "name": "yt-icons-last-purged",
-          "value": "1791798890324"
+          "name": "ytidb::LAST_RESULT_ENTRY_KEY",
+          "value": "{\"data\":{\"hasSucceededOnce\":true},\"expiration\":1799899593592,\"creation\":1797307593592}"
         },
         {
-          "name": "ytidb::LAST_RESULT_ENTRY_KEY",
-          "value": "{\"data\":{\"hasSucceededOnce\":true},\"expiration\":1798970102450,\"creation\":1796378102450}"
+          "name": "yt-icons-last-purged",
+          "value": "1791798890324"
+        }
+      ]
+    },
+    {
+      "origin": "https://challenges.cloudflare.com",
+      "localStorage": [
+        {
+          "name": "cf.turnstile.u",
+          "value": "Cggft4DMrHVg09-RZxLO5rJ8gbWD4mgyIw_mVwOHPXz0eVdyIutU0EVOD8USExwKLteIXrhTzEP4k0KneeCUANB7awham4uXo-5bNzrCaw"
         }
       ]
     }
