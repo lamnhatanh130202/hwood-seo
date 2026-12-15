@@ -142,13 +142,44 @@ def score_wp_post_html(title: str, content_html: str) -> dict:
     }
 
 
-def audit_wp_posts_batch(posts: list, post_type: str = "posts") -> dict:
+def _fetch_post_content_html(wp_site_url: str, post_type: str, pid: int, wp_username: str = "", royal_api_key: str = "") -> str:
+    if not wp_site_url or not pid:
+        return ""
+    try:
+        import requests
+        headers_get = {
+            "Authorization": f"Bearer {royal_api_key}",
+            "X-Royal-MCP-API-Key": royal_api_key,
+        } if royal_api_key else {}
+        clean_pass = royal_api_key.replace(" ", "").strip() if royal_api_key else ""
+        auth_item = (wp_username.strip(), clean_pass) if (wp_username and clean_pass) else None
+        r = requests.get(
+            f"{wp_site_url.rstrip('/')}/wp-json/wp/v2/{post_type}/{pid}",
+            auth=auth_item,
+            headers=headers_get,
+            timeout=12,
+        )
+        if r.status_code == 200:
+            return r.json().get("content", {}).get("rendered", "") or ""
+    except Exception:
+        pass
+    return ""
+
+
+def audit_wp_posts_batch(
+    posts: list,
+    post_type: str = "posts",
+    wp_site_url: str = "",
+    wp_username: str = "",
+    royal_api_key: str = "",
+) -> dict:
     """
     Trả về dict {pid: audit_result}.
     Bài nào đã có trong cache và cùng `modified` thì dùng lại ngay, không quét lại.
     """
     cache = load_audit_cache()
     results = {}
+    to_fetch = []
     dirty = False
 
     for post in posts:
@@ -159,17 +190,40 @@ def audit_wp_posts_batch(posts: list, post_type: str = "posts") -> dict:
         modified = post.get("modified", "") or post.get("date", "")
         cached = cache.get(cache_key)
 
-        if isinstance(cached, dict) and cached.get("modified") == modified and "score" in cached:
+        if isinstance(cached, dict) and cached.get("modified") == modified and cached.get("word_count", 0) > 0:
             results[pid] = cached
             continue
 
-        title = post.get("title", {}).get("rendered", "")
         content_html = post.get("content", {}).get("rendered", "")
-        audit_res = score_wp_post_html(title, content_html)
-        audit_res["modified"] = modified
-        cache[cache_key] = audit_res
-        results[pid] = audit_res
-        dirty = True
+        if content_html:
+            title = post.get("title", {}).get("rendered", "")
+            audit_res = score_wp_post_html(title, content_html)
+            audit_res["modified"] = modified
+            cache[cache_key] = audit_res
+            results[pid] = audit_res
+            dirty = True
+        else:
+            to_fetch.append(post)
+
+    if to_fetch and wp_site_url:
+        import concurrent.futures
+
+        def _worker(p):
+            pid = p.get("id")
+            c_html = _fetch_post_content_html(wp_site_url, post_type, pid, wp_username, royal_api_key)
+            return p, c_html
+
+        with concurrent.futures.ThreadPoolExecutor(max_workers=5) as ex:
+            for p, c_html in ex.map(_worker, to_fetch):
+                pid = p.get("id")
+                title = p.get("title", {}).get("rendered", "")
+                modified = p.get("modified", "") or p.get("date", "")
+                audit_res = score_wp_post_html(title, c_html)
+                audit_res["modified"] = modified
+                if c_html:
+                    cache[f"{post_type}_{pid}"] = audit_res
+                    dirty = True
+                results[pid] = audit_res
 
     if dirty:
         save_audit_cache(cache)
