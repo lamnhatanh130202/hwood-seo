@@ -1,0 +1,7073 @@
+{
+  "pages_3386": {
+    "score": 100,
+    "word_count": 1658,
+    "h2_count": 9,
+    "img_count": 59,
+    "missing_alt": 0,
+    "internal_links": 59,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [],
+    "title_len": 13,
+    "modified": "2025-01-21T08:42:47"
+  },
+  "pages_2961": {
+    "score": 75,
+    "word_count": 795,
+    "h2_count": 5,
+    "img_count": 18,
+    "missing_alt": 0,
+    "internal_links": 1,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Bài hơi ngắn (795 từ)",
+      "Ít link nội bộ (1)"
+    ],
+    "title_len": 17,
+    "modified": "2024-12-27T09:16:15"
+  },
+  "pages_2813": {
+    "score": 100,
+    "word_count": 2671,
+    "h2_count": 7,
+    "img_count": 36,
+    "missing_alt": 0,
+    "internal_links": 71,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [],
+    "title_len": 7,
+    "modified": "2024-12-19T08:48:42"
+  },
+  "pages_2276": {
+    "score": 77,
+    "word_count": 465,
+    "h2_count": 3,
+    "img_count": 2,
+    "missing_alt": 0,
+    "internal_links": 2,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Bài hơi ngắn (465 từ)"
+    ],
+    "title_len": 10,
+    "modified": "2024-12-09T16:04:37"
+  },
+  "pages_2274": {
+    "score": 92,
+    "word_count": 1308,
+    "h2_count": 1,
+    "img_count": 8,
+    "missing_alt": 0,
+    "internal_links": 16,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [
+      "Ít thẻ H2 (1)"
+    ],
+    "title_len": 18,
+    "modified": "2024-12-09T16:04:24"
+  },
+  "pages_2272": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 5,
+    "modified": "2024-12-09T16:03:34"
+  },
+  "pages_96": {
+    "score": 67,
+    "word_count": 1114,
+    "h2_count": 8,
+    "img_count": 11,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 10,
+    "modified": "2018-07-31T15:09:30"
+  },
+  "pages_92": {
+    "score": 62,
+    "word_count": 216,
+    "h2_count": 3,
+    "img_count": 3,
+    "missing_alt": 0,
+    "internal_links": 1,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Bài quá ngắn (216 từ)",
+      "Ít link nội bộ (1)"
+    ],
+    "title_len": 7,
+    "modified": "2018-07-31T15:09:16"
+  },
+  "pages_2": {
+    "score": 100,
+    "word_count": 1458,
+    "h2_count": 8,
+    "img_count": 42,
+    "missing_alt": 0,
+    "internal_links": 33,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [],
+    "title_len": 14,
+    "modified": "2018-07-31T04:04:41"
+  },
+  "posts_10423": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 74,
+    "modified": "2026-12-09T16:58:14"
+  },
+  "posts_10357": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 71,
+    "modified": "2026-12-05T11:12:17"
+  },
+  "posts_10292": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 88,
+    "modified": "2026-11-30T15:37:10"
+  },
+  "posts_10282": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 74,
+    "modified": "2026-11-26T13:52:10"
+  },
+  "posts_10259": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 58,
+    "modified": "2026-11-23T16:58:11"
+  },
+  "posts_10229": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 55,
+    "modified": "2026-11-20T16:48:34"
+  },
+  "posts_10205": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 57,
+    "modified": "2026-11-19T11:34:48"
+  },
+  "posts_10155": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 67,
+    "modified": "2026-11-14T17:04:46"
+  },
+  "posts_10081": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 66,
+    "modified": "2026-11-12T14:13:29"
+  },
+  "posts_9966": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 96,
+    "modified": "2026-11-07T16:56:11"
+  },
+  "posts_9937": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 67,
+    "modified": "2026-11-07T13:18:54"
+  },
+  "posts_6792": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 56,
+    "modified": "2026-11-05T13:50:50"
+  },
+  "posts_8544": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 50,
+    "modified": "2026-11-04T10:54:45"
+  },
+  "posts_8021": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 76,
+    "modified": "2026-11-04T10:28:49"
+  },
+  "posts_6025": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 55,
+    "modified": "2026-11-04T01:20:07"
+  },
+  "posts_9887": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 89,
+    "modified": "2026-11-02T15:57:22"
+  },
+  "posts_9874": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 67,
+    "modified": "2026-10-30T16:29:28"
+  },
+  "posts_9831": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 77,
+    "modified": "2026-10-27T10:33:43"
+  },
+  "posts_9793": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 56,
+    "modified": "2026-10-26T08:06:43"
+  },
+  "posts_9744": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 58,
+    "modified": "2026-10-22T16:03:44"
+  },
+  "posts_9712": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 58,
+    "modified": "2026-10-16T09:37:08"
+  },
+  "posts_9656": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 54,
+    "modified": "2026-08-28T17:30:22"
+  },
+  "posts_9616": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 57,
+    "modified": "2026-06-19T11:20:39"
+  },
+  "posts_9607": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 57,
+    "modified": "2026-06-18T16:10:02"
+  },
+  "posts_9597": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 52,
+    "modified": "2026-06-17T16:40:15"
+  },
+  "posts_9587": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 58,
+    "modified": "2026-06-12T15:28:20"
+  },
+  "posts_9576": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 50,
+    "modified": "2026-06-10T16:12:41"
+  },
+  "posts_9571": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 56,
+    "modified": "2026-06-09T16:41:52"
+  },
+  "posts_9564": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 55,
+    "modified": "2026-06-05T16:21:00"
+  },
+  "posts_9514": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 60,
+    "modified": "2026-06-04T16:00:28"
+  },
+  "posts_9487": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 56,
+    "modified": "2026-06-02T16:53:06"
+  },
+  "posts_9478": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 55,
+    "modified": "2026-05-27T15:59:26"
+  },
+  "posts_9468": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 61,
+    "modified": "2026-05-25T16:57:38"
+  },
+  "posts_9458": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 51,
+    "modified": "2026-05-23T12:02:27"
+  },
+  "posts_9448": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 60,
+    "modified": "2026-05-18T17:14:02"
+  },
+  "posts_9432": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 59,
+    "modified": "2026-05-14T17:00:29"
+  },
+  "posts_9374": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 60,
+    "modified": "2026-04-24T16:20:06"
+  },
+  "posts_9360": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 53,
+    "modified": "2026-04-10T16:45:05"
+  },
+  "posts_9332": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 58,
+    "modified": "2026-03-12T16:21:41"
+  },
+  "posts_9309": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 64,
+    "modified": "2026-03-10T16:26:22"
+  },
+  "posts_9302": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 56,
+    "modified": "2026-03-07T16:32:37"
+  },
+  "posts_9281": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 58,
+    "modified": "2026-03-05T17:05:31"
+  },
+  "posts_9258": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 40,
+    "modified": "2026-01-28T15:31:46"
+  },
+  "posts_9246": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 50,
+    "modified": "2026-01-27T16:59:32"
+  },
+  "posts_9232": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 46,
+    "modified": "2026-01-26T15:07:27"
+  },
+  "posts_9228": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 38,
+    "modified": "2026-01-26T10:53:42"
+  },
+  "posts_9210": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 57,
+    "modified": "2026-01-20T15:02:52"
+  },
+  "posts_9197": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 49,
+    "modified": "2026-01-19T14:18:04"
+  },
+  "posts_9200": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 44,
+    "modified": "2026-01-19T11:48:02"
+  },
+  "posts_9170": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 44,
+    "modified": "2026-01-16T16:13:18"
+  },
+  "posts_9167": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 47,
+    "modified": "2026-01-16T09:37:39"
+  },
+  "posts_9158": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 45,
+    "modified": "2026-01-14T17:01:12"
+  },
+  "posts_9140": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 50,
+    "modified": "2026-01-13T17:01:45"
+  },
+  "posts_9128": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 40,
+    "modified": "2026-01-10T15:46:27"
+  },
+  "posts_9117": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 59,
+    "modified": "2026-01-10T09:46:35"
+  },
+  "posts_8972": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 78,
+    "modified": "2025-12-22T16:59:54"
+  },
+  "posts_8911": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 63,
+    "modified": "2025-12-19T15:33:36"
+  },
+  "posts_8895": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 56,
+    "modified": "2025-12-18T16:55:08"
+  },
+  "posts_8836": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 56,
+    "modified": "2025-12-15T17:20:13"
+  },
+  "posts_8617": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 49,
+    "modified": "2025-10-30T15:44:43"
+  },
+  "posts_8578": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 52,
+    "modified": "2025-10-30T13:42:40"
+  },
+  "posts_8581": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 60,
+    "modified": "2025-10-28T17:01:53"
+  },
+  "posts_8542": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 44,
+    "modified": "2025-10-25T15:43:47"
+  },
+  "posts_8557": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 51,
+    "modified": "2025-10-25T15:01:51"
+  },
+  "posts_8468": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 47,
+    "modified": "2025-10-24T13:10:29"
+  },
+  "posts_8514": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 54,
+    "modified": "2025-10-23T16:25:01"
+  },
+  "posts_8495": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 44,
+    "modified": "2025-10-22T16:52:34"
+  },
+  "posts_8487": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 54,
+    "modified": "2025-10-22T16:06:00"
+  },
+  "posts_8429": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 64,
+    "modified": "2025-10-22T13:39:40"
+  },
+  "posts_8455": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 50,
+    "modified": "2025-10-22T10:11:53"
+  },
+  "posts_8459": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 53,
+    "modified": "2025-10-20T16:19:04"
+  },
+  "posts_8396": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 46,
+    "modified": "2025-10-17T14:44:19"
+  },
+  "posts_8385": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 51,
+    "modified": "2025-10-17T09:03:13"
+  },
+  "posts_8399": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 48,
+    "modified": "2025-10-16T16:26:55"
+  },
+  "posts_8383": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 53,
+    "modified": "2025-10-15T17:15:31"
+  },
+  "posts_8299": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 31,
+    "modified": "2025-10-14T16:19:57"
+  },
+  "posts_8295": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 50,
+    "modified": "2025-10-14T14:46:15"
+  },
+  "posts_8199": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 57,
+    "modified": "2025-10-10T13:05:30"
+  },
+  "posts_8169": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 49,
+    "modified": "2025-10-09T15:07:19"
+  },
+  "posts_8182": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 61,
+    "modified": "2025-10-09T14:03:49"
+  },
+  "posts_8113": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 50,
+    "modified": "2025-10-06T17:17:07"
+  },
+  "posts_8116": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 49,
+    "modified": "2025-10-04T17:03:39"
+  },
+  "posts_8115": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 51,
+    "modified": "2025-10-04T15:58:48"
+  },
+  "posts_8094": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 48,
+    "modified": "2025-10-04T14:27:12"
+  },
+  "posts_8067": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 51,
+    "modified": "2025-10-02T15:42:26"
+  },
+  "posts_8024": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 53,
+    "modified": "2025-09-30T16:39:33"
+  },
+  "posts_8028": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 73,
+    "modified": "2025-09-29T16:42:47"
+  },
+  "posts_8004": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 57,
+    "modified": "2025-09-27T09:22:30"
+  },
+  "posts_7995": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 40,
+    "modified": "2025-09-26T16:28:58"
+  },
+  "posts_8007": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 65,
+    "modified": "2025-09-26T15:05:31"
+  },
+  "posts_8000": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 58,
+    "modified": "2025-09-25T17:08:06"
+  },
+  "posts_7973": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 52,
+    "modified": "2025-09-25T15:05:06"
+  },
+  "posts_7985": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 50,
+    "modified": "2025-09-24T17:06:46"
+  },
+  "posts_7972": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 49,
+    "modified": "2025-09-24T16:56:28"
+  },
+  "posts_7975": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 58,
+    "modified": "2025-09-24T16:32:05"
+  },
+  "posts_7963": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 52,
+    "modified": "2025-09-23T15:51:51"
+  },
+  "posts_7925": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 50,
+    "modified": "2025-09-20T14:34:34"
+  },
+  "posts_7930": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 52,
+    "modified": "2025-09-20T10:38:10"
+  },
+  "posts_7908": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 50,
+    "modified": "2025-09-18T16:55:28"
+  },
+  "posts_7907": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 75,
+    "modified": "2025-09-18T16:48:28"
+  },
+  "posts_7887": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 46,
+    "modified": "2025-09-17T17:32:47"
+  },
+  "posts_7891": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 60,
+    "modified": "2025-09-17T17:21:53"
+  },
+  "posts_7871": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 65,
+    "modified": "2025-09-15T13:53:56"
+  },
+  "posts_7862": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 54,
+    "modified": "2025-09-13T15:12:07"
+  },
+  "posts_7848": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 57,
+    "modified": "2025-09-12T17:08:43"
+  },
+  "posts_7849": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 50,
+    "modified": "2025-09-11T17:17:17"
+  },
+  "posts_7785": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 51,
+    "modified": "2025-09-11T08:47:07"
+  },
+  "posts_7802": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 57,
+    "modified": "2025-09-10T10:44:48"
+  },
+  "posts_7770": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 61,
+    "modified": "2025-09-09T16:30:53"
+  },
+  "posts_7804": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 56,
+    "modified": "2025-09-09T15:40:44"
+  },
+  "posts_7795": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 47,
+    "modified": "2025-09-08T17:21:40"
+  },
+  "posts_7787": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 50,
+    "modified": "2025-09-08T16:03:20"
+  },
+  "posts_7755": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 67,
+    "modified": "2025-09-08T09:45:49"
+  },
+  "posts_7726": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 46,
+    "modified": "2025-08-28T13:48:34"
+  },
+  "posts_7696": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 44,
+    "modified": "2025-08-28T10:08:24"
+  },
+  "posts_7656": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 54,
+    "modified": "2025-08-26T15:18:14"
+  },
+  "posts_7654": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 51,
+    "modified": "2025-08-23T16:22:09"
+  },
+  "posts_7661": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 63,
+    "modified": "2025-08-23T13:46:38"
+  },
+  "posts_7625": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 53,
+    "modified": "2025-08-21T13:22:05"
+  },
+  "posts_7604": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 49,
+    "modified": "2025-08-20T09:05:48"
+  },
+  "posts_7618": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 48,
+    "modified": "2025-08-19T16:54:25"
+  },
+  "posts_7575": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 53,
+    "modified": "2025-08-18T17:26:05"
+  },
+  "posts_7578": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 55,
+    "modified": "2025-08-18T17:10:40"
+  },
+  "posts_7565": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 50,
+    "modified": "2025-08-16T14:50:39"
+  },
+  "posts_7540": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 44,
+    "modified": "2025-08-16T14:19:48"
+  },
+  "posts_7528": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 45,
+    "modified": "2025-08-15T17:03:45"
+  },
+  "posts_7524": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 44,
+    "modified": "2025-08-14T14:51:49"
+  },
+  "posts_7516": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 66,
+    "modified": "2025-08-13T15:34:45"
+  },
+  "posts_7510": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 56,
+    "modified": "2025-08-13T14:20:53"
+  },
+  "posts_7504": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 47,
+    "modified": "2025-08-12T14:35:11"
+  },
+  "posts_7488": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 72,
+    "modified": "2025-08-11T17:28:09"
+  },
+  "posts_7444": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 60,
+    "modified": "2025-08-09T14:26:46"
+  },
+  "posts_7447": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 72,
+    "modified": "2025-08-08T16:32:30"
+  },
+  "posts_7428": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 57,
+    "modified": "2025-08-07T16:02:57"
+  },
+  "posts_7402": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 62,
+    "modified": "2025-08-07T10:03:02"
+  },
+  "posts_7380": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 49,
+    "modified": "2025-08-05T16:45:51"
+  },
+  "posts_7367": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 43,
+    "modified": "2025-08-04T15:04:57"
+  },
+  "posts_7342": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 57,
+    "modified": "2025-08-02T16:59:04"
+  },
+  "posts_7326": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 43,
+    "modified": "2025-08-01T16:01:35"
+  },
+  "posts_7306": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 46,
+    "modified": "2025-07-31T11:16:40"
+  },
+  "posts_7249": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 40,
+    "modified": "2025-07-26T14:35:55"
+  },
+  "posts_7238": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 45,
+    "modified": "2025-07-23T16:13:02"
+  },
+  "posts_7154": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 56,
+    "modified": "2025-07-17T16:40:11"
+  },
+  "posts_7135": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 55,
+    "modified": "2025-07-14T14:00:56"
+  },
+  "posts_7078": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 45,
+    "modified": "2025-07-09T13:34:42"
+  },
+  "posts_7003": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 52,
+    "modified": "2025-07-08T17:08:09"
+  },
+  "posts_6863": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 48,
+    "modified": "2025-07-07T16:39:21"
+  },
+  "posts_7043": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 59,
+    "modified": "2025-07-07T16:13:16"
+  },
+  "posts_6901": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 50,
+    "modified": "2025-06-30T09:45:39"
+  },
+  "posts_6732": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 49,
+    "modified": "2025-06-25T12:02:24"
+  },
+  "posts_6670": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 51,
+    "modified": "2025-06-24T13:40:31"
+  },
+  "posts_6641": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 52,
+    "modified": "2025-06-23T14:09:12"
+  },
+  "posts_6583": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 48,
+    "modified": "2025-06-21T11:35:59"
+  },
+  "posts_6573": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 62,
+    "modified": "2025-06-20T16:14:29"
+  },
+  "posts_6550": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 53,
+    "modified": "2025-06-20T14:27:41"
+  },
+  "posts_6541": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 55,
+    "modified": "2025-06-20T10:40:50"
+  },
+  "posts_6510": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 56,
+    "modified": "2025-06-19T15:15:36"
+  },
+  "posts_6509": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 52,
+    "modified": "2025-06-19T13:36:01"
+  },
+  "posts_6466": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 55,
+    "modified": "2025-06-18T11:52:33"
+  },
+  "posts_6428": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 48,
+    "modified": "2025-06-18T09:58:29"
+  },
+  "posts_6441": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 62,
+    "modified": "2025-06-17T16:03:03"
+  },
+  "posts_6405": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 56,
+    "modified": "2025-06-17T11:34:38"
+  },
+  "posts_6402": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 54,
+    "modified": "2025-06-17T10:44:48"
+  },
+  "posts_6374": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 56,
+    "modified": "2025-06-16T13:27:48"
+  },
+  "posts_6334": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 60,
+    "modified": "2025-06-16T09:56:03"
+  },
+  "posts_6303": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 63,
+    "modified": "2025-06-14T11:20:41"
+  },
+  "posts_6276": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 49,
+    "modified": "2025-06-13T16:57:02"
+  },
+  "posts_6239": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 53,
+    "modified": "2025-06-13T09:21:43"
+  },
+  "posts_6221": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 61,
+    "modified": "2025-06-12T14:50:42"
+  },
+  "posts_6158": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 38,
+    "modified": "2025-06-11T13:24:49"
+  },
+  "posts_6159": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 59,
+    "modified": "2025-06-11T11:53:32"
+  },
+  "posts_6127": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 63,
+    "modified": "2025-06-10T16:10:22"
+  },
+  "posts_6117": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 58,
+    "modified": "2025-06-10T14:36:14"
+  },
+  "posts_6113": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 50,
+    "modified": "2025-06-10T13:46:44"
+  },
+  "posts_6090": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 51,
+    "modified": "2025-06-09T16:51:35"
+  },
+  "posts_6034": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 52,
+    "modified": "2025-06-06T09:45:19"
+  },
+  "posts_6015": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 51,
+    "modified": "2025-06-04T14:20:26"
+  },
+  "posts_5991": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 46,
+    "modified": "2025-06-03T13:12:19"
+  },
+  "posts_5979": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 46,
+    "modified": "2025-06-03T10:14:32"
+  },
+  "posts_5969": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 44,
+    "modified": "2025-06-02T16:20:48"
+  },
+  "posts_5919": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 39,
+    "modified": "2025-05-31T14:13:28"
+  },
+  "posts_5892": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 56,
+    "modified": "2025-05-31T10:42:36"
+  },
+  "posts_5888": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 50,
+    "modified": "2025-05-30T15:49:50"
+  },
+  "posts_5859": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 62,
+    "modified": "2025-05-29T11:52:30"
+  },
+  "posts_5845": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 50,
+    "modified": "2025-05-29T10:34:15"
+  },
+  "posts_5832": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 47,
+    "modified": "2025-05-28T16:05:28"
+  },
+  "posts_5801": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 55,
+    "modified": "2025-05-27T13:29:32"
+  },
+  "posts_5751": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 43,
+    "modified": "2025-05-26T16:33:14"
+  },
+  "posts_5753": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 60,
+    "modified": "2025-05-26T16:06:43"
+  },
+  "posts_5762": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 53,
+    "modified": "2025-05-26T16:03:30"
+  },
+  "posts_5741": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 61,
+    "modified": "2025-05-24T14:28:54"
+  },
+  "posts_5724": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 50,
+    "modified": "2025-05-23T14:07:42"
+  },
+  "posts_5621": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 68,
+    "modified": "2025-05-20T14:15:54"
+  },
+  "posts_5587": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 60,
+    "modified": "2025-05-20T11:54:02"
+  },
+  "posts_5302": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 60,
+    "modified": "2025-05-03T14:01:16"
+  },
+  "posts_5285": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 57,
+    "modified": "2025-04-29T15:49:16"
+  },
+  "posts_5280": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 63,
+    "modified": "2025-04-28T16:45:43"
+  },
+  "posts_5275": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 66,
+    "modified": "2025-04-26T17:18:17"
+  },
+  "posts_5273": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 51,
+    "modified": "2025-04-26T16:57:08"
+  },
+  "posts_5266": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 57,
+    "modified": "2025-04-25T16:58:54"
+  },
+  "posts_5259": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 48,
+    "modified": "2025-04-24T16:59:33"
+  },
+  "posts_5254": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 52,
+    "modified": "2025-04-24T14:36:53"
+  },
+  "posts_5244": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 57,
+    "modified": "2025-04-21T16:48:35"
+  },
+  "posts_5240": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 50,
+    "modified": "2025-04-21T15:09:41"
+  },
+  "posts_5224": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 57,
+    "modified": "2025-04-19T16:43:26"
+  },
+  "posts_5219": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 63,
+    "modified": "2025-04-19T14:41:37"
+  },
+  "posts_5189": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 50,
+    "modified": "2025-04-18T11:11:50"
+  },
+  "posts_5179": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 52,
+    "modified": "2025-04-18T10:04:52"
+  },
+  "posts_5173": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 57,
+    "modified": "2025-04-17T17:06:44"
+  },
+  "posts_4899": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 62,
+    "modified": "2025-03-26T13:32:03"
+  },
+  "posts_4869": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 62,
+    "modified": "2025-03-24T16:36:52"
+  },
+  "posts_4852": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 56,
+    "modified": "2025-03-22T16:51:22"
+  },
+  "posts_4775": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 56,
+    "modified": "2025-03-19T16:30:06"
+  },
+  "posts_4753": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 65,
+    "modified": "2025-03-19T10:28:34"
+  },
+  "posts_2395": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 21,
+    "modified": "2024-12-10T13:58:16"
+  },
+  "posts_2393": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 21,
+    "modified": "2024-12-10T13:58:09"
+  },
+  "posts_2391": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 19,
+    "modified": "2024-12-10T13:57:58"
+  },
+  "posts_2390": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 18,
+    "modified": "2024-12-10T13:57:46"
+  },
+  "posts_2389": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 20,
+    "modified": "2024-12-10T13:57:32"
+  },
+  "posts_2388": {
+    "score": 4,
+    "word_count": 0,
+    "h2_count": 0,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài quá ngắn (0 từ)",
+      "Thiếu thẻ H2",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 18,
+    "modified": "2024-12-10T13:57:25"
+  },
+  "san-pham_10452": {
+    "score": 100,
+    "word_count": 1257,
+    "h2_count": 7,
+    "img_count": 2,
+    "missing_alt": 0,
+    "internal_links": 2,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [],
+    "title_len": 33,
+    "modified": "2026-12-12T14:42:36"
+  },
+  "san-pham_10413": {
+    "score": 100,
+    "word_count": 1497,
+    "h2_count": 5,
+    "img_count": 1,
+    "missing_alt": 0,
+    "internal_links": 3,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [],
+    "title_len": 32,
+    "modified": "2026-12-09T15:33:36"
+  },
+  "san-pham_10418": {
+    "score": 100,
+    "word_count": 1480,
+    "h2_count": 5,
+    "img_count": 1,
+    "missing_alt": 0,
+    "internal_links": 3,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [],
+    "title_len": 33,
+    "modified": "2026-12-09T15:00:38"
+  },
+  "san-pham_10394": {
+    "score": 100,
+    "word_count": 1486,
+    "h2_count": 5,
+    "img_count": 1,
+    "missing_alt": 0,
+    "internal_links": 3,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [],
+    "title_len": 32,
+    "modified": "2026-12-08T16:46:41"
+  },
+  "san-pham_10401": {
+    "score": 100,
+    "word_count": 1491,
+    "h2_count": 5,
+    "img_count": 1,
+    "missing_alt": 0,
+    "internal_links": 3,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [],
+    "title_len": 32,
+    "modified": "2026-12-08T16:34:57"
+  },
+  "san-pham_10396": {
+    "score": 100,
+    "word_count": 1406,
+    "h2_count": 5,
+    "img_count": 1,
+    "missing_alt": 0,
+    "internal_links": 3,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [],
+    "title_len": 35,
+    "modified": "2026-12-08T16:13:19"
+  },
+  "san-pham_10389": {
+    "score": 100,
+    "word_count": 1429,
+    "h2_count": 5,
+    "img_count": 1,
+    "missing_alt": 0,
+    "internal_links": 3,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [],
+    "title_len": 31,
+    "modified": "2026-12-08T11:51:33"
+  },
+  "san-pham_10387": {
+    "score": 85,
+    "word_count": 1263,
+    "h2_count": 3,
+    "img_count": 3,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [
+      "Thiếu link nội bộ"
+    ],
+    "title_len": 56,
+    "modified": "2026-12-08T09:34:48"
+  },
+  "san-pham_10354": {
+    "score": 77,
+    "word_count": 841,
+    "h2_count": 3,
+    "img_count": 1,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Thiếu link nội bộ"
+    ],
+    "title_len": 30,
+    "modified": "2026-12-04T13:08:55"
+  },
+  "san-pham_10344": {
+    "score": 77,
+    "word_count": 1041,
+    "h2_count": 3,
+    "img_count": 2,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Thiếu link nội bộ"
+    ],
+    "title_len": 27,
+    "modified": "2026-12-04T11:21:19"
+  },
+  "san-pham_10133": {
+    "score": 92,
+    "word_count": 1013,
+    "h2_count": 6,
+    "img_count": 3,
+    "missing_alt": 0,
+    "internal_links": 4,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [],
+    "title_len": 58,
+    "modified": "2026-11-12T08:46:47"
+  },
+  "san-pham_10128": {
+    "score": 92,
+    "word_count": 1072,
+    "h2_count": 6,
+    "img_count": 3,
+    "missing_alt": 0,
+    "internal_links": 4,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [],
+    "title_len": 59,
+    "modified": "2026-11-11T16:31:17"
+  },
+  "san-pham_10125": {
+    "score": 92,
+    "word_count": 1031,
+    "h2_count": 6,
+    "img_count": 3,
+    "missing_alt": 0,
+    "internal_links": 4,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [],
+    "title_len": 55,
+    "modified": "2026-11-11T16:23:46"
+  },
+  "san-pham_10123": {
+    "score": 92,
+    "word_count": 1077,
+    "h2_count": 6,
+    "img_count": 2,
+    "missing_alt": 0,
+    "internal_links": 3,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [],
+    "title_len": 37,
+    "modified": "2026-11-11T16:14:31"
+  },
+  "san-pham_10121": {
+    "score": 92,
+    "word_count": 1017,
+    "h2_count": 6,
+    "img_count": 3,
+    "missing_alt": 0,
+    "internal_links": 4,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [],
+    "title_len": 52,
+    "modified": "2026-11-11T15:51:37"
+  },
+  "san-pham_10115": {
+    "score": 92,
+    "word_count": 1105,
+    "h2_count": 6,
+    "img_count": 5,
+    "missing_alt": 0,
+    "internal_links": 4,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [],
+    "title_len": 55,
+    "modified": "2026-11-11T15:33:04"
+  },
+  "san-pham_10069": {
+    "score": 92,
+    "word_count": 1111,
+    "h2_count": 6,
+    "img_count": 2,
+    "missing_alt": 0,
+    "internal_links": 4,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [],
+    "title_len": 64,
+    "modified": "2026-11-10T11:50:22"
+  },
+  "san-pham_10037": {
+    "score": 92,
+    "word_count": 1071,
+    "h2_count": 6,
+    "img_count": 4,
+    "missing_alt": 0,
+    "internal_links": 4,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [],
+    "title_len": 61,
+    "modified": "2026-11-09T15:03:45"
+  },
+  "san-pham_10033": {
+    "score": 92,
+    "word_count": 1052,
+    "h2_count": 6,
+    "img_count": 3,
+    "missing_alt": 0,
+    "internal_links": 4,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [],
+    "title_len": 50,
+    "modified": "2026-11-09T14:07:35"
+  },
+  "san-pham_10021": {
+    "score": 92,
+    "word_count": 1060,
+    "h2_count": 6,
+    "img_count": 3,
+    "missing_alt": 0,
+    "internal_links": 4,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [],
+    "title_len": 59,
+    "modified": "2026-11-09T13:11:27"
+  },
+  "san-pham_10003": {
+    "score": 92,
+    "word_count": 1074,
+    "h2_count": 6,
+    "img_count": 3,
+    "missing_alt": 0,
+    "internal_links": 3,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [],
+    "title_len": 64,
+    "modified": "2026-11-09T12:02:03"
+  },
+  "san-pham_9851": {
+    "score": 85,
+    "word_count": 838,
+    "h2_count": 3,
+    "img_count": 2,
+    "missing_alt": 0,
+    "internal_links": 1,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [
+      "Ít link nội bộ (1)"
+    ],
+    "title_len": 33,
+    "modified": "2026-10-26T16:58:30"
+  },
+  "san-pham_9814": {
+    "score": 92,
+    "word_count": 1181,
+    "h2_count": 6,
+    "img_count": 1,
+    "missing_alt": 0,
+    "internal_links": 2,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [],
+    "title_len": 34,
+    "modified": "2026-10-24T14:00:57"
+  },
+  "san-pham_9646": {
+    "score": 85,
+    "word_count": 1427,
+    "h2_count": 3,
+    "img_count": 3,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [
+      "Thiếu link nội bộ"
+    ],
+    "title_len": 33,
+    "modified": "2026-06-23T16:47:35"
+  },
+  "san-pham_9642": {
+    "score": 85,
+    "word_count": 1439,
+    "h2_count": 3,
+    "img_count": 4,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [
+      "Thiếu link nội bộ"
+    ],
+    "title_len": 33,
+    "modified": "2026-06-23T16:39:52"
+  },
+  "san-pham_9638": {
+    "score": 85,
+    "word_count": 1527,
+    "h2_count": 3,
+    "img_count": 3,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [
+      "Thiếu link nội bộ"
+    ],
+    "title_len": 33,
+    "modified": "2026-06-23T16:24:55"
+  },
+  "san-pham_9630": {
+    "score": 77,
+    "word_count": 1047,
+    "h2_count": 3,
+    "img_count": 5,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Thiếu link nội bộ"
+    ],
+    "title_len": 33,
+    "modified": "2026-06-23T15:52:54"
+  },
+  "san-pham_9625": {
+    "score": 57,
+    "word_count": 646,
+    "h2_count": 4,
+    "img_count": 2,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Bài hơi ngắn (646 từ)",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 27,
+    "modified": "2026-06-23T15:10:16"
+  },
+  "san-pham_9350": {
+    "score": 62,
+    "word_count": 841,
+    "h2_count": 7,
+    "img_count": 2,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 31,
+    "modified": "2026-03-27T17:00:30"
+  },
+  "san-pham_8890": {
+    "score": 77,
+    "word_count": 903,
+    "h2_count": 3,
+    "img_count": 1,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Thiếu link nội bộ"
+    ],
+    "title_len": 32,
+    "modified": "2025-12-17T15:39:16"
+  },
+  "san-pham_8888": {
+    "score": 77,
+    "word_count": 901,
+    "h2_count": 3,
+    "img_count": 1,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Thiếu link nội bộ"
+    ],
+    "title_len": 31,
+    "modified": "2025-12-17T15:29:03"
+  },
+  "san-pham_8886": {
+    "score": 77,
+    "word_count": 849,
+    "h2_count": 3,
+    "img_count": 1,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Thiếu link nội bộ"
+    ],
+    "title_len": 38,
+    "modified": "2025-12-17T15:12:43"
+  },
+  "san-pham_8883": {
+    "score": 92,
+    "word_count": 1165,
+    "h2_count": 6,
+    "img_count": 2,
+    "missing_alt": 0,
+    "internal_links": 3,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [],
+    "title_len": 35,
+    "modified": "2025-12-17T14:58:11"
+  },
+  "san-pham_8881": {
+    "score": 77,
+    "word_count": 930,
+    "h2_count": 3,
+    "img_count": 1,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Thiếu link nội bộ"
+    ],
+    "title_len": 26,
+    "modified": "2025-12-17T14:42:32"
+  },
+  "san-pham_8876": {
+    "score": 67,
+    "word_count": 954,
+    "h2_count": 8,
+    "img_count": 1,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 49,
+    "modified": "2025-12-17T14:10:09"
+  },
+  "san-pham_8873": {
+    "score": 67,
+    "word_count": 1106,
+    "h2_count": 8,
+    "img_count": 1,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 40,
+    "modified": "2025-12-17T13:40:25"
+  },
+  "san-pham_8869": {
+    "score": 67,
+    "word_count": 967,
+    "h2_count": 8,
+    "img_count": 1,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 29,
+    "modified": "2025-12-17T11:41:13"
+  },
+  "san-pham_8865": {
+    "score": 67,
+    "word_count": 1041,
+    "h2_count": 7,
+    "img_count": 1,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 30,
+    "modified": "2025-12-17T10:42:28"
+  },
+  "san-pham_8860": {
+    "score": 57,
+    "word_count": 736,
+    "h2_count": 5,
+    "img_count": 1,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Bài hơi ngắn (736 từ)",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 51,
+    "modified": "2025-12-16T17:01:23"
+  },
+  "san-pham_8856": {
+    "score": 57,
+    "word_count": 708,
+    "h2_count": 4,
+    "img_count": 1,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Bài hơi ngắn (708 từ)",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 50,
+    "modified": "2025-12-16T16:53:07"
+  },
+  "san-pham_8853": {
+    "score": 57,
+    "word_count": 738,
+    "h2_count": 5,
+    "img_count": 1,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Bài hơi ngắn (738 từ)",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 32,
+    "modified": "2025-12-16T16:22:55"
+  },
+  "san-pham_8846": {
+    "score": 67,
+    "word_count": 1196,
+    "h2_count": 5,
+    "img_count": 5,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 20,
+    "modified": "2025-12-16T14:35:19"
+  },
+  "san-pham_8841": {
+    "score": 67,
+    "word_count": 1166,
+    "h2_count": 5,
+    "img_count": 1,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 21,
+    "modified": "2025-12-16T12:00:03"
+  },
+  "san-pham_8449": {
+    "score": 37,
+    "word_count": 752,
+    "h2_count": 4,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài hơi ngắn (752 từ)",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 21,
+    "modified": "2025-10-18T09:40:40"
+  },
+  "san-pham_8441": {
+    "score": 100,
+    "word_count": 1279,
+    "h2_count": 7,
+    "img_count": 1,
+    "missing_alt": 0,
+    "internal_links": 3,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [],
+    "title_len": 26,
+    "modified": "2025-10-17T17:11:22"
+  },
+  "san-pham_8211": {
+    "score": 80,
+    "word_count": 847,
+    "h2_count": 5,
+    "img_count": 1,
+    "missing_alt": 0,
+    "internal_links": 1,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [
+      "Ít link nội bộ (1)"
+    ],
+    "title_len": 21,
+    "modified": "2025-10-09T13:35:53"
+  },
+  "san-pham_8202": {
+    "score": 50,
+    "word_count": 639,
+    "h2_count": 4,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 1,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài hơi ngắn (639 từ)",
+      "Chưa có hình ảnh",
+      "Ít link nội bộ (1)"
+    ],
+    "title_len": 21,
+    "modified": "2025-10-09T13:19:40"
+  },
+  "san-pham_7711": {
+    "score": 60,
+    "word_count": 847,
+    "h2_count": 5,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 1,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Chưa có hình ảnh",
+      "Ít link nội bộ (1)"
+    ],
+    "title_len": 31,
+    "modified": "2025-08-25T16:49:04"
+  },
+  "san-pham_7709": {
+    "score": 60,
+    "word_count": 844,
+    "h2_count": 5,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 1,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Chưa có hình ảnh",
+      "Ít link nội bộ (1)"
+    ],
+    "title_len": 34,
+    "modified": "2025-08-25T16:44:58"
+  },
+  "san-pham_7705": {
+    "score": 60,
+    "word_count": 831,
+    "h2_count": 5,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 1,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Chưa có hình ảnh",
+      "Ít link nội bộ (1)"
+    ],
+    "title_len": 37,
+    "modified": "2025-08-25T16:31:23"
+  },
+  "san-pham_7703": {
+    "score": 60,
+    "word_count": 831,
+    "h2_count": 5,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 1,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Chưa có hình ảnh",
+      "Ít link nội bộ (1)"
+    ],
+    "title_len": 29,
+    "modified": "2025-08-25T16:24:53"
+  },
+  "san-pham_7417": {
+    "score": 50,
+    "word_count": 757,
+    "h2_count": 4,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 1,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài hơi ngắn (757 từ)",
+      "Chưa có hình ảnh",
+      "Ít link nội bộ (1)"
+    ],
+    "title_len": 22,
+    "modified": "2025-08-06T15:22:50"
+  },
+  "san-pham_7413": {
+    "score": 67,
+    "word_count": 1092,
+    "h2_count": 5,
+    "img_count": 1,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 20,
+    "modified": "2025-08-06T15:09:28"
+  },
+  "san-pham_7224": {
+    "score": 50,
+    "word_count": 786,
+    "h2_count": 5,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 1,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài hơi ngắn (786 từ)",
+      "Chưa có hình ảnh",
+      "Ít link nội bộ (1)"
+    ],
+    "title_len": 28,
+    "modified": "2025-07-21T17:03:04"
+  },
+  "san-pham_7167": {
+    "score": 75,
+    "word_count": 1217,
+    "h2_count": 7,
+    "img_count": 2,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 31,
+    "modified": "2025-07-21T16:15:52"
+  },
+  "san-pham_6063": {
+    "score": 67,
+    "word_count": 1078,
+    "h2_count": 5,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 2,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Chưa có hình ảnh"
+    ],
+    "title_len": 27,
+    "modified": "2025-06-06T16:17:47"
+  },
+  "san-pham_5209": {
+    "score": 47,
+    "word_count": 972,
+    "h2_count": 6,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 22,
+    "modified": "2025-04-19T08:57:08"
+  },
+  "san-pham_5206": {
+    "score": 65,
+    "word_count": 855,
+    "h2_count": 5,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 1,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Chưa có hình ảnh",
+      "Ít link nội bộ (1)"
+    ],
+    "title_len": 30,
+    "modified": "2025-04-18T17:05:36"
+  },
+  "san-pham_5203": {
+    "score": 60,
+    "word_count": 805,
+    "h2_count": 5,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 1,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Chưa có hình ảnh",
+      "Ít link nội bộ (1)"
+    ],
+    "title_len": 29,
+    "modified": "2025-04-18T16:51:41"
+  },
+  "san-pham_5083": {
+    "score": 50,
+    "word_count": 765,
+    "h2_count": 5,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 1,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài hơi ngắn (765 từ)",
+      "Chưa có hình ảnh",
+      "Ít link nội bộ (1)"
+    ],
+    "title_len": 28,
+    "modified": "2025-04-09T11:12:33"
+  },
+  "san-pham_5081": {
+    "score": 60,
+    "word_count": 871,
+    "h2_count": 5,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 1,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Chưa có hình ảnh",
+      "Ít link nội bộ (1)"
+    ],
+    "title_len": 28,
+    "modified": "2025-04-09T11:09:12"
+  },
+  "san-pham_5079": {
+    "score": 60,
+    "word_count": 886,
+    "h2_count": 5,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 1,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Chưa có hình ảnh",
+      "Ít link nội bộ (1)"
+    ],
+    "title_len": 29,
+    "modified": "2025-04-09T10:46:17"
+  },
+  "san-pham_5075": {
+    "score": 85,
+    "word_count": 1283,
+    "h2_count": 3,
+    "img_count": 4,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [
+      "Thiếu link nội bộ"
+    ],
+    "title_len": 29,
+    "modified": "2025-04-09T10:43:02"
+  },
+  "san-pham_4736": {
+    "score": 69,
+    "word_count": 1194,
+    "h2_count": 2,
+    "img_count": 10,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Ít thẻ H2 (2)",
+      "Thiếu link nội bộ"
+    ],
+    "title_len": 28,
+    "modified": "2025-03-18T15:02:02"
+  },
+  "san-pham_4673": {
+    "score": 90,
+    "word_count": 1224,
+    "h2_count": 7,
+    "img_count": 1,
+    "missing_alt": 0,
+    "internal_links": 3,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 26,
+    "modified": "2025-03-15T14:40:33"
+  },
+  "san-pham_4668": {
+    "score": 65,
+    "word_count": 1093,
+    "h2_count": 3,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 1,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Chưa có hình ảnh",
+      "Ít link nội bộ (1)"
+    ],
+    "title_len": 26,
+    "modified": "2025-03-15T14:21:46"
+  },
+  "san-pham_4662": {
+    "score": 57,
+    "word_count": 1047,
+    "h2_count": 3,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ"
+    ],
+    "title_len": 26,
+    "modified": "2025-03-15T14:19:30"
+  },
+  "san-pham_4656": {
+    "score": 57,
+    "word_count": 1036,
+    "h2_count": 3,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ"
+    ],
+    "title_len": 26,
+    "modified": "2025-03-15T14:16:15"
+  },
+  "san-pham_4654": {
+    "score": 65,
+    "word_count": 1414,
+    "h2_count": 4,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ"
+    ],
+    "title_len": 28,
+    "modified": "2025-03-15T13:22:29"
+  },
+  "san-pham_4651": {
+    "score": 65,
+    "word_count": 1411,
+    "h2_count": 3,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ"
+    ],
+    "title_len": 32,
+    "modified": "2025-03-15T13:20:46"
+  },
+  "san-pham_4649": {
+    "score": 65,
+    "word_count": 1408,
+    "h2_count": 4,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ"
+    ],
+    "title_len": 28,
+    "modified": "2025-03-15T13:18:47"
+  },
+  "san-pham_4647": {
+    "score": 65,
+    "word_count": 1419,
+    "h2_count": 4,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ"
+    ],
+    "title_len": 35,
+    "modified": "2025-03-15T13:16:56"
+  },
+  "san-pham_4645": {
+    "score": 65,
+    "word_count": 1390,
+    "h2_count": 4,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ"
+    ],
+    "title_len": 28,
+    "modified": "2025-03-15T13:14:30"
+  },
+  "san-pham_4642": {
+    "score": 65,
+    "word_count": 1401,
+    "h2_count": 4,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ"
+    ],
+    "title_len": 26,
+    "modified": "2025-03-15T12:03:38"
+  },
+  "san-pham_4640": {
+    "score": 85,
+    "word_count": 1391,
+    "h2_count": 4,
+    "img_count": 1,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [
+      "Thiếu link nội bộ"
+    ],
+    "title_len": 26,
+    "modified": "2025-03-15T12:00:04"
+  },
+  "san-pham_4615": {
+    "score": 77,
+    "word_count": 891,
+    "h2_count": 3,
+    "img_count": 1,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Thiếu link nội bộ"
+    ],
+    "title_len": 26,
+    "modified": "2025-03-14T14:00:01"
+  },
+  "san-pham_4613": {
+    "score": 77,
+    "word_count": 879,
+    "h2_count": 3,
+    "img_count": 1,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Thiếu link nội bộ"
+    ],
+    "title_len": 26,
+    "modified": "2025-03-14T13:57:33"
+  },
+  "san-pham_4611": {
+    "score": 77,
+    "word_count": 855,
+    "h2_count": 3,
+    "img_count": 1,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Thiếu link nội bộ"
+    ],
+    "title_len": 25,
+    "modified": "2025-03-14T13:56:02"
+  },
+  "san-pham_4610": {
+    "score": 77,
+    "word_count": 852,
+    "h2_count": 3,
+    "img_count": 1,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Thiếu link nội bộ"
+    ],
+    "title_len": 23,
+    "modified": "2025-03-14T13:53:54"
+  },
+  "san-pham_4607": {
+    "score": 77,
+    "word_count": 849,
+    "h2_count": 3,
+    "img_count": 1,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Thiếu link nội bộ"
+    ],
+    "title_len": 23,
+    "modified": "2025-03-14T13:47:26"
+  },
+  "san-pham_4597": {
+    "score": 57,
+    "word_count": 1126,
+    "h2_count": 3,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ"
+    ],
+    "title_len": 27,
+    "modified": "2025-03-13T16:57:17"
+  },
+  "san-pham_4594": {
+    "score": 65,
+    "word_count": 1394,
+    "h2_count": 4,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ"
+    ],
+    "title_len": 26,
+    "modified": "2025-03-13T16:39:53"
+  },
+  "san-pham_4492": {
+    "score": 77,
+    "word_count": 815,
+    "h2_count": 3,
+    "img_count": 1,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Thiếu link nội bộ"
+    ],
+    "title_len": 22,
+    "modified": "2025-03-13T09:46:40"
+  },
+  "san-pham_4489": {
+    "score": 65,
+    "word_count": 1408,
+    "h2_count": 4,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ"
+    ],
+    "title_len": 25,
+    "modified": "2025-03-12T17:01:27"
+  },
+  "san-pham_4487": {
+    "score": 65,
+    "word_count": 1404,
+    "h2_count": 4,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ"
+    ],
+    "title_len": 27,
+    "modified": "2025-03-12T16:58:00"
+  },
+  "san-pham_4485": {
+    "score": 65,
+    "word_count": 1413,
+    "h2_count": 4,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ"
+    ],
+    "title_len": 26,
+    "modified": "2025-03-12T16:56:36"
+  },
+  "san-pham_4483": {
+    "score": 65,
+    "word_count": 1320,
+    "h2_count": 3,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ"
+    ],
+    "title_len": 25,
+    "modified": "2025-03-12T16:51:11"
+  },
+  "san-pham_4457": {
+    "score": 85,
+    "word_count": 1499,
+    "h2_count": 3,
+    "img_count": 1,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [
+      "Thiếu link nội bộ"
+    ],
+    "title_len": 27,
+    "modified": "2025-03-12T11:15:39"
+  },
+  "san-pham_4453": {
+    "score": 80,
+    "word_count": 854,
+    "h2_count": 5,
+    "img_count": 3,
+    "missing_alt": 0,
+    "internal_links": 1,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [
+      "Ít link nội bộ (1)"
+    ],
+    "title_len": 28,
+    "modified": "2025-03-12T11:03:11"
+  },
+  "san-pham_4445": {
+    "score": 80,
+    "word_count": 894,
+    "h2_count": 5,
+    "img_count": 5,
+    "missing_alt": 0,
+    "internal_links": 1,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [
+      "Ít link nội bộ (1)"
+    ],
+    "title_len": 22,
+    "modified": "2025-03-12T10:26:15"
+  },
+  "san-pham_4429": {
+    "score": 85,
+    "word_count": 1387,
+    "h2_count": 3,
+    "img_count": 8,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [
+      "Thiếu link nội bộ"
+    ],
+    "title_len": 26,
+    "modified": "2025-03-12T09:00:49"
+  },
+  "san-pham_4417": {
+    "score": 85,
+    "word_count": 1254,
+    "h2_count": 6,
+    "img_count": 5,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [
+      "Thiếu link nội bộ"
+    ],
+    "title_len": 26,
+    "modified": "2025-03-11T17:02:01"
+  },
+  "san-pham_4410": {
+    "score": 65,
+    "word_count": 1284,
+    "h2_count": 3,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ"
+    ],
+    "title_len": 26,
+    "modified": "2025-03-11T16:54:24"
+  },
+  "san-pham_4400": {
+    "score": 85,
+    "word_count": 1212,
+    "h2_count": 6,
+    "img_count": 4,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [
+      "Thiếu link nội bộ"
+    ],
+    "title_len": 26,
+    "modified": "2025-03-11T16:49:42"
+  },
+  "san-pham_4391": {
+    "score": 85,
+    "word_count": 1250,
+    "h2_count": 3,
+    "img_count": 1,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [
+      "Thiếu link nội bộ"
+    ],
+    "title_len": 26,
+    "modified": "2025-03-11T16:40:04"
+  },
+  "san-pham_4381": {
+    "score": 85,
+    "word_count": 1232,
+    "h2_count": 6,
+    "img_count": 5,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [
+      "Thiếu link nội bộ"
+    ],
+    "title_len": 26,
+    "modified": "2025-03-11T16:29:19"
+  },
+  "san-pham_4378": {
+    "score": 57,
+    "word_count": 1300,
+    "h2_count": 2,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Ít thẻ H2 (2)",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ"
+    ],
+    "title_len": 30,
+    "modified": "2025-03-11T15:15:15"
+  },
+  "san-pham_4377": {
+    "score": 57,
+    "word_count": 1334,
+    "h2_count": 2,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Ít thẻ H2 (2)",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ"
+    ],
+    "title_len": 30,
+    "modified": "2025-03-11T15:13:32"
+  },
+  "san-pham_4376": {
+    "score": 77,
+    "word_count": 1353,
+    "h2_count": 2,
+    "img_count": 1,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Ít thẻ H2 (2)",
+      "Thiếu link nội bộ"
+    ],
+    "title_len": 30,
+    "modified": "2025-03-11T15:11:22"
+  },
+  "san-pham_4375": {
+    "score": 57,
+    "word_count": 1305,
+    "h2_count": 2,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Ít thẻ H2 (2)",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ"
+    ],
+    "title_len": 30,
+    "modified": "2025-03-11T15:09:31"
+  },
+  "san-pham_4374": {
+    "score": 57,
+    "word_count": 1332,
+    "h2_count": 2,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Ít thẻ H2 (2)",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ"
+    ],
+    "title_len": 30,
+    "modified": "2025-03-11T15:07:50"
+  },
+  "san-pham_4373": {
+    "score": 57,
+    "word_count": 1305,
+    "h2_count": 2,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Ít thẻ H2 (2)",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ"
+    ],
+    "title_len": 30,
+    "modified": "2025-03-11T15:06:08"
+  },
+  "san-pham_4372": {
+    "score": 57,
+    "word_count": 1344,
+    "h2_count": 2,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Ít thẻ H2 (2)",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ"
+    ],
+    "title_len": 30,
+    "modified": "2025-03-11T15:02:37"
+  },
+  "san-pham_4371": {
+    "score": 57,
+    "word_count": 1353,
+    "h2_count": 2,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Ít thẻ H2 (2)",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ"
+    ],
+    "title_len": 30,
+    "modified": "2025-03-11T15:00:25"
+  },
+  "san-pham_4370": {
+    "score": 47,
+    "word_count": 910,
+    "h2_count": 4,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 30,
+    "modified": "2025-03-11T14:58:42"
+  },
+  "san-pham_4369": {
+    "score": 57,
+    "word_count": 1350,
+    "h2_count": 2,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Ít thẻ H2 (2)",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ"
+    ],
+    "title_len": 30,
+    "modified": "2025-03-11T14:56:50"
+  },
+  "san-pham_4368": {
+    "score": 57,
+    "word_count": 1321,
+    "h2_count": 2,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Ít thẻ H2 (2)",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ"
+    ],
+    "title_len": 30,
+    "modified": "2025-03-11T14:55:15"
+  },
+  "san-pham_4367": {
+    "score": 57,
+    "word_count": 1286,
+    "h2_count": 2,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Ít thẻ H2 (2)",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ"
+    ],
+    "title_len": 30,
+    "modified": "2025-03-11T14:53:28"
+  },
+  "san-pham_4366": {
+    "score": 92,
+    "word_count": 1183,
+    "h2_count": 6,
+    "img_count": 1,
+    "missing_alt": 0,
+    "internal_links": 2,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [],
+    "title_len": 34,
+    "modified": "2025-03-11T14:51:13"
+  },
+  "san-pham_4365": {
+    "score": 92,
+    "word_count": 1178,
+    "h2_count": 6,
+    "img_count": 1,
+    "missing_alt": 0,
+    "internal_links": 2,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [],
+    "title_len": 34,
+    "modified": "2025-03-11T14:49:19"
+  },
+  "san-pham_4364": {
+    "score": 67,
+    "word_count": 798,
+    "h2_count": 3,
+    "img_count": 1,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Bài hơi ngắn (798 từ)",
+      "Thiếu link nội bộ"
+    ],
+    "title_len": 34,
+    "modified": "2025-03-11T14:47:10"
+  },
+  "san-pham_4359": {
+    "score": 72,
+    "word_count": 1171,
+    "h2_count": 6,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 2,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Chưa có hình ảnh"
+    ],
+    "title_len": 34,
+    "modified": "2025-03-11T14:18:06"
+  },
+  "san-pham_4352": {
+    "score": 100,
+    "word_count": 1200,
+    "h2_count": 6,
+    "img_count": 1,
+    "missing_alt": 0,
+    "internal_links": 2,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [],
+    "title_len": 34,
+    "modified": "2025-03-11T12:09:10"
+  },
+  "san-pham_4350": {
+    "score": 92,
+    "word_count": 1138,
+    "h2_count": 6,
+    "img_count": 1,
+    "missing_alt": 0,
+    "internal_links": 2,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [],
+    "title_len": 34,
+    "modified": "2025-03-11T11:36:49"
+  },
+  "san-pham_4347": {
+    "score": 92,
+    "word_count": 1134,
+    "h2_count": 6,
+    "img_count": 1,
+    "missing_alt": 0,
+    "internal_links": 2,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [],
+    "title_len": 34,
+    "modified": "2025-03-11T10:12:27"
+  },
+  "san-pham_4346": {
+    "score": 92,
+    "word_count": 1133,
+    "h2_count": 6,
+    "img_count": 1,
+    "missing_alt": 0,
+    "internal_links": 2,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [],
+    "title_len": 34,
+    "modified": "2025-03-11T10:10:24"
+  },
+  "san-pham_4345": {
+    "score": 92,
+    "word_count": 1138,
+    "h2_count": 6,
+    "img_count": 1,
+    "missing_alt": 0,
+    "internal_links": 2,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [],
+    "title_len": 34,
+    "modified": "2025-03-11T10:08:31"
+  },
+  "san-pham_4344": {
+    "score": 92,
+    "word_count": 1138,
+    "h2_count": 6,
+    "img_count": 2,
+    "missing_alt": 0,
+    "internal_links": 2,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [],
+    "title_len": 34,
+    "modified": "2025-03-11T09:59:54"
+  },
+  "san-pham_4343": {
+    "score": 92,
+    "word_count": 1141,
+    "h2_count": 6,
+    "img_count": 2,
+    "missing_alt": 0,
+    "internal_links": 2,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [],
+    "title_len": 34,
+    "modified": "2025-03-11T09:57:17"
+  },
+  "san-pham_4342": {
+    "score": 67,
+    "word_count": 1118,
+    "h2_count": 6,
+    "img_count": 1,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 34,
+    "modified": "2025-03-11T09:40:14"
+  },
+  "san-pham_4341": {
+    "score": 49,
+    "word_count": 1193,
+    "h2_count": 2,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Ít thẻ H2 (2)",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ"
+    ],
+    "title_len": 30,
+    "modified": "2025-03-11T09:32:15"
+  },
+  "san-pham_4334": {
+    "score": 67,
+    "word_count": 1130,
+    "h2_count": 6,
+    "img_count": 1,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 30,
+    "modified": "2025-03-11T09:28:08"
+  },
+  "san-pham_4332": {
+    "score": 92,
+    "word_count": 1141,
+    "h2_count": 6,
+    "img_count": 2,
+    "missing_alt": 0,
+    "internal_links": 2,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [],
+    "title_len": 34,
+    "modified": "2025-03-11T08:46:33"
+  },
+  "san-pham_4331": {
+    "score": 49,
+    "word_count": 1185,
+    "h2_count": 2,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Ít thẻ H2 (2)",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ"
+    ],
+    "title_len": 30,
+    "modified": "2025-03-11T08:42:05"
+  },
+  "san-pham_4297": {
+    "score": 49,
+    "word_count": 1185,
+    "h2_count": 2,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Ít thẻ H2 (2)",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ"
+    ],
+    "title_len": 31,
+    "modified": "2025-03-10T16:24:35"
+  },
+  "san-pham_4295": {
+    "score": 49,
+    "word_count": 1174,
+    "h2_count": 2,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Ít thẻ H2 (2)",
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ"
+    ],
+    "title_len": 30,
+    "modified": "2025-03-10T16:18:02"
+  },
+  "san-pham_4272": {
+    "score": 67,
+    "word_count": 1079,
+    "h2_count": 5,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 2,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Chưa có hình ảnh"
+    ],
+    "title_len": 27,
+    "modified": "2025-03-06T16:02:39"
+  },
+  "san-pham_4265": {
+    "score": 67,
+    "word_count": 1054,
+    "h2_count": 5,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 2,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Chưa có hình ảnh"
+    ],
+    "title_len": 27,
+    "modified": "2025-03-06T15:59:33"
+  },
+  "san-pham_4264": {
+    "score": 47,
+    "word_count": 854,
+    "h2_count": 6,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Chưa có hình ảnh",
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 24,
+    "modified": "2025-03-06T15:53:11"
+  },
+  "san-pham_4257": {
+    "score": 77,
+    "word_count": 1119,
+    "h2_count": 3,
+    "img_count": 1,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Thiếu link nội bộ"
+    ],
+    "title_len": 24,
+    "modified": "2025-03-06T15:50:43"
+  },
+  "san-pham_4248": {
+    "score": 77,
+    "word_count": 1139,
+    "h2_count": 3,
+    "img_count": 1,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Thiếu link nội bộ"
+    ],
+    "title_len": 27,
+    "modified": "2025-03-06T15:32:48"
+  },
+  "san-pham_4246": {
+    "score": 77,
+    "word_count": 1146,
+    "h2_count": 4,
+    "img_count": 1,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Thiếu link nội bộ"
+    ],
+    "title_len": 27,
+    "modified": "2025-03-06T15:27:35"
+  },
+  "san-pham_4240": {
+    "score": 77,
+    "word_count": 1195,
+    "h2_count": 3,
+    "img_count": 1,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Thiếu link nội bộ"
+    ],
+    "title_len": 26,
+    "modified": "2025-03-06T15:24:40"
+  },
+  "san-pham_4228": {
+    "score": 67,
+    "word_count": 1061,
+    "h2_count": 5,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 2,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Chưa có hình ảnh"
+    ],
+    "title_len": 27,
+    "modified": "2025-03-05T16:50:53"
+  },
+  "san-pham_4224": {
+    "score": 60,
+    "word_count": 805,
+    "h2_count": 5,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 1,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Chưa có hình ảnh",
+      "Ít link nội bộ (1)"
+    ],
+    "title_len": 27,
+    "modified": "2025-03-05T16:47:11"
+  },
+  "san-pham_4220": {
+    "score": 67,
+    "word_count": 1064,
+    "h2_count": 5,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 2,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Chưa có hình ảnh"
+    ],
+    "title_len": 27,
+    "modified": "2025-03-05T16:44:11"
+  },
+  "san-pham_4216": {
+    "score": 67,
+    "word_count": 1057,
+    "h2_count": 5,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 2,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Chưa có hình ảnh"
+    ],
+    "title_len": 27,
+    "modified": "2025-03-05T16:42:19"
+  },
+  "san-pham_4212": {
+    "score": 67,
+    "word_count": 1066,
+    "h2_count": 5,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 2,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Chưa có hình ảnh"
+    ],
+    "title_len": 25,
+    "modified": "2025-03-05T16:40:00"
+  },
+  "san-pham_4207": {
+    "score": 50,
+    "word_count": 794,
+    "h2_count": 6,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 1,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài hơi ngắn (794 từ)",
+      "Chưa có hình ảnh",
+      "Ít link nội bộ (1)"
+    ],
+    "title_len": 25,
+    "modified": "2025-03-05T16:37:06"
+  },
+  "san-pham_4203": {
+    "score": 50,
+    "word_count": 794,
+    "h2_count": 6,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 1,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài hơi ngắn (794 từ)",
+      "Chưa có hình ảnh",
+      "Ít link nội bộ (1)"
+    ],
+    "title_len": 25,
+    "modified": "2025-03-05T16:32:45"
+  },
+  "san-pham_4200": {
+    "score": 60,
+    "word_count": 869,
+    "h2_count": 7,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 1,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Chưa có hình ảnh",
+      "Ít link nội bộ (1)"
+    ],
+    "title_len": 25,
+    "modified": "2025-03-05T16:31:46"
+  },
+  "san-pham_4193": {
+    "score": 65,
+    "word_count": 961,
+    "h2_count": 3,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 1,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Chưa có hình ảnh",
+      "Ít link nội bộ (1)"
+    ],
+    "title_len": 25,
+    "modified": "2025-03-05T16:23:26"
+  },
+  "san-pham_4189": {
+    "score": 85,
+    "word_count": 801,
+    "h2_count": 5,
+    "img_count": 2,
+    "missing_alt": 0,
+    "internal_links": 1,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [
+      "Ít link nội bộ (1)"
+    ],
+    "title_len": 24,
+    "modified": "2025-03-05T16:13:01"
+  },
+  "san-pham_4185": {
+    "score": 65,
+    "word_count": 841,
+    "h2_count": 5,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 1,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Chưa có hình ảnh",
+      "Ít link nội bộ (1)"
+    ],
+    "title_len": 26,
+    "modified": "2025-03-05T16:10:11"
+  },
+  "san-pham_4181": {
+    "score": 50,
+    "word_count": 755,
+    "h2_count": 5,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 1,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài hơi ngắn (755 từ)",
+      "Chưa có hình ảnh",
+      "Ít link nội bộ (1)"
+    ],
+    "title_len": 26,
+    "modified": "2025-03-05T16:06:51"
+  },
+  "san-pham_4169": {
+    "score": 92,
+    "word_count": 1195,
+    "h2_count": 4,
+    "img_count": 3,
+    "missing_alt": 0,
+    "internal_links": 3,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [],
+    "title_len": 31,
+    "modified": "2025-03-05T15:52:33"
+  },
+  "san-pham_4165": {
+    "score": 100,
+    "word_count": 1330,
+    "h2_count": 7,
+    "img_count": 8,
+    "missing_alt": 0,
+    "internal_links": 3,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [],
+    "title_len": 30,
+    "modified": "2025-03-05T15:48:17"
+  },
+  "san-pham_4163": {
+    "score": 75,
+    "word_count": 1226,
+    "h2_count": 7,
+    "img_count": 3,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 29,
+    "modified": "2025-03-05T15:33:55"
+  },
+  "san-pham_4158": {
+    "score": 75,
+    "word_count": 1251,
+    "h2_count": 7,
+    "img_count": 3,
+    "missing_alt": 0,
+    "internal_links": 0,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Thiếu link nội bộ",
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 28,
+    "modified": "2025-03-05T15:31:17"
+  },
+  "san-pham_4146": {
+    "score": 90,
+    "word_count": 1273,
+    "h2_count": 7,
+    "img_count": 2,
+    "missing_alt": 0,
+    "internal_links": 4,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 29,
+    "modified": "2025-03-05T15:00:10"
+  },
+  "san-pham_4144": {
+    "score": 90,
+    "word_count": 1270,
+    "h2_count": 8,
+    "img_count": 3,
+    "missing_alt": 0,
+    "internal_links": 3,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 27,
+    "modified": "2025-03-05T14:55:17"
+  },
+  "san-pham_4138": {
+    "score": 90,
+    "word_count": 1267,
+    "h2_count": 7,
+    "img_count": 3,
+    "missing_alt": 0,
+    "internal_links": 3,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 26,
+    "modified": "2025-03-05T14:48:16"
+  },
+  "san-pham_4133": {
+    "score": 90,
+    "word_count": 1309,
+    "h2_count": 7,
+    "img_count": 2,
+    "missing_alt": 0,
+    "internal_links": 3,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 26,
+    "modified": "2025-03-05T14:40:53"
+  },
+  "san-pham_4090": {
+    "score": 92,
+    "word_count": 910,
+    "h2_count": 4,
+    "img_count": 3,
+    "missing_alt": 0,
+    "internal_links": 3,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [],
+    "title_len": 33,
+    "modified": "2025-03-05T10:40:06"
+  },
+  "san-pham_4089": {
+    "score": 75,
+    "word_count": 749,
+    "h2_count": 3,
+    "img_count": 4,
+    "missing_alt": 0,
+    "internal_links": 1,
+    "status": "warn",
+    "status_label": "⚠️ Cần cải thiện",
+    "issues": [
+      "Bài hơi ngắn (749 từ)",
+      "Ít link nội bộ (1)"
+    ],
+    "title_len": 49,
+    "modified": "2025-03-05T10:32:34"
+  },
+  "san-pham_4085": {
+    "score": 82,
+    "word_count": 730,
+    "h2_count": 3,
+    "img_count": 4,
+    "missing_alt": 0,
+    "internal_links": 3,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [
+      "Bài hơi ngắn (730 từ)"
+    ],
+    "title_len": 45,
+    "modified": "2025-03-05T10:10:03"
+  },
+  "san-pham_4075": {
+    "score": 50,
+    "word_count": 778,
+    "h2_count": 5,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 1,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài hơi ngắn (778 từ)",
+      "Chưa có hình ảnh",
+      "Ít link nội bộ (1)"
+    ],
+    "title_len": 23,
+    "modified": "2025-03-01T16:26:38"
+  },
+  "san-pham_4070": {
+    "score": 50,
+    "word_count": 778,
+    "h2_count": 5,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 1,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài hơi ngắn (778 từ)",
+      "Chưa có hình ảnh",
+      "Ít link nội bộ (1)"
+    ],
+    "title_len": 21,
+    "modified": "2025-03-01T16:23:56"
+  },
+  "san-pham_4065": {
+    "score": 50,
+    "word_count": 783,
+    "h2_count": 5,
+    "img_count": 0,
+    "missing_alt": 0,
+    "internal_links": 1,
+    "status": "weak",
+    "status_label": "❌ Yếu",
+    "issues": [
+      "Bài hơi ngắn (783 từ)",
+      "Chưa có hình ảnh",
+      "Ít link nội bộ (1)"
+    ],
+    "title_len": 21,
+    "modified": "2025-03-01T16:19:44"
+  },
+  "san-pham_4058": {
+    "score": 80,
+    "word_count": 804,
+    "h2_count": 5,
+    "img_count": 2,
+    "missing_alt": 0,
+    "internal_links": 1,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [
+      "Ít link nội bộ (1)"
+    ],
+    "title_len": 22,
+    "modified": "2025-03-01T15:40:44"
+  },
+  "san-pham_4054": {
+    "score": 80,
+    "word_count": 821,
+    "h2_count": 5,
+    "img_count": 2,
+    "missing_alt": 0,
+    "internal_links": 1,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [
+      "Ít link nội bộ (1)"
+    ],
+    "title_len": 22,
+    "modified": "2025-03-01T15:35:11"
+  },
+  "san-pham_4046": {
+    "score": 90,
+    "word_count": 1252,
+    "h2_count": 7,
+    "img_count": 5,
+    "missing_alt": 0,
+    "internal_links": 2,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 27,
+    "modified": "2025-02-28T17:13:03"
+  },
+  "san-pham_4017": {
+    "score": 90,
+    "word_count": 1284,
+    "h2_count": 6,
+    "img_count": 2,
+    "missing_alt": 0,
+    "internal_links": 3,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 26,
+    "modified": "2025-02-28T16:02:56"
+  },
+  "san-pham_4011": {
+    "score": 90,
+    "word_count": 1302,
+    "h2_count": 7,
+    "img_count": 2,
+    "missing_alt": 0,
+    "internal_links": 4,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 26,
+    "modified": "2025-02-28T15:33:11"
+  },
+  "san-pham_4007": {
+    "score": 82,
+    "word_count": 1027,
+    "h2_count": 7,
+    "img_count": 2,
+    "missing_alt": 0,
+    "internal_links": 2,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 26,
+    "modified": "2025-02-28T14:59:28"
+  },
+  "san-pham_4002": {
+    "score": 90,
+    "word_count": 1238,
+    "h2_count": 7,
+    "img_count": 3,
+    "missing_alt": 0,
+    "internal_links": 3,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 26,
+    "modified": "2025-02-28T13:18:49"
+  },
+  "san-pham_3997": {
+    "score": 82,
+    "word_count": 806,
+    "h2_count": 7,
+    "img_count": 2,
+    "missing_alt": 0,
+    "internal_links": 3,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [
+      "Thiếu danh sách/bảng"
+    ],
+    "title_len": 26,
+    "modified": "2025-02-28T11:58:19"
+  },
+  "san-pham_3978": {
+    "score": 92,
+    "word_count": 1181,
+    "h2_count": 3,
+    "img_count": 4,
+    "missing_alt": 0,
+    "internal_links": 5,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [],
+    "title_len": 38,
+    "modified": "2025-02-25T16:58:27"
+  },
+  "san-pham_3976": {
+    "score": 92,
+    "word_count": 994,
+    "h2_count": 4,
+    "img_count": 4,
+    "missing_alt": 0,
+    "internal_links": 6,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [],
+    "title_len": 25,
+    "modified": "2025-02-25T16:56:20"
+  },
+  "san-pham_3973": {
+    "score": 92,
+    "word_count": 1108,
+    "h2_count": 6,
+    "img_count": 7,
+    "missing_alt": 0,
+    "internal_links": 8,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [],
+    "title_len": 63,
+    "modified": "2025-02-25T16:45:17"
+  },
+  "san-pham_3797": {
+    "score": 92,
+    "word_count": 1076,
+    "h2_count": 6,
+    "img_count": 5,
+    "missing_alt": 0,
+    "internal_links": 4,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [],
+    "title_len": 56,
+    "modified": "2025-02-17T20:20:41"
+  },
+  "san-pham_3795": {
+    "score": 92,
+    "word_count": 1039,
+    "h2_count": 6,
+    "img_count": 5,
+    "missing_alt": 0,
+    "internal_links": 4,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [],
+    "title_len": 56,
+    "modified": "2025-02-17T20:15:44"
+  },
+  "san-pham_3794": {
+    "score": 92,
+    "word_count": 1042,
+    "h2_count": 6,
+    "img_count": 5,
+    "missing_alt": 0,
+    "internal_links": 4,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [],
+    "title_len": 56,
+    "modified": "2025-02-17T20:12:11"
+  },
+  "san-pham_3792": {
+    "score": 92,
+    "word_count": 1019,
+    "h2_count": 6,
+    "img_count": 5,
+    "missing_alt": 0,
+    "internal_links": 4,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [],
+    "title_len": 46,
+    "modified": "2025-02-17T20:06:10"
+  },
+  "san-pham_3791": {
+    "score": 92,
+    "word_count": 1015,
+    "h2_count": 6,
+    "img_count": 3,
+    "missing_alt": 0,
+    "internal_links": 4,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [],
+    "title_len": 51,
+    "modified": "2025-02-17T20:01:10"
+  },
+  "san-pham_3790": {
+    "score": 92,
+    "word_count": 1040,
+    "h2_count": 6,
+    "img_count": 3,
+    "missing_alt": 0,
+    "internal_links": 4,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [],
+    "title_len": 41,
+    "modified": "2025-02-17T19:56:25"
+  },
+  "san-pham_3788": {
+    "score": 92,
+    "word_count": 1090,
+    "h2_count": 6,
+    "img_count": 2,
+    "missing_alt": 0,
+    "internal_links": 4,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [],
+    "title_len": 58,
+    "modified": "2025-02-17T19:52:37"
+  },
+  "san-pham_3787": {
+    "score": 92,
+    "word_count": 1127,
+    "h2_count": 6,
+    "img_count": 5,
+    "missing_alt": 0,
+    "internal_links": 4,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [],
+    "title_len": 62,
+    "modified": "2025-02-17T19:42:24"
+  },
+  "san-pham_3766": {
+    "score": 92,
+    "word_count": 1179,
+    "h2_count": 6,
+    "img_count": 13,
+    "missing_alt": 0,
+    "internal_links": 16,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [],
+    "title_len": 60,
+    "modified": "2025-02-17T16:48:28"
+  },
+  "san-pham_3764": {
+    "score": 92,
+    "word_count": 1114,
+    "h2_count": 5,
+    "img_count": 5,
+    "missing_alt": 0,
+    "internal_links": 6,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [],
+    "title_len": 40,
+    "modified": "2025-02-17T16:37:31"
+  },
+  "san-pham_3763": {
+    "score": 92,
+    "word_count": 1145,
+    "h2_count": 6,
+    "img_count": 7,
+    "missing_alt": 0,
+    "internal_links": 10,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [],
+    "title_len": 51,
+    "modified": "2025-02-17T16:34:00"
+  },
+  "san-pham_3762": {
+    "score": 92,
+    "word_count": 1168,
+    "h2_count": 6,
+    "img_count": 9,
+    "missing_alt": 0,
+    "internal_links": 6,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [],
+    "title_len": 61,
+    "modified": "2025-02-17T16:29:25"
+  },
+  "san-pham_3751": {
+    "score": 92,
+    "word_count": 1054,
+    "h2_count": 6,
+    "img_count": 2,
+    "missing_alt": 0,
+    "internal_links": 4,
+    "status": "good",
+    "status_label": "✅ Chuẩn SEO",
+    "issues": [],
+    "title_len": 67,
+    "modified": "2025-02-17T16:21:29"
+  }
+}
