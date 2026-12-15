@@ -82,19 +82,12 @@ def render_tab2(api_key, chon_model, ket_noi_wp, wp_site_url, royal_api_key, kho
     with col_audit_left:
         st.markdown(f"#### 📑 1. Danh sách ({len(danh_sach_hien_thi_wp)} mục):")
         if danh_sach_hien_thi_wp:
-            from modules.wp_seo_auditor import audit_wp_posts_batch
-            audit_map = audit_wp_posts_batch(
-                danh_sach_hien_thi_wp,
-                current_post_type,
-                wp_site_url=wp_site_url,
-                wp_username=wp_username,
-                royal_api_key=royal_api_key,
-            )
-
-            cnt_good = sum(1 for p in danh_sach_hien_thi_wp if audit_map.get(p.get("id"), {}).get("status") == "good")
-            cnt_warn = sum(1 for p in danh_sach_hien_thi_wp if audit_map.get(p.get("id"), {}).get("status") == "warn")
-            cnt_weak = sum(1 for p in danh_sach_hien_thi_wp if audit_map.get(p.get("id"), {}).get("status") == "weak")
-            st.caption(f"📊 **Đã chấm điểm sẵn:** ✅ Chuẩn SEO: `{cnt_good}` | ⚠️ Cần cải thiện: `{cnt_warn}` | ❌ Yếu: `{cnt_weak}`")
+            from modules.wp_seo_auditor import audit_wp_posts_batch, load_audit_cache
+            cached_all = load_audit_cache()
+            cnt_good = sum(1 for p in danh_sach_hien_thi_wp if cached_all.get(f"{current_post_type}_{p.get('id')}", {}).get("status") == "good")
+            cnt_warn = sum(1 for p in danh_sach_hien_thi_wp if cached_all.get(f"{current_post_type}_{p.get('id')}", {}).get("status") == "warn")
+            cnt_weak = sum(1 for p in danh_sach_hien_thi_wp if cached_all.get(f"{current_post_type}_{p.get('id')}", {}).get("status") == "weak")
+            st.caption(f"📊 **Đã quét ({cnt_good + cnt_warn + cnt_weak}/{len(danh_sach_hien_thi_wp)}):** ✅ Chuẩn SEO: `{cnt_good}` | ⚠️ Cần cải thiện: `{cnt_warn}` | ❌ Yếu: `{cnt_weak}`")
 
             tim_kiem_wp = st.text_input(
                 "🔎 Tìm theo tên / từ khóa:",
@@ -111,7 +104,7 @@ def render_tab2(api_key, chon_model, ket_noi_wp, wp_site_url, royal_api_key, kho
             with c_flt2:
                 sap_xep_seo = st.selectbox(
                     "Sắp xếp:",
-                    ["Điểm thấp nhất trước", "Mặc định (Mới nhất)"],
+                    ["Mặc định (Mới nhất)", "Điểm thấp nhất trước"],
                     key="sort_seo_wp"
                 )
 
@@ -119,14 +112,14 @@ def render_tab2(api_key, chon_model, ket_noi_wp, wp_site_url, royal_api_key, kho
             if tim_kiem_wp.strip():
                 danh_sach_loc = [p for p in danh_sach_loc if tim_kiem_wp.lower() in p.get("title", {}).get("rendered", "").lower()]
             if loc_seo == "⚠️ Cần cải thiện (< 80đ)":
-                danh_sach_loc = [p for p in danh_sach_loc if audit_map.get(p.get("id"), {}).get("score", 100) < 80]
+                danh_sach_loc = [p for p in danh_sach_loc if cached_all.get(f"{current_post_type}_{p.get('id')}", {}).get("score", 100) < 80]
             elif loc_seo == "❌ Yếu (< 55đ)":
-                danh_sach_loc = [p for p in danh_sach_loc if audit_map.get(p.get("id"), {}).get("score", 100) < 55]
+                danh_sach_loc = [p for p in danh_sach_loc if cached_all.get(f"{current_post_type}_{p.get('id')}", {}).get("score", 100) < 55]
             elif loc_seo == "✅ Chuẩn SEO (≥ 80đ)":
-                danh_sach_loc = [p for p in danh_sach_loc if audit_map.get(p.get("id"), {}).get("score", 0) >= 80]
+                danh_sach_loc = [p for p in danh_sach_loc if cached_all.get(f"{current_post_type}_{p.get('id')}", {}).get("score", 0) >= 80]
 
             if sap_xep_seo == "Điểm thấp nhất trước":
-                danh_sach_loc = sorted(danh_sach_loc, key=lambda p: audit_map.get(p.get("id"), {}).get("score", 0))
+                danh_sach_loc = sorted(danh_sach_loc, key=lambda p: cached_all.get(f"{current_post_type}_{p.get('id')}", {}).get("score", 999))
 
             WP_PER_PAGE = 6
             total_wp = len(danh_sach_loc)
@@ -138,6 +131,15 @@ def render_tab2(api_key, chon_model, ket_noi_wp, wp_site_url, royal_api_key, kho
             start_wp = (st.session_state.wp_page_num - 1) * WP_PER_PAGE
             end_wp = start_wp + WP_PER_PAGE
             posts_trang_nay = danh_sach_loc[start_wp : end_wp]
+
+            # Chỉ quét & tải chi tiết 6 bài trên trang hiện tại (mất < 1s, tự lưu cache)
+            audit_map = audit_wp_posts_batch(
+                posts_trang_nay,
+                current_post_type,
+                wp_site_url=wp_site_url,
+                wp_username=wp_username,
+                royal_api_key=royal_api_key,
+            )
 
             st.caption(f"Trang {st.session_state.wp_page_num}/{total_wp_pages} (Tìm thấy {total_wp} mục):")
             
