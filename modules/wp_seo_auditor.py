@@ -9,7 +9,6 @@ import html
 import json
 import os
 import re
-from bs4 import BeautifulSoup
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 AUDIT_CACHE_FILE = os.path.join(BASE_DIR, "wp_seo_audit_cache.json")
@@ -37,27 +36,34 @@ def save_audit_cache(cache: dict) -> None:
 
 
 def score_wp_post_html(title: str, content_html: str) -> dict:
-    """Chấm điểm SEO 0-100 dựa trên số từ, heading, ảnh/alt, internal link và trình bày."""
+    """Chấm điểm SEO 0-100 dựa trên số từ, heading, ảnh/alt, internal link và trình bày (stdlib, không cần bs4)."""
     clean_title = html.unescape(re.sub(r"<[^>]+>", "", title or "")).strip()
-    soup = BeautifulSoup(content_html or "", "html.parser")
+    raw_html = content_html or ""
 
-    text = soup.get_text(" ", strip=True)
-    words = [w for w in re.split(r"\s+", text) if w]
+    # Loại bỏ script/style trước khi đếm từ
+    body_no_script = re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", raw_html, flags=re.IGNORECASE | re.DOTALL)
+    text = html.unescape(re.sub(r"<[^>]+>", " ", body_no_script))
+    words = [w for w in re.split(r"\s+", text.strip()) if w]
     word_count = len(words)
 
-    h2_count = len(soup.find_all("h2"))
-    h3_count = len(soup.find_all("h3"))
+    h2_count = len(re.findall(r"<h2\b", raw_html, flags=re.IGNORECASE))
+    h3_count = len(re.findall(r"<h3\b", raw_html, flags=re.IGNORECASE))
 
-    imgs = soup.find_all("img")
-    img_count = len(imgs)
-    missing_alt = sum(1 for img in imgs if not (img.get("alt") or "").strip())
+    img_tags = re.findall(r"<img\b[^>]*>", raw_html, flags=re.IGNORECASE)
+    img_count = len(img_tags)
+    missing_alt = 0
+    for tag in img_tags:
+        m_alt = re.search(r'\balt\s*=\s*(?:"([^"]*)"|\'([^\']*)\'|([^\s>]+))', tag, flags=re.IGNORECASE)
+        alt_val = (m_alt.group(1) or m_alt.group(2) or m_alt.group(3) or "").strip() if m_alt else ""
+        if not alt_val:
+            missing_alt += 1
 
-    links = soup.find_all("a", href=True)
+    hrefs = re.findall(r'<a\b[^>]*\bhref\s*=\s*(?:"([^"]*)"|\'([^\']*)\')', raw_html, flags=re.IGNORECASE)
     internal_links = sum(
-        1 for a in links
-        if "hwood.vn" in (a.get("href") or "").lower() or (a.get("href") or "").startswith("/")
+        1 for h1, h2 in hrefs
+        if "hwood.vn" in (h1 or h2 or "").lower() or (h1 or h2 or "").startswith("/")
     )
-    has_list_or_table = bool(soup.find(["ul", "ol", "table"]))
+    has_list_or_table = bool(re.search(r"<(ul|ol|table)\b", raw_html, flags=re.IGNORECASE))
 
     score = 0
     issues = []
