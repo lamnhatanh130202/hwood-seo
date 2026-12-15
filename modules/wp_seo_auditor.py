@@ -35,9 +35,24 @@ def save_audit_cache(cache: dict) -> None:
         pass
 
 
-def score_wp_post_html(title: str, content_html: str) -> dict:
-    """Chấm điểm SEO 0-100 dựa trên số từ, heading, ảnh/alt, internal link và trình bày (stdlib, không cần bs4)."""
+def _detect_content_category(clean_title: str, post_type: str) -> tuple:
+    """Phân loại thể loại trang/bài để áp dụng ngưỡng chấm điểm SEO phù hợp."""
+    t = (clean_title or "").lower()
+    policy_kw = [
+        "chính sách", "liên hệ", "giới thiệu", "tuyển dụng", "điều khoản",
+        "bảo mật", "bảo hành", "thanh toán", "vận chuyển", "thanh lý", "tin tức", "dự án"
+    ]
+    if post_type == "pages" or any(k in t for k in policy_kw):
+        return "policy", "Trang tĩnh/Chính sách"
+    if post_type in ("san-pham", "products", "du-an"):
+        return "product", "Sản phẩm/Dự án"
+    return "article", "Bài viết SEO"
+
+
+def score_wp_post_html(title: str, content_html: str, post_type: str = "posts") -> dict:
+    """Chấm điểm SEO 0-100 theo đúng thể loại (Bài viết SEO / Sản phẩm / Trang chính sách)."""
     clean_title = html.unescape(re.sub(r"<[^>]+>", "", title or "")).strip()
+    cat_key, cat_label = _detect_content_category(clean_title, post_type)
     raw_html = content_html or ""
 
     # Loại bỏ script/style trước khi đếm từ
@@ -68,28 +83,36 @@ def score_wp_post_html(title: str, content_html: str) -> dict:
     score = 0
     issues = []
 
+    # Ngưỡng độ dài & H2 theo từng thể loại
+    if cat_key == "policy":
+        w_good, w_mid, h2_good = 250, 120, 1
+    elif cat_key == "product":
+        w_good, w_mid, h2_good = 450, 250, 2
+    else:
+        w_good, w_mid, h2_good = 1000, 700, 3
+
     # 1. Độ dài nội dung (30đ)
-    if word_count >= 1200:
+    if word_count >= w_good:
         score += 30
-    elif word_count >= 800:
+    elif word_count >= w_mid:
         score += 22
-    elif word_count >= 400:
+    elif word_count >= max(80, w_mid // 2):
         score += 12
-        issues.append(f"Bài hơi ngắn ({word_count} từ)")
+        issues.append(f"Hơi ngắn ({word_count}/{w_good} từ)")
     else:
         score += 4
-        issues.append(f"Bài quá ngắn ({word_count} từ)")
+        issues.append(f"Quá ngắn ({word_count}/{w_good} từ)")
 
     # 2. Cấu trúc Heading H2/H3 (25đ)
-    if h2_count >= 3:
+    if h2_count >= h2_good:
         score += 20
     elif h2_count >= 1:
         score += 12
-        issues.append(f"Ít thẻ H2 ({h2_count})")
+        issues.append(f"Ít thẻ H2 ({h2_count}/{h2_good})")
     else:
         issues.append("Thiếu thẻ H2")
 
-    if h3_count >= 1:
+    if h3_count >= 1 or cat_key == "policy":
         score += 5
 
     # 3. Hình ảnh & Alt text (20đ)
@@ -100,11 +123,13 @@ def score_wp_post_html(title: str, content_html: str) -> dict:
         else:
             score += 4
             issues.append(f"{missing_alt}/{img_count} ảnh thiếu Alt")
+    elif cat_key == "policy":
+        score += 15  # Trang chính sách không bắt buộc nhiều ảnh
     else:
         issues.append("Chưa có hình ảnh")
 
     # 4. Internal link (15đ)
-    if internal_links >= 2:
+    if internal_links >= 2 or (cat_key == "policy" and internal_links >= 1):
         score += 15
     elif internal_links == 1:
         score += 8
@@ -115,8 +140,10 @@ def score_wp_post_html(title: str, content_html: str) -> dict:
     # 5. Trình bày danh sách / bảng (10đ)
     if has_list_or_table:
         score += 10
-    else:
+    elif cat_key != "policy":
         issues.append("Thiếu danh sách/bảng")
+    else:
+        score += 5
 
     if score >= 80:
         status = "good"
@@ -131,6 +158,8 @@ def score_wp_post_html(title: str, content_html: str) -> dict:
     return {
         "score": min(100, score),
         "word_count": word_count,
+        "category": cat_key,
+        "category_label": cat_label,
         "h2_count": h2_count,
         "img_count": img_count,
         "missing_alt": missing_alt,
@@ -197,7 +226,7 @@ def audit_wp_posts_batch(
         content_html = post.get("content", {}).get("rendered", "")
         if content_html:
             title = post.get("title", {}).get("rendered", "")
-            audit_res = score_wp_post_html(title, content_html)
+            audit_res = score_wp_post_html(title, content_html, post_type=post_type)
             audit_res["modified"] = modified
             cache[cache_key] = audit_res
             results[pid] = audit_res
@@ -218,7 +247,7 @@ def audit_wp_posts_batch(
                 pid = p.get("id")
                 title = p.get("title", {}).get("rendered", "")
                 modified = p.get("modified", "") or p.get("date", "")
-                audit_res = score_wp_post_html(title, c_html)
+                audit_res = score_wp_post_html(title, c_html, post_type=post_type)
                 audit_res["modified"] = modified
                 if c_html:
                     cache[f"{post_type}_{pid}"] = audit_res
