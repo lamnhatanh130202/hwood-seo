@@ -2,12 +2,12 @@
   "_summary": {
     "total_keywords": 126,
     "started_at": "10:29:31",
-    "status": "running"
+    "status": "stopped"
   },
   "bot_01": {
     "name": "Bot 1",
-    "status": "dwelling",
-    "detail": "Đang đọc bài viết: 23/88s (cuộn chuột)",
+    "status": "done",
+    "detail": "Đã dừng bởi người dùng",
     "processed": 15,
     "found": 9,
     "updated_at": "2026-12-15T11:11:30.387514"
@@ -30,8 +30,8 @@
   },
   "bot_04": {
     "name": "Bot 4",
-    "status": "dwelling",
-    "detail": "Đang xem sản phẩm liên quan: 59/86s (cuộn chuột)",
+    "status": "done",
+    "detail": "Đã dừng bởi người dùng",
     "processed": 8,
     "found": 6,
     "updated_at": "2026-12-15T11:11:30.349025"
