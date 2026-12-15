@@ -2,109 +2,149 @@
   "cookies": [
     {
       "name": "_GRECAPTCHA",
-      "value": "09AKhCRwhiLEcDuEJkrQV0VYLQ7GWpUxRqdrK9EfHptvL9O2HzZyqYVlwVsXsHhGP_nnX6goRNKS6n_DX_DQHZeE8",
+      "value": "09AKhCRwhbkss3v8mIKj-GfjrhDAwAx8Ca_UImh0rlGpkTkQBvF7TEHNQ4E66zhRtEmD9FVMCi_FLOJqvx7HRQgaM",
       "domain": "www.google.com",
       "path": "/recaptcha",
-      "expires": 1811560939.672446,
+      "expires": 1812781118.401945,
       "httpOnly": true,
       "secure": true,
       "sameSite": "None"
     },
     {
       "name": "SNID",
-      "value": "AMVnvojhpZCDVubN0nl4tK2msYS0LLgDfXulwWgrn5ticmMtNBDpEwcwcmFWwbMscsoGo7KmQRMiiUnJ7ONpNX6EYl94Lyoi",
+      "value": "AMVnvoh0BV8YZdjGDfLvzPiT6GJdW9f-QHenrZ2VE7BWCNEsd55GLM9s1gZlXSFDgB6aiYmp3LGuDrbdhACMAqE80RHGfiE8nxA",
+      "domain": ".google.com",
+      "path": "/verify",
+      "expires": 1812857178.916253,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "SNID",
+      "value": "AMVnvohDprupTVdLemzGUUuR2Spj06UebV9E5FrwlSf5SMZzQ9Y60yyUjZlfGmVOT9ju0Znkn7NxcwndgbSXA3Fcx2uVB7x_fA",
       "domain": ".google.com.vn",
       "path": "/verify",
-      "expires": 1812101298.447817,
+      "expires": 1812857247.197283,
       "httpOnly": true,
       "secure": true,
       "sameSite": "Lax"
     },
     {
       "name": "SEARCH_SAMESITE",
-      "value": "CgQIsKIB",
-      "domain": ".google.com.vn",
+      "value": "CgQIv6IB",
+      "domain": ".google.com",
       "path": "/",
-      "expires": 1811298160.395343,
+      "expires": 1812597979.04028,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Strict"
     },
     {
-      "name": "YSC",
-      "value": "6Z3gyCYDhTw",
-      "domain": ".youtube.com",
+      "name": "AEC",
+      "value": "Aaa9EJos6UnaffTojB3sa8oMXfYbmxvzIQE5a6PutglVsklp35bmkFv2lfc",
+      "domain": ".google.com",
       "path": "/",
-      "expires": -1,
+      "expires": 1812597979.040297,
       "httpOnly": true,
-      "secure": true,
-      "sameSite": "None",
-      "partitionKey": "https://google.com.vn",
-      "_crHasCrossSiteAncestor": true
-    },
-    {
-      "name": "VISITOR_INFO1_LIVE",
-      "value": "574wyOGMUGA",
-      "domain": ".youtube.com",
-      "path": "/",
-      "expires": 1811928165.124074,
-      "httpOnly": true,
-      "secure": true,
-      "sameSite": "None",
-      "partitionKey": "https://google.com.vn",
-      "_crHasCrossSiteAncestor": true
-    },
-    {
-      "name": "VISITOR_PRIVACY_METADATA",
-      "value": "CgJWThIEGgAgZg%3D%3D",
-      "domain": ".youtube.com",
-      "path": "/",
-      "expires": 1811928165.124217,
-      "httpOnly": true,
-      "secure": true,
-      "sameSite": "None",
-      "partitionKey": "https://google.com.vn",
-      "_crHasCrossSiteAncestor": true
-    },
-    {
-      "name": "datr",
-      "value": "7OkIa8BV_Qpjl4O6hZxr2har",
-      "domain": ".facebook.com",
-      "path": "/",
-      "expires": 1830306280.467671,
-      "httpOnly": true,
-      "secure": true,
-      "sameSite": "None"
-    },
-    {
-      "name": "m_pixel_ratio",
-      "value": "1",
-      "domain": ".facebook.com",
-      "path": "/",
-      "expires": -1,
-      "httpOnly": false,
       "secure": true,
       "sameSite": "Lax"
     },
     {
-      "name": "VISITOR_INFO1_LIVE",
-      "value": "574wyOGMUGA",
+      "name": "YSC",
+      "value": "bYvtrFNro60",
       "domain": ".youtube.com",
       "path": "/",
-      "expires": 1811747145.743999,
+      "expires": -1,
       "httpOnly": true,
       "secure": true,
-      "sameSite": "None"
+      "sameSite": "None",
+      "partitionKey": "https://google.com",
+      "_crHasCrossSiteAncestor": true
+    },
+    {
+      "name": "VISITOR_INFO1_LIVE",
+      "value": "-yfC6DGmNSc",
+      "domain": ".youtube.com",
+      "path": "/",
+      "expires": 1812598010.550008,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://google.com",
+      "_crHasCrossSiteAncestor": true
     },
     {
       "name": "VISITOR_PRIVACY_METADATA",
-      "value": "CgJWThIEGgAgZg%3D%3D",
+      "value": "CgJVUxIEGgAgZw%3D%3D",
       "domain": ".youtube.com",
       "path": "/",
-      "expires": 1811747145.744038,
+      "expires": 1812598010.550056,
       "httpOnly": true,
       "secure": true,
-      "sameSite": "None"
+      "sameSite": "None",
+      "partitionKey": "https://google.com",
+      "_crHasCrossSiteAncestor": true
+    },
+    {
+      "name": "__Secure-YNID",
+      "value": "Ct8BCAUSkQEBrdpOCU4ZPVHdf40O5pid4r84xTk8F2aNDrFoE3d_ayQ7BvmKY28dQQujyqdfpyFXvwOEa7iAHuCRbr6RZuf_wk76AvFaMH7Zm-zlROHf9Zdqtk4X2s-4haGaOpyX9wOK071CacZ3jIblibH_ranJLS2c3Rn1YrvfzIoLcQSJ-tc4aSDZ3naM4vpTKqNdLfG9KAUyRQHPHzDq3Ftf8KC8Hmmn2AWO-B_hRUixKsJLZS_17zH8c9X8e5eZ5RcO7lNntRwot3A3aaURG7f5hXzcOZIvXMtJIDggBw",
+      "domain": ".youtube.com",
+      "path": "/",
+      "expires": 1812598009.54982,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://google.com",
+      "_crHasCrossSiteAncestor": true
+    },
+    {
+      "name": "__Secure-ROLLOUT_TOKEN",
+      "value": "CL2hzNfDg_LREhDB4P-a9syYAxjJ0ZKb9syYAw%3D%3D",
+      "domain": ".youtube.com",
+      "path": "/",
+      "expires": 1812598010.549934,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://google.com",
+      "_crHasCrossSiteAncestor": true
+    },
+    {
+      "name": "YSC",
+      "value": "lupKTU4_HKc",
+      "domain": ".youtube.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://google.com.vn",
+      "_crHasCrossSiteAncestor": true
+    },
+    {
+      "name": "VISITOR_INFO1_LIVE",
+      "value": "AbRbLrbGqEU",
+      "domain": ".youtube.com",
+      "path": "/",
+      "expires": 1812781808.237119,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://google.com.vn",
+      "_crHasCrossSiteAncestor": true
+    },
+    {
+      "name": "VISITOR_PRIVACY_METADATA",
+      "value": "CgJVUxIEGgAgPQ%3D%3D",
+      "domain": ".youtube.com",
+      "path": "/",
+      "expires": 1812781808.237225,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://google.com.vn",
+      "_crHasCrossSiteAncestor": true
     },
     {
       "name": "sbjs_migrations",
@@ -118,7 +158,7 @@
     },
     {
       "name": "sbjs_first_add",
-      "value": "fd%3D2026-11-27%2007%3A58%3A22%7C%7C%7Cep%3Dhttps%3A%2F%2Fhwood.vn%2Fgia-tam-nhua-pvc%2F%7C%7C%7Crf%3Dhttps%3A%2F%2Fwww.google.com.vn%2F",
+      "value": "fd%3D2026-12-12%2003%3A40%3A42%7C%7C%7Cep%3Dhttps%3A%2F%2Fhwood.vn%2Fsan-pham%2Fpage%2F7%2F%7C%7C%7Crf%3Dhttps%3A%2F%2Fwww.google.com.vn%2F",
       "domain": ".hwood.vn",
       "path": "/",
       "expires": -1,
@@ -147,8 +187,38 @@
       "sameSite": "Lax"
     },
     {
+      "name": "_gcl_au",
+      "value": "1.1.2041132687.1797046843",
+      "domain": ".hwood.vn",
+      "path": "/",
+      "expires": 1804822843,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ga",
+      "value": "GA1.1.791619222.1797046843",
+      "domain": ".hwood.vn",
+      "path": "/",
+      "expires": 1831788815.304929,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "IDE",
+      "value": "AHWqTUkQ3D385MZatxuz9S4_FaWHJNGJ4YHqURA1fcz_lYdKl46tUVtxrflaKft4",
+      "domain": ".doubleclick.net",
+      "path": "/",
+      "expires": 1831606887.968673,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
       "name": "YSC",
-      "value": "_K0Cv-EMRDY",
+      "value": "Ow6-oNru7P4",
       "domain": ".youtube.com",
       "path": "/",
       "expires": -1,
@@ -159,95 +229,11 @@
       "_crHasCrossSiteAncestor": true
     },
     {
-      "name": "_gcl_au",
-      "value": "1.1.1244814747.1795766303",
-      "domain": ".hwood.vn",
-      "path": "/",
-      "expires": 1803542303,
-      "httpOnly": false,
-      "secure": false,
-      "sameSite": "Lax"
-    },
-    {
-      "name": "_ga",
-      "value": "GA1.1.240235414.1795766303",
-      "domain": ".hwood.vn",
-      "path": "/",
-      "expires": 1830938081.683191,
-      "httpOnly": false,
-      "secure": false,
-      "sameSite": "Lax"
-    },
-    {
-      "name": "ps_l",
-      "value": "1",
-      "domain": ".facebook.com",
-      "path": "/",
-      "expires": 1830651856.254104,
-      "httpOnly": true,
-      "secure": true,
-      "sameSite": "Lax"
-    },
-    {
-      "name": "ps_n",
-      "value": "1",
-      "domain": ".facebook.com",
-      "path": "/",
-      "expires": 1830651856.25416,
-      "httpOnly": true,
-      "secure": true,
-      "sameSite": "None"
-    },
-    {
-      "name": "wd",
-      "value": "393x852",
-      "domain": ".facebook.com",
-      "path": "/",
-      "expires": -1,
-      "httpOnly": false,
-      "secure": true,
-      "sameSite": "Lax"
-    },
-    {
-      "name": "__Secure-YNID",
-      "value": "CtsBCAUSjQEBDB6PDBKTuhNHxLtOKO30-KjrZwtUhfqj4XyxGtNnuBwP0sOa443xj-n4jf32VWImxUE8QSKG8JJsKTizGHyV_D-nGhQORH0J6r4rRY3Cf5J17K-O05_c-u-Jh82gwx-CTu9b_vH09JGoIKuoYnv4heeOLY0lB1dyNjubKk5cmEupHLDYbq-xnsP9zjQoBTJFARxY9WrHEQmZnTvSDqlURgqH42ouMSN-937YablPBkW-0mE9vOdfb-IVigKnvtEsBzJG9E2ct81N-qVHi0BlOGdrXlME",
-      "domain": ".youtube.com",
-      "path": "/",
-      "expires": 1811747038.840164,
-      "httpOnly": true,
-      "secure": true,
-      "sameSite": "None"
-    },
-    {
-      "name": "__Secure-YNID",
-      "value": "CtsBCAUSjQEBDB6PDOPPcUFJ3t0n8evkjcseDm5vqVEeMBmCTwN10ZllQOlB1ngrbWqv4-N4V91RPseFvK2mioVJzmB3wtHZCPfpKEsoDzp5bTLm-4vh0hZCNP1CcmnGwpPRM-t_p99ldUrf233bB3ZNFj-AqolDfmH4jGzkKohTUnMzhL_0HG5fYj92lEKPnY2U8QUoBTJFARxY9WoGR0hIGpYr_CS7crAYzvpj8Z8V9vGkZCWSa_4r57YfqmnsclMf9LU1jDfjU5v_P1NyWeK97lVtltHu55AxDgUD",
-      "domain": ".youtube.com",
-      "path": "/",
-      "expires": 1811842102.069378,
-      "httpOnly": true,
-      "secure": true,
-      "sameSite": "None",
-      "partitionKey": "https://google.com.vn",
-      "_crHasCrossSiteAncestor": true
-    },
-    {
-      "name": "__Secure-ROLLOUT_TOKEN",
-      "value": "CJv21-rR-r7DRxCYh5bji6eYAxjssqyU9raYAw%3D%3D",
-      "domain": ".youtube.com",
-      "path": "/",
-      "expires": 1811842102.069611,
-      "httpOnly": true,
-      "secure": true,
-      "sameSite": "None",
-      "partitionKey": "https://google.com.vn",
-      "_crHasCrossSiteAncestor": true
-    },
-    {
       "name": "VISITOR_INFO1_LIVE",
-      "value": "574wyOGMUGA",
+      "value": "PCbCgo-lF98",
       "domain": ".youtube.com",
       "path": "/",
-      "expires": 1811909897.862951,
+      "expires": 1812780764.339415,
       "httpOnly": true,
       "secure": true,
       "sameSite": "None",
@@ -256,10 +242,10 @@
     },
     {
       "name": "VISITOR_PRIVACY_METADATA",
-      "value": "CgJWThIEGgAgZg%3D%3D",
+      "value": "CgJVUxIEGgAgGg%3D%3D",
       "domain": ".youtube.com",
       "path": "/",
-      "expires": 1811909897.863065,
+      "expires": 1812780764.33948,
       "httpOnly": true,
       "secure": true,
       "sameSite": "None",
@@ -267,92 +253,52 @@
       "_crHasCrossSiteAncestor": true
     },
     {
+      "name": "AEC",
+      "value": "Aaa9EJqCUrbSz086uCY9XizZjXgs-rGjPMQ--2krbNgbq2r4DLnFwx_7Ng",
+      "domain": ".google.com.vn",
+      "path": "/",
+      "expires": 1812598042.313568,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "NID",
+      "value": "CqsCCAES3QEBktb8TyXEnvkzv_mXzdfVWsL6bgZeTsIhexwuTB1UYWzu2UshNw0yXbN3MCdhSM93P4f92E9AI4VU8Nhw5gx3zrC4DUDJYsneVsPI2rqPmPOAtdGpqR56NrmEzAmtpSNF0jYisfAOVopm0yinZrtxy1Ryo1ZWJ_K7OOGBKrdhJZlEQPJusGE4kvxWftCiPDRS3pSd1olX1PZiMbOF9llpDAE9AhO_BxlmUsvp7Fk-4gGtYOaPxMGc2L36a3MUw39qabZPoh4JA9SDyyBUjGO0S7Fdbl1x3B8O0WdQxygBMkUBRtaOH8YD4dzinN1q5dthyQq3oANUc3fKuZaa5PwiNzWM8lTuYDEt4WUJ5TABDoKUN-L8hcyWX2Sk1yXSIvoN0jyWLwg",
+      "domain": ".google.com",
+      "path": "/",
+      "expires": 1813039533.694899,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
       "name": "__Secure-YNID",
-      "value": "Ct8BCAUSkQEBDB6PDKfxDhoAdzXDlNRmkB1ChKT9j6ULZ0w-duAP7CCJoyVsEItNMIgu_Lfoveyu6Rx39oP3Pn-ikX4vVsTGCTCq_U9YcuabrgwMPzcslG7zvUKBT_3yqMRF-HmGrHDka-CprqhLm3C64w5272BQpnfTWuisk5TDyKkgaW_C8RDkGQLacqnTJCKyaKAV6CLzKAUyRQEcWPVqMKbup520_mgQ_m9jIvQao_gZEuFClnZ9wp8YRbHXVLMRJ9m2dbLFS4fEDuPuS6KHWw2cEKC_hphuYMkmHnKeAA",
+      "value": "Ct8BCAUSkQEBrdpOCUwADxpOmlpRfzr2zjlCfa0fA-UlUNMqrIOAZ8xABijUX6KhMWPMNmaI-gANT5xcnE_zq7bP83vg4zSMO8LsTVSnje_w7oXEFLz0khfOH-QzsYRl7Dvu1ac5AQ5Dh9wXvYTd6LfDzIuQj23K8nJK5yiKyMoM2i7P-BRjSIQMiPSRSwJprLiUicln5tuIKAUyRQHPHzDqMbhbbUpFaFyFvB5NSTuZfPyBQ4VBDAB3YKpTmNPrmKTgSwaGGdU_CkzTuYRDW1gyEwf_LDsblkftmehRckvKDQ",
       "domain": ".youtube.com",
       "path": "/",
-      "expires": 1811899322.041574,
+      "expires": 1812780391.602503,
       "httpOnly": true,
       "secure": true,
       "sameSite": "None",
-      "partitionKey": "https://hwood.vn",
+      "partitionKey": "https://google.com.vn",
       "_crHasCrossSiteAncestor": true
     },
     {
       "name": "__Secure-ROLLOUT_TOKEN",
-      "value": "CJHdwry3p876iQEQkqjz5tanmAMYpue1qcu4mAM%3D",
+      "value": "CJy8wvvFxZ6mKhDC7p3Z98yYAxjVu8zTndKYAw%3D%3D",
       "domain": ".youtube.com",
       "path": "/",
-      "expires": 1811899322.041917,
+      "expires": 1812780391.602652,
       "httpOnly": true,
       "secure": true,
       "sameSite": "None",
-      "partitionKey": "https://hwood.vn",
+      "partitionKey": "https://google.com.vn",
       "_crHasCrossSiteAncestor": true
     },
     {
-      "name": "IDE",
-      "value": "AHWqTUnU_LU4M5I9ZEU54O5jQUrK8DuPh3dYS629HrnKXRepPD1C6bljQPH-8KV-",
-      "domain": ".doubleclick.net",
-      "path": "/",
-      "expires": 1830914706.367102,
-      "httpOnly": true,
-      "secure": true,
-      "sameSite": "None"
-    },
-    {
-      "name": "AEC",
-      "value": "Aaa9EJo-IjSS6oTX1OWRPRb44Yhsamxumh2SKpGTbLpsusBbs6ajHbDv4Q",
-      "domain": ".google.com.vn",
-      "path": "/",
-      "expires": 1811298143.757424,
-      "httpOnly": true,
-      "secure": true,
-      "sameSite": "Lax"
-    },
-    {
-      "name": "NID",
-      "value": "CukBCAESmwEBM9Agl4QFRog0ebqkriXFd_ybbGyLU388FpWIPEjhua_9kCCbr-NesOL2idGmczOL4d8CHz13SNbyan8inVYt4vfphx-8hCVryIfq7rV8eymwOKt0Y5YpeNBkAu6MrPDJdjVFMDndWOPfc7aUyIlduh_2l6cjo8HJqC6L-g-ZVd_vvUOUr3mCv_TuHlhXSe4Vy21zQU0GqQTDdSgBMkUBcEpCz9d-dRA7EmRYhUTAQCeqiumEePblOCUmRlhPakvgRIc6vVLV2JWOUMUGVkaKOhLYu9u88N5XXOe0eLHOMAGPwAA",
-      "domain": ".google.com",
-      "path": "/",
-      "expires": 1812101299.971866,
-      "httpOnly": true,
-      "secure": true,
-      "sameSite": "None"
-    },
-    {
-      "name": "DV",
-      "value": "wzErDlFklK8h4Ovh8UQyktQbqJwHJFp_Hk7tc0SfywMAAAA",
-      "domain": "www.google.com.vn",
-      "path": "/",
-      "expires": 1796378633,
-      "httpOnly": false,
-      "secure": false,
-      "sameSite": "Lax"
-    },
-    {
-      "name": "NID",
-      "value": "CrECCAES4wEBM9Agl3LWbW51H97X0dvRTsoachTztcv3fcEIkv3GJChs3_aogNdCiQOgeRqDuU7TNEsO4HuhUaTVoVF99ukiBLPUBkNVFd-i13J9NGVMCwy2758hvIOkXWdKElOHjQAiJ01zjDgmJWVX1KLOMrJQv4SnGY4jeZ2Q4nEVp84hF8XLPIUSGKkuaLaJnuxPEfjqYhDFjORlG4M-3K65rToF7JVkW0xYUU4WIMclGbiTg1XzTBKBFnS6AcWSuUK0EuAvNhwtzNDuV_WI_xB8G4BkDcbwAz_SS6U2mq3QMsGCJb9-zigBMkUBcEpCz2-1NR0T9-fRCu7VZya54lTwqSb3Df45Iw7dGJy9LeyljUoQANLGa-ILI0hqPVJfy8eKhHgTtxKv1pfV_iuupwU",
-      "domain": ".google.com.vn",
-      "path": "/",
-      "expires": 1812189232.013814,
-      "httpOnly": true,
-      "secure": true,
-      "sameSite": "None"
-    },
-    {
-      "name": "__Secure-STRP",
-      "value": "ABNhA6ivA4hGzVG_G8UYiAwU3RjAQICz5GVg8i52yPDs5Ft7nblFCXdWA7O591bk0MF_Tb_9XhJ7PnV6OlQBD-G7hOmserQHcg",
-      "domain": ".google.com.vn",
-      "path": "/",
-      "expires": 1796378340.849603,
-      "httpOnly": false,
-      "secure": true,
-      "sameSite": "Strict"
-    },
-    {
       "name": "sbjs_current_add",
-      "value": "fd%3D2026-12-04%2009%3A54%3A01%7C%7C%7Cep%3Dhttps%3A%2F%2Fhwood.vn%2Fphan-loai-tam-op-ngoai-troi%2F%7C%7C%7Crf%3Dhttps%3A%2F%2Fwww.google.com.vn%2F",
+      "value": "fd%3D2026-12-14%2006%3A12%3A44%7C%7C%7Cep%3Dhttps%3A%2F%2Fhwood.vn%2Fmau-tran-nano-giat-cap%2F%7C%7C%7Crf%3Dhttps%3A%2F%2Fwww.google.com.vn%2F",
       "domain": ".hwood.vn",
       "path": "/",
       "expires": -1,
@@ -362,7 +308,7 @@
     },
     {
       "name": "sbjs_udata",
-      "value": "vst%3D11%7C%7C%7Cuip%3D%28none%29%7C%7C%7Cuag%3DMozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F127.0.0.0%20Safari%2F537.36",
+      "value": "vst%3D2%7C%7C%7Cuip%3D%28none%29%7C%7C%7Cuag%3DMozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F127.0.0.0%20Safari%2F537.36",
       "domain": ".hwood.vn",
       "path": "/",
       "expires": -1,
@@ -371,21 +317,95 @@
       "sameSite": "Lax"
     },
     {
+      "name": "__Secure-YNID",
+      "value": "Ct8BCAUSkQEBrdpOCSBnM-zh6N_DjgB0z9GsCgfPdUK_rkJ6I0R2yg_xJXLHHr5TgqpssyB533ZkZ_p-_d9AbZ2eXojO0npJqiU4JAXaOVuJigI4Np4vtDqR8pPVEewrdnec83lPirPz5AMEjhMQAmnPY02QLVqn5bKehJA5ev-e3VS8io1xTjphwO8AKCrAkfEO6q1bpBkJKAUyRQHPHzDqsCVlPaUK4e9le_Ih6HMqlX5wtZqTkOSzvZhQzieul5szBWkXB11yB-bpsq62lxlB1KstMlLU4LFmIu-z2mHBAA",
+      "domain": ".youtube.com",
+      "path": "/",
+      "expires": 1812780764.339129,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://hwood.vn",
+      "_crHasCrossSiteAncestor": true
+    },
+    {
+      "name": "__Secure-ROLLOUT_TOKEN",
+      "value": "CLT88_yc4uvcLhC-6KaA_8yYAxjko6eFn9KYAw%3D%3D",
+      "domain": ".youtube.com",
+      "path": "/",
+      "expires": 1812780764.339543,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://hwood.vn",
+      "_crHasCrossSiteAncestor": true
+    },
+    {
       "name": "sbjs_session",
-      "value": "pgs%3D2%7C%7C%7Ccpg%3Dhttps%3A%2F%2Fhwood.vn%2Ftuyen-dung%2F",
+      "value": "pgs%3D2%7C%7C%7Ccpg%3Dhttps%3A%2F%2Fhwood.vn%2F",
       "domain": ".hwood.vn",
       "path": "/",
-      "expires": 1796379881,
+      "expires": 1797230614,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_ga_Z9198DF1XP",
-      "value": "GS2.1.s1796378042$o11$g1$t1796378081$j21$l0$h0",
+      "value": "GS2.1.s1797228764$o2$g1$t1797228869$j60$l0$h0",
       "domain": ".hwood.vn",
       "path": "/",
-      "expires": 1830938081.682395,
+      "expires": 1831788869.662655,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "GOOGLE_ABUSE_EXEMPTION",
+      "value": "ID=03301b33f2507248:TM=1797229050:C=r:IP=160.22.174.114-:S=lIDnzX_6CMtw2sadfnjH__w",
+      "domain": ".google.com.vn",
+      "path": "/",
+      "expires": 1797239807.147387,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "SEARCH_SAMESITE",
+      "value": "CgQIwaIB",
+      "domain": ".google.com.vn",
+      "path": "/",
+      "expires": 1812781154.411598,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Strict"
+    },
+    {
+      "name": "NID",
+      "value": "CrECCAES4wEBktb8TySBdksQG3d95hlTZhMs94bfvcJz3s3vNJU_cipYwR66nJ_6tZrG-mMur9hF1CdCGqYnkWR_s2jJeeOfsafIdJ9foVCbuyxfKWNcCKlDEvWYLUcUW1ZWUnKe3I9lXmgIWMpgt96laNKEllO0jdDIwCRks4EaQeCWm3DAqJ0VFdg4TCRh6vLpeYCcYsaA5NQxKqU-VU4HGAES4AqscagCnEk8W9rjz4aBOSMv6QrgMFJ4KUa4rk2nNbqMIjX44YTP5IhUTLH3RKIAY9E7gCZCOQjFzmTRKIE0EccUkXpfLCgBMkUBRtaOHwN4W1OjMG5kpoHknKnsXv6Xw11ROp3bHlcHe7V_L7hIkt-JSF9YVLcHkON3nzM_D_2-5HlfkmKpd8WQz_qYag8",
+      "domain": ".google.com.vn",
+      "path": "/",
+      "expires": 1813039531.804156,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "__Secure-STRP",
+      "value": "ABNhA6ies0NM--j1thj77EGc6Qhmc3vJCvs0IxgrZAeZ6AVGpTXIJpftni-YQbB8_y5WVy-cE34ONZIgDOU9IGci0Juxq3DhltqL",
+      "domain": ".google.com.vn",
+      "path": "/",
+      "expires": 1797230148.757534,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Strict"
+    },
+    {
+      "name": "DV",
+      "value": "A30HmphDgwlNEM4dSZxmxyyaNf0zJ5qvh8cTyUhSrwAqADDDYjemFvoGJDMOANRc_i4_Ku1RhLkHAA",
+      "domain": "www.google.com.vn",
+      "path": "/",
+      "expires": 1797230450,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -393,32 +413,15 @@
   ],
   "origins": [
     {
-      "origin": "https://hwood.vn",
-      "localStorage": [
-        {
-          "name": "_gcl_ls",
-          "value": "{\"schema\":\"gcl\",\"version\":1,\"gcl_ctr\":{\"value\":{\"value\":0,\"timeouts\":0,\"errors\":0,\"eopCount\":0,\"creationTimeMs\":1795766302761},\"expires\":1803542302761},\"gsid_dc\":{\"value\":{\"joinId\":\"3c9r0jpTvw8vVAOGtXckbDJsgV30Hy4wgw\",\"lastJoinedTimeMs\":1796378042423},\"expires\":1796378342423},\"last_convs\":{\"value\":[],\"expires\":1804130851712}}"
-        }
-      ]
-    },
-    {
       "origin": "https://www.google.com.vn",
       "localStorage": [
-        {
-          "name": "sb_wiz.zpc.gws-wiz-serp.",
-          "value": "{\"0\":[[\"tấm ốp vách ngoài trời\",0,[512,650,67,871,362,308],{\"zl\":90000}],[\"gỗ nhựa composite ốp tường ngoài trời\",0,[512,650,67,948,871,362,308],{\"zl\":90000}],[\"tấm nhựa giả gỗ ngoài trời\",0,[869,394,871,362,308],{\"zl\":90000}],[\"tấm ốp gỗ nhựa ngoài trời\",0,[869,394,871,362,308],{\"zl\":90000}],[\"giá thanh lam gỗ nhựa ngoài trời\",0,[869,394,871,362,308],{\"zl\":90000}],[\"báo giá trần gỗ nhựa ngoài trời\",0,[869,394,871,362,308],{\"zl\":90000}],[\"giá gỗ nhựa ngoài trời kosmos\",0,[869,394,871,362,308],{\"zl\":90000}],[\"giá cổng gỗ nhựa ngoài trời\",0,[869,394,871,362,308],{\"zl\":90000}],[\"tấm nhựa giả gỗ ốp tường trong nhà\",0,[869,394,871,362,308],{\"zl\":90000}],[\"tấm nhựa giả gỗ ốp trần ngoài trời\",0,[869,394,871,362,308],{\"zl\":90000}]],\"1\":{\"av\":\"1368374379215211752\",\"by\":[{\"icon_uri\":\"https://www.gstatic.com/apigee-edge/connectors/viator.png\",\"name\":\"viator\",\"umid\":\"751158034\"},{\"umid\":\"825646013\",\"name\":\"experian\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=experian.com&sz=64\"},{\"icon_uri\":\"https://www.google.com/s2/favicons?domain=hrblock.com&sz=64\",\"umid\":\"576370425\",\"name\":\"hrblock\"},{\"name\":\"localiza\",\"umid\":\"611861196\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=localiza.com&sz=64\"},{\"icon_uri\":\"https://www.google.com/s2/favicons?domain=adobe.com&sz=64\",\"name\":\"adobe\",\"umid\":\"132100238\"},{\"icon_uri\":\"https://www.google.com/s2/favicons?domain=albertsons.com&sz=64\",\"name\":\"albertsons\",\"umid\":\"331715476\"},{\"icon_uri\":\"https://www.google.com/s2/favicons?domain=bigbasket.com&sz=64\",\"umid\":\"965231999\",\"name\":\"bigbasket\"},{\"icon_uri\":\"https://www.google.com/s2/favicons?domain=carrefour.com.br&sz=64\",\"name\":\"carrefour\",\"umid\":\"899058104\"},{\"icon_uri\":\"https://www.google.com/s2/favicons?domain=calm.com&sz=64\",\"umid\":\"843319859\",\"name\":\"calm\"},{\"umid\":\"956064194\",\"name\":\"fandango\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=fandango.com&sz=64\"},{\"icon_uri\":\"https://www.google.com/s2/favicons?domain=fredmeyer.com&sz=64\",\"umid\":\"577505061\",\"name\":\"fredmeyer\"},{\"name\":\"instamart\",\"umid\":\"622141986\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=instamart.in&sz=64\"},{\"name\":\"kingsoopers\",\"umid\":\"535446415\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=kingsoopers.com&sz=64\"},{\"umid\":\"760635250\",\"name\":\"kroger\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=kroger.com&sz=64\"},{\"umid\":\"472861794\",\"name\":\"peloton\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=onepeloton.com&sz=64\"},{\"umid\":\"762910803\",\"name\":\"safeway\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=safeway.com&sz=64\"},{\"icon_uri\":\"https://www.google.com/s2/favicons?domain=shaws.com&sz=64\",\"name\":\"shaws\",\"umid\":\"492828547\"},{\"icon_uri\":\"https://www.google.com/s2/favicons?domain=swiggy.com&sz=64\",\"name\":\"swiggy\",\"umid\":\"612584656\"},{\"icon_uri\":\"https://www.google.com/s2/favicons?domain=target.com&sz=64\",\"umid\":\"452264765\",\"name\":\"target\"},{\"icon_uri\":\"https://www.google.com/s2/favicons?domain=zepto.com&sz=64\",\"umid\":\"191396498\",\"name\":\"zepto\"},{\"umid\":\"508961876\",\"name\":\"androiddevsummit\",\"icon_uri\":\"https://lh3.googleusercontent.com/3GpU00eA8LUyIcRlR9TuX317QPT7VxX0e6iuA7ZX_yBXKX1vXWma9btmH757ievZBLw\"},{\"icon_uri\":\"https://www.google.com/s2/favicons?domain=urbancompany.com&sz=64\",\"umid\":\"905961806\",\"name\":\"urbancompany\"},{\"icon_uri\":\"https://www.google.com/s2/favicons?domain=alltrails.com&sz=64\",\"umid\":\"394817265\",\"name\":\"alltrails\"},{\"icon_uri\":\"https://lh3.googleusercontent.com/74CjZGJK-G0t85oGWVaRWkphK_sY8bai4ZGhz_QBjnbta20fGFDbwKs6u-7NnxZ48ls\",\"name\":\"angi\",\"umid\":\"480828052\"},{\"umid\":\"181894810\",\"name\":\"apartmentlist\",\"icon_uri\":\"https://lh3.googleusercontent.com/O9FB7V1j6kxgeYyo0jOHWSJqn8U-qDcNemJ_KQbkZMqTNOPzXZX7QDbmsFLJmlR0Imo\"},{\"name\":\"apartmentscom\",\"umid\":\"412746582\",\"icon_uri\":\"https://lh3.googleusercontent.com/VsmVcTF0gHfajjlKTcH-ROa-2M8UHbGOXX4HSxNzmZk-ipMQ7l5VfBCRoYkl7tomHA\"},{\"name\":\"bandsintown\",\"umid\":\"229336575\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=bandsintown.com&sz=64\"},{\"icon_uri\":\"https://www.google.com/s2/favicons?domain=clickbus.com.br&sz=64\",\"name\":\"clickbus\",\"umid\":\"700782567\"},{\"umid\":\"692992785\",\"name\":\"coinbase\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=coinbase.com&sz=64\"},{\"umid\":\"900883004\",\"name\":\"fever\",\"icon_uri\":\"https://www.gstatic.com/lamda/images/tools/logo_fever_2dda28d8d96d128169489.jpg\"},{\"name\":\"getninjas\",\"umid\":\"906780208\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=getninjas.com.br&sz=64\"},{\"name\":\"getyourguide\",\"umid\":\"521132125\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=getyourguide.com&sz=64\"},{\"icon_uri\":\"https://images.ctfassets.net/4f3rgqwzdznj/6aPqDDuIpaMZcg8Gqqc59E/cdfb20f2037dee689c3a6b27deb3bed6/GoodRx_logo.png?w=512&h=512&fm=png\",\"umid\":\"170468956\",\"name\":\"goodrx\"},{\"icon_uri\":\"https://lh3.googleusercontent.com/3qNnT3-Ez81EmD9PglQeOBXhC0_MljxKeLwZYczq3NHa3_ZhomjM_2FYxIna7kTZ9ek\",\"umid\":\"400712977\",\"name\":\"homh\"},{\"icon_uri\":\"https://www.google.com/s2/favicons?domain=ibkr.com&sz=64\",\"name\":\"interactivebrokers\",\"umid\":\"377356219\"},{\"icon_uri\":\"https://www.google.com/s2/favicons?domain=movida.com.br&sz=64\",\"umid\":\"982099113\",\"name\":\"movida\"},{\"icon_uri\":\"https://lh3.googleusercontent.com/SmKvTxrnfwWhAY-AmjqMASteU7WyCj5uz86Ag_5CQl9GO2EexFiXL8Yv7l1HYdQj2w\",\"umid\":\"609609983\",\"name\":\"olx\"},{\"icon_uri\":\"https://www.gstatic.com/lamda/images/tools/logo_picsart_47fb14ba1ad15c0ae9662.png\",\"umid\":\"106152521\",\"name\":\"picsart\"},{\"icon_uri\":\"https://www.google.com/s2/favicons?domain=realtor.com&sz=64\",\"name\":\"realtor\",\"umid\":\"875856631\"},{\"name\":\"seatgeek\",\"umid\":\"681971427\",\"icon_uri\":\"https://lh3.googleusercontent.com/UQPL8lZMCan1nojOTQN1b4dYqVxWCShrCSUdLkQ1yoq5KaEEEjimnoDT3C41YRwPXZk\"},{\"umid\":\"788271576\",\"name\":\"strava\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=strava.com&sz=64\"},{\"icon_uri\":\"https://www.gstatic.com/lamda/images/tools/logo_thumbtack_light_cddb78567f46a154ca30.png\",\"name\":\"thumbtack\",\"umid\":\"218040109\"},{\"umid\":\"438860541\",\"name\":\"ticketmaster\",\"icon_uri\":\"https://www.gstatic.com/lamda/images/tools/logo_ticketmaster_5903d8fb81ed6cdf74e29ba7e235f5ce.webp\"},{\"icon_uri\":\"https://www.google.com/s2/favicons?domain=turbotax.intuit.com&sz=64\",\"name\":\"turbotax\",\"umid\":\"428519637\"},{\"icon_uri\":\"https://www.google.com/s2/favicons?domain=zillow.com&sz=64\",\"umid\":\"628684133\",\"name\":\"zillow\"},{\"icon_uri\":\"https://www.google.com/s2/favicons?domain=zocdoc.com&sz=64\",\"umid\":\"648291735\",\"name\":\"zocdoc\"}],\"ag\":{\"a\":{\"90000\":[\"Liên quan đến nội dung tìm kiếm gần đây\",\"\",\"\",7]}}}}"
-        },
         {
           "name": "sb_wiz.dhp.2",
           "value": "CiYKG2LhuqNuZyBtw6B1IHThuqVtIOG7kXAgbmFubyABKNPrivqiNAoqCh9sYW0gY2jhuq9uIG7huq9uZyBuZ2_DoGkgdHLhu51pIAEo07mJ-qI0CikKHm3huqt1IHRy4bqnbiBuYW5vIGdp4bqtdCBj4bqlcCABKJLvh_qiNAoxCiZj4bqldSB04bqhbyB04bqlbSBuaOG7sWEgcHZjIHbDom4gxJHDoSABKPC7hvqiNAorCiB04bqlbSDhu5FwIHTGsOG7nW5nIG5hbm8gcGjhurNuZyABKOuqt9OiNA"
         },
         {
           "name": "sb_wiz.pq_tm_hp",
-          "value": "1796378032625"
-        },
-        {
-          "name": "ds;;frib",
-          "value": "p:m|l:0_true"
+          "value": "1797229849776"
         },
         {
           "name": "udla::iks",
@@ -426,15 +429,31 @@
         },
         {
           "name": "sb_wiz.pq",
-          "value": "vật liệu ốp tường ngoài trời"
+          "value": "tấm trần nhựa nano"
         },
         {
           "name": "rkLudSA403",
-          "value": "GJ0Uy91AeG8lSMnpyvox_tZTGGcbxByZ1yzRi_gEI6FTLxamOGnfGDbkmJR4nZFnIBrn0kB4M-sLPeEI1kXO43wSIealH2SADi9v2EOoiRcI_C_9lZ1i06674bmmPy1KncPxINDZZKO_F048yZb07K6DJBMEjIADfaBQ67liWdh8YFzV6OuwZmUrium-6LtFU78uFTQJhRDwgRagm57ldV6nELtHZ1PcSKh99tLS8w91N1laxHy1XKXc17YfmK-Zy_btXS14DD5djwA-dYlEwgFapts25W0kiFLTPoavrvkR9N8WbUtFdKAMURUeN7wrnHkXKwrDwWKNpgBsfQi_Hv_mCzM3iMnKVYd15V5F1_WGg0wsUcLXBKNKhb1S9z_cDS9-vOB-ju0E18ZxcPzB6OIRegxGwevj0kUa0iTEeioxtrieJUH9FWvKAIBYGIXDDs0JHa7WI1tp3lmpmiitVP3GNkR93V1Qmn-3BpBMlCi0H8gm1nhzRJYkK7N7ipVgZAZcvLo7h-pbkGIN1BlKduembh6uaFR4lBkMUDfsgjt2Di1EM109nsu-UTs6Em_n43ENMn8mAnNEgWeA75CBqprbM3F1I0QtZCwpbmYxrqol6kuTVDuvzGMUUWz8FCtuBAXuGaAtf-t44HEhdNlZ8oRzYJYmwVSC90f8pm8qsNtpzvWDa3RTYjfB7GnxhXuZQ4IQlPfrw0qn1RRA-GhswEEfexRSoDnmWS8dSRQe6GFc-Z6yTTfCjMI9LrpvBTAHzafzlW9CPx1fvxPsc8LSisuZ49wKRzTmIbxh_WKzdRL_9IetP_uTgEHdA6Dsp5Xu-CGAtK8tj9ZAgJdWBQg_bEFk0a5CTaG2oAyPu-yM6oQncGx-1nUs9Z7kTSTcSL3WkVojt5nGbWLMHP_6ek2sHjLsGiqGpQ0u-qUyiT4OsICqg1YgcmNaDE6ppG84RS0iaLg2vnROILSb8Ynqvv2wcMRVnWLgkWrvd4tmlYglLYxaYZiyZQC2g8chSj4od2mLyB8xrm-5FDsVfuY-53D8O3TWJOkhlF3ko_7qwDhj2tW4N7X4DHLU-dX6SF0iV5cJfxTnaC4y0ttLvbqGo7FVd4N3nPQG5Qd5W4bVQZfqKNP5YAwnD4nZstE1YDMg0g2b3FVKnT7syesLN4fQ84ZVTLwUfkj98g1ZDQ0SPfe8YQY3ctHvbarD4ToGO9F9UtpnJyFOcOLizfM5tetGBCv0zHpkj4hiQR5-MMeGth8zfXL10z_ckE9E8x_irdndYERVotRUUGS1_cehBWiQCMcspUtcD6k1UJMZYwNMut3Me1gZE2DfVBciDHfsxf_5wuX_P3-7eaGBVyCqRoz2sxBAl52T6h4HgExIaJOA3KuIruEYf8BXczt6G63ngbwwadU1HJ7Hqa2ta1gbZcxur6maPZOilvIXUEwrEoSGyMc121ClnpIkSQyDBino327frcI_4_HnIErYp1bQxBA8Oc5AtP4Dy8B0tiReFKAT0PzrPAsRDPhHBsqg2R-GRVZuJe3Utd3MCM6WhkzhUHCc7iaw4VPe05o2QzdnSJm2gVZq6U1ujP2nrEAwNLXsk-3u_TijOErGL40kvpq4_D9kPSTWX57Ms1K6QMkl-6FnufariEbda7VgEb8tk1fNMyxz08GBrGPbs8bbTNhHPcvf2mjJCEIN05Ri1RCXmpxVkys82-bp7De751VBCYz61hTTmK1CuNXPowPazQhyJ7HtBMHpQHkXWwuTZvJjgsSgSTPqjTC2WJRCyNVBssCVkCwN2ajEI-yLfQtHO08XaRy6lsypulGA-lIdynPJC1DKzn-6BwXmvjVEV7O6dOK1FrGdWfvR3NnAvRqQuWUATFmm8NvdUX4DS_hFTf2mu4qGdjAmJ_O6uHH7JKwSOd2tvYO6M6cW_aaJ5-er40RPx0Xf7VvYOXdJiW8mbkvS1B6W1p1je99OLZceQ1Y7AOkmB4fJxnFJKX0GupMqrYWcIRQrRYp9QbtfuWaQqbjoMwFrI2scs_KdFtWRxx8XCd2nJHCNkx8-gmEM3Jp_IRBmN1RDypZOCAm7Dyk6NVf2U1WU6_VI0B660lAd-J4aYteCRUz4WBtBDYMxhqCi9gUz98Lv8a8vsdopAULYCjz_nty6SyjW8zgGnk07P-HIcCPKvwuRFfN_pinV4mDC0T5FweX8-OuSAZ9uL4LcTg3ee6vN30Ps5RFk_oJrHb0Fzgqj4jnt0VouDj8I_YreA-jhymKKQhh5r9aph4MJr1Y5iZ2FZ-F7de16Eyz7JY2l0uTBmXwIt_2Uo4i5gGublTMguEJTqaEbhrMSn1Unw0BjIvyOqyzAJZxJ5xlYPtWS2YKdj2d1833WKFSqA5BNYYfADDwZpEEfT_emKT3Nb3WU-F0LzVG0pq80PcoxJGx8q098ofu01fxHmcdP1tePRV5LfXvc3mBxbKj5MCMDoUlT7IYrhFUgR4WRwLAQ2SPbDiBqB-HXYRXZTcVtCRZoPXGuIrAROtgX4_OdXEuQqiomk9I4rvnWFVx4B2AQ96aauujHSMWeKrlEnZnSMvwviNjzjbqXP9YSslNJJPNyXh5jbsZ5fu5EtTHoF5D_8tsAhad5db1jju9wvLxc7ZclgFx3ezAagFWNQ1FhwlhP8zXMYFRLDEdI7Kuki-xP0wb4TloATft73vtZt0sGcL5OmdzHLmW2NJmBSt_Vjf9N5qksoDfdSwny1G0jwOjz4-tAnceG8plhDR2c_HCbY-Z3CfVeayDRT47t1F-6fiNi2M2U-EsKax1NZtasKYufaYj_ZkGX00ImDavk5VBY5PWcHo5Q0Q2efmDvSL2sJwxBru99vH-mri7TBH6AG41u_Pu7gCTIuAduM1-2YDC1u3WRp5VrDL7IPOb0pTzS5fxeWwxDW_SazcVF1bumX7T6jJXq9nzrEIDh78lr2wHvbWpldiKxbkfxVdoUG8YtrAGfhzBNs8AY3j_fHB5pyoCga30DVGPpTwp_ON0gGCDqslEjwFen0cjTk-Rp8TCWsG8RXxP8K8MnbvWCBnVNq2aClO_wPZlW9bGaCxE2h5934L5PuTqj9K9avwQ4-pPJeYy9eyBHdyf0rVT1O6Kdgpev5Xk-HpqnOEuKqkJFrCMlhGm0iGGbYET3b-EpQ3-d9blQCj7DQkMdScvmjOiRD2HTqWJc1dPH6fV3zmN0I6tqSxxu-G3jdtLPVr9wXqOSMbXUJReTZTlLVjOL662fEUDhNRR155SdgoTCaAr5G_yTvKETJVQ3qv7hR8aZta83v8flMTchOyWTosfXUv8ZYJo2cxEOuumsw4HUtqiONm2m7nVNIdcyDnWI7Jnxu_-3EOBmaJmmF7uJDRx5aN4dfXRx2diavKqbUr7HLMXd5mXUoPq-kvhBtZDCnIP-Zy2Zj0h2NjzKZYbW2sV3G1FkgaanosIOZPiC7Ld7K-Js1mEK6nOgUPHRffIvhLiQPXT5h-UMFrhxdFdZqF9S4tSXZews7GDPO4IbHfZ3xhhQdKwhn_zDM5tvjX0ByUYonai0h4aFuPevd2e9hS5YrvqZMpdd2DvwAgqiAybbp1TXJPQiE5j3QnhwiV88lrp9OLTSXPZbkA"
+          "value": "w3OOSXyx9qqks6BslNE97r3-OspiaqkEimPcjejGvvpMQK8RfBTY90xHsOicqJXzIZqGohBEPH3Py204Xd26HLsV2ewjuyIhKh5JbYDwv49fNuWsrwGRh9bmdoXZAAGGX7iLcrNoO-9xbOmlx8xaqYrSSfs0AC5Dxy22s3XfDXESWPR-UOmvW4jpjO1DNeXwKCT7OSd3DEpzCpxsp-peoiyiZetN7JX0CrXXa1wUrltv2NRik-JOtEw8Qgz84LPJxGvIFI-BMBMgwQk_pErLpHw616X6BZBiyevg8UDxOM047wWoJ1KCTRFIthgEd3i_wQ1i1_2k-NgqbCUUC8LczKOnTFEAdTA6KMiegOqTtrIM4dSd34MxZGgJyuzleWIoelIDqWdkZA-8m2XIpBYnYnfSmDsLLT8u70u8OCEFjdXAuhA389hD6WOhDlvw5BxI8NAXu0lfGPaIlY6rz7jjDq57RDmPBLbSvbs2vLy2qHLRb6u_3UOaN-5b-FdFzeaM-kXy72S75SQGFvoVxZYGtnt4ZOl38fq89ihBpORGvDN7bNZhGsE_6_KyimhqZqbHfM454QqmTelV-5CpV0wIh9Li2cuba9u490TBa63tirsG_W4YCIRxTQejXjtneC3clX3Sdb_PBOYG9w8eIDNSlHROUZecfwqw6bz1c1IyeoXFVEVnRtVqsKG_Wvk9bbN8GQXPvq4sNH9pvPgmVlH2iQ8-1TmoDwFv9gZvt2AY3YtTlEhH1X7WsODrASOfSfzwU2lAwYEEgNk8yPr-9XoPQB4EaVeuZ0WmPdgz6dwivicdBe-PboAHfbnSXmzjgMxcRAWt2FcWK06oRl7fDiKzn4qgLWS8RpFg1-nIMi5HuEDYvz9mIMoToPsDxNkLB9MUCHYm31n0Wu0KdcYbtP348CDMKQ6M9kvbjOPRCbjeW1Wy_AUY6otYalgW7n7y0Bs44_j0GyiLFOoZZ7wAsE7NCRmBCM1yPm5gRhJdO3siBzPX4mFSJdoQbsUl5BsTFkU25CqvCY0ScgUEtF0V24ukpnbCVPQd8f2RNaUigBMntIB4sagHbJiQtQuQPu8Pag9IHBFX9RwKTNwpMVodVRqakwqhCOoFOUMNPrLoLsq4KKwwILed9-lEp0V5ajMQrf-GuR4wH3xgAA-OiaZEvlap9VOJcsWg29Z8ZEB981DS-K3Sx5uXJ9EXsOEIQBi9cVXtqZG7O7Uj3TdaumHREIRrSyxkrFBLqeI5VXz2fp_yQqReHMPOEjo9x-uve0yj-4DleNE4pJw4s0swIp4DPzktW5R7MmGy0NX54TshakjW0O0o6MjvpC_7ubAnIx6JVi4hyTEQqtcqLnhU7YLwdJbt9MmJ7Hmij31rTQVveivN7B3GARt3MsfmR3ylfYhFYXdczRY_HwvCbkji--s0LzqI96pUSEqfqTxY3EL8VO_gasqdoXbCZjM9ORLUUVFMOqIOqxlXCHxQvS8MksApOpHfuwP-3DvIYKJ_MBoRpzfdqImNJhsfEAaiZomPgY3OCk67scA_VYd4eN8e_FNYDWprKI_xQ8aGb5N0qjKYrRptOC57ZmvylAiHW9rCnu3mRu2a_jULNmKhP77aE3JKdDMBFBGlxcNOFRHW3FgcFBSyPtfW1K5MoQ1zwUX6O-aytHV0u65SnoL7dYv_clXYX0bJu3MZZcpGOCIEC8ww6EfH-x6miSuPllZ9kzRkoUmOmrx83BB_GdT2oCc-WA43FidyWJRFa-RRc08GU67Rg63MyMUUm-z1ycHih8m14g25rnu0jS5tsMngpwPCiLzdbrOa2X0LP9ZLQCRTSK3Xg7XH0KiR8s_Dav0OQd1e0jmQf-gs0AkgjIRjGMEPvztPGlCk3oD3YKf3VhcX16FW2qbtTDmqmnnvjMjOYmASb78u4CezZcFNFfvDDzsdoweimmqk66U3Hko_pxJIxAkqytyA9kmKp2xc8ZVkZyh-rqxnCp-t3yGtxL8SUrBfPazQTGMkYCBJ9L-SfCAtPLESGHZK28mlb5QvVGzaDmJsMx4RnxsgrFyto3iN1khkZPMJAbUNrAINTV3RVjliXD1TaErUNp7PhyrKqCSAFxqzYDaHiIeMn8NY4Amws1wPk4Tgoa9jd3VZo3BMsHqmCZuJyKz3D7B0PfTPNMd2Vj6urqfmH6eS7SWiKkTFSgTkzeBxVdEv0Gzytr4qhqccTr2JfJi_bD701D6slhKPerxqXcrhxpLiLABWOL_m1cZn6ZQZI9zzGVxqpB2lte3LgEw2WnHzkHCbQZq-75Svo9q3ip9U4YB3a1XHvAjMKzqxzQXlhO2bzuoi2Xq-DGpOcDEk-9WOVoCSceivNOS-rPl_RgOOoUwIWfx9wc3dxny-U4R3_0sQxaaT4md-px1ue0hcHmeuA8D6GyYx72TLuZP7IxBA-BhxycYYZ8DSY_OgnWmznLKUVfdA1aKZmxlDgbDw5qRrSXvAwIJ91bsTI_jNZ5QGMZQ2se_Jlju4SJ2CLcsphneVka7-xsI5xByB6eBpeaDsN6VYG-oPLdFmPruYQw0vYQtMl1n12UTKRB4wLmRNRsYAM4ErqXwPkGQBwLgTO7nSfWl0qJwa1qP1SnTTCuYRGZLlK-uiro3ay6NcFYaBPDxSbzvBLO8CaIgcDBO6ySjyiSKXvKvZNi4V7hvd0bT2_9-Awk6qyF0pkXcGBDYEgF8mAk5clD0zv17eQSvefnvGoOLAffEsaQMkxygNnvev_iF3xCJ03d8CWOw7A1-sDjPsnVNQpk52bKxaSQV7wa_vOMYgyEleF7klfMnPFcziHWE3_DHLsXEg0r8_y4YmBOrHl4QlHNwV1Y4pKQgMYVrrprR87jp1-reAWgHKkNr45YYq5YbWAOvtSS-2Q_Z30flDI6zJBWhtIkOG8HdF8muG61QR7p-KhvJVBbkRdF0dYznprmuZ-zbgw-oSFY8bZWDn0fLj9JyQ0efH9VSpnXDig7f8kbReRKG3mUxrQK9d5nVkobKVfKcKm0nuFkUqZ6Pf3GbgzfTH2DCUmzF5DzHRYyv-ZD-5is2yGY1u3D5EtWxWXMGaN-yEBSE5So3hyKxSCGEHYgrm1dKG39F_1GCG8gCUSGHJdJuM-3rULJOaC6AtTuChYZ9aPWj6_LT0Dwg8YKV5ugzbxteaGvRsS9cRh_ou_dZl7CSqGLE5jkPmvTqECRtonwFLftKWVfcxfwYQL2vIkikzBpDbxf17g_Bf8oH8Vl1kihW0RICoLweHE8xnueHlI13ZAWDFqO_c6xWvPPoOZE5iGJHcC472Y3uh1InitDyF3rfazDjiwhMvucbJ1jar9uD_KjstfoOQhq8ldONw6rsk7xn0tAEo6oIu1hyKU54GSH-Q1OuijVziCYzhBEGr6ywpcEciVJn939cqmw53bJMU3b72T4LqN_aTC0kB4cyHM2mFILhtS95c1zB_BQwx-2vRaFRcF88UL9HOv-A3dUrpgUye5gFHyIJzTGPELisTRgBpI0NAsjGE25NRLDs4A9iianmugIl_RXP7BRuqLmk5il-GJnnhgxbTSqfZzCwh0GY0gjlRnldWunJsp-ia6OXUIbTOa3NRvSqpLJSMJ7VYwbcOn48x6T1fILuMkmTS1mbyBx89TmrQaEuaTpZ637CdRBtCRG7M_IodMXfWKZEXUkqGfOaGufeyXPKWx2cmJCZFiXw_iLH7-_RXP1G0l5EjrC62uaDy1-FpY2Nnv5-Aq3Mq62b3VV6c12AUcYoXgt7W9K-O8-sbNAqtyITtOel1DY8Ph4ofM1q4F2NqWKtuK0gLq-jxfOig4DDHVI8X94VriZt3-oCwxh_DH1PoD7WURCjyPpifmvvTGYNqA2Pl-62jNAJatQi3FYfZX-Le7cc2BMuwamqZSzVLGHwChyUqa8lIIsbaag"
         },
         {
           "name": "sb_wiz.sr_di",
-          "value": "GPzT_a2u1rHa2gEYj8bXseCRiahNGIH6-t3NvO-rEBi_25-DyPvLpngYmZzji5uvi_r6AQ"
+          "value": "GJa1-fn7sqnJQRiW_fO32-ulwPcBGLm-oqaB4rb94wEYocyY04yFgeMOGIDO1P2RodL7rwE"
+        },
+        {
+          "name": "udla::sr",
+          "value": "0"
+        },
+        {
+          "name": "_c;;i",
+          "value": "p:*|l:9007199254740991_1"
+        },
+        {
+          "name": "sb_wiz.zpc.gws-wiz-serp.",
+          "value": "{\"0\":[[\"tấm trần nhựa nano 60x60\",0,[512,650,67,871,362,308],{\"zl\":90000}],[\"giá tấm nhựa nano tráng gương\",0,[869,394,871,362,308],{\"zl\":90000}]],\"1\":{\"by\":[{\"icon_uri\":\"https://www.gstatic.com/apigee-edge/connectors/viator.png\",\"display_name\":\"Viator\",\"umid\":\"751158034\",\"name\":\"viator\"},{\"display_name\":\"Experian\",\"umid\":\"825646013\",\"name\":\"experian\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=experian.com&sz=64\"},{\"display_name\":\"H&R Block\",\"umid\":\"576370425\",\"name\":\"hrblock\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=hrblock.com&sz=64\"},{\"icon_uri\":\"https://www.google.com/s2/favicons?domain=localiza.com&sz=64\",\"umid\":\"611861196\",\"name\":\"localiza\",\"display_name\":\"Localiza\"},{\"display_name\":\"Adobe Express\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=adobe.com&sz=64\",\"umid\":\"132100238\",\"name\":\"adobe\"},{\"icon_uri\":\"https://www.google.com/s2/favicons?domain=albertsons.com&sz=64\",\"display_name\":\"Albertsons\",\"umid\":\"331715476\",\"name\":\"albertsons\"},{\"umid\":\"965231999\",\"name\":\"bigbasket\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=bigbasket.com&sz=64\"},{\"display_name\":\"Carrefour\",\"umid\":\"899058104\",\"name\":\"carrefour\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=carrefour.com.br&sz=64\"},{\"umid\":\"843319859\",\"name\":\"calm\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=calm.com&sz=64\",\"display_name\":\"Calm\"},{\"umid\":\"956064194\",\"name\":\"fandango\",\"display_name\":\"Fandango\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=fandango.com&sz=64\"},{\"icon_uri\":\"https://www.google.com/s2/favicons?domain=fredmeyer.com&sz=64\",\"umid\":\"577505061\",\"name\":\"fredmeyer\",\"display_name\":\"Fred Meyer\"},{\"icon_uri\":\"https://www.google.com/s2/favicons?domain=instamart.in&sz=64\",\"umid\":\"622141986\",\"name\":\"instamart\",\"display_name\":\"Instamart\"},{\"icon_uri\":\"https://www.google.com/s2/favicons?domain=kingsoopers.com&sz=64\",\"umid\":\"535446415\",\"display_name\":\"King Soopers\",\"name\":\"kingsoopers\"},{\"umid\":\"760635250\",\"name\":\"kroger\",\"display_name\":\"Kroger\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=kroger.com&sz=64\"},{\"display_name\":\"Peloton\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=onepeloton.com&sz=64\",\"umid\":\"472861794\",\"name\":\"peloton\"},{\"icon_uri\":\"https://www.google.com/s2/favicons?domain=safeway.com&sz=64\",\"umid\":\"762910803\",\"name\":\"safeway\",\"display_name\":\"Safeway\"},{\"icon_uri\":\"https://www.google.com/s2/favicons?domain=shaws.com&sz=64\",\"display_name\":\"Shaw's\",\"umid\":\"492828547\",\"name\":\"shaws\"},{\"icon_uri\":\"https://www.google.com/s2/favicons?domain=swiggy.com&sz=64\",\"display_name\":\"Swiggy\",\"umid\":\"612584656\",\"name\":\"swiggy\"},{\"display_name\":\"Target\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=target.com&sz=64\",\"umid\":\"452264765\",\"name\":\"target\"},{\"display_name\":\"Zepto\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=zepto.com&sz=64\",\"umid\":\"191396498\",\"name\":\"zepto\"},{\"icon_uri\":\"https://lh3.googleusercontent.com/3GpU00eA8LUyIcRlR9TuX317QPT7VxX0e6iuA7ZX_yBXKX1vXWma9btmH757ievZBLw\",\"umid\":\"508961876\",\"display_name\":\"Android Dev Summit\",\"name\":\"androiddevsummit\"},{\"umid\":\"905961806\",\"name\":\"urbancompany\",\"display_name\":\"Urban Company\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=urbancompany.com&sz=64\"},{\"icon_uri\":\"https://www.google.com/s2/favicons?domain=alltrails.com&sz=64\",\"umid\":\"394817265\",\"display_name\":\"AllTrails\",\"name\":\"alltrails\"},{\"umid\":\"480828052\",\"name\":\"angi\",\"icon_uri\":\"https://lh3.googleusercontent.com/74CjZGJK-G0t85oGWVaRWkphK_sY8bai4ZGhz_QBjnbta20fGFDbwKs6u-7NnxZ48ls\",\"display_name\":\"Angi\"},{\"display_name\":\"Apartment List\",\"umid\":\"181894810\",\"name\":\"apartmentlist\",\"icon_uri\":\"https://lh3.googleusercontent.com/O9FB7V1j6kxgeYyo0jOHWSJqn8U-qDcNemJ_KQbkZMqTNOPzXZX7QDbmsFLJmlR0Imo\"},{\"icon_uri\":\"https://lh3.googleusercontent.com/VsmVcTF0gHfajjlKTcH-ROa-2M8UHbGOXX4HSxNzmZk-ipMQ7l5VfBCRoYkl7tomHA\",\"display_name\":\"Apartments.com\",\"umid\":\"412746582\",\"name\":\"apartmentscom\"},{\"icon_uri\":\"https://www.google.com/s2/favicons?domain=bandsintown.com&sz=64\",\"display_name\":\"Bandsintown\",\"umid\":\"229336575\",\"name\":\"bandsintown\"},{\"display_name\":\"ClickBus\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=clickbus.com.br&sz=64\",\"umid\":\"700782567\",\"name\":\"clickbus\"},{\"icon_uri\":\"https://www.google.com/s2/favicons?domain=coinbase.com&sz=64\",\"umid\":\"692992785\",\"name\":\"coinbase\",\"display_name\":\"Coinbase\"},{\"icon_uri\":\"https://www.gstatic.com/lamda/images/tools/logo_fever_2dda28d8d96d128169489.jpg\",\"umid\":\"900883004\",\"display_name\":\"Fever\",\"name\":\"fever\"},{\"umid\":\"906780208\",\"name\":\"getninjas\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=getninjas.com.br&sz=64\",\"display_name\":\"GetNinjas\"},{\"icon_uri\":\"https://www.google.com/s2/favicons?domain=getyourguide.com&sz=64\",\"umid\":\"521132125\",\"name\":\"getyourguide\",\"display_name\":\"GetYourGuide\"},{\"icon_uri\":\"https://images.ctfassets.net/4f3rgqwzdznj/6aPqDDuIpaMZcg8Gqqc59E/cdfb20f2037dee689c3a6b27deb3bed6/GoodRx_logo.png?w=512&h=512&fm=png\",\"display_name\":\"GoodRx\",\"umid\":\"170468956\",\"name\":\"goodrx\"},{\"icon_uri\":\"https://lh3.googleusercontent.com/3qNnT3-Ez81EmD9PglQeOBXhC0_MljxKeLwZYczq3NHa3_ZhomjM_2FYxIna7kTZ9ek\",\"display_name\":\"Homh\",\"umid\":\"400712977\",\"name\":\"homh\"},{\"umid\":\"377356219\",\"name\":\"interactivebrokers\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=ibkr.com&sz=64\",\"display_name\":\"Interactive Brokers\"},{\"icon_uri\":\"https://www.google.com/s2/favicons?domain=movida.com.br&sz=64\",\"umid\":\"982099113\",\"display_name\":\"Movida\",\"name\":\"movida\"},{\"icon_uri\":\"https://lh3.googleusercontent.com/SmKvTxrnfwWhAY-AmjqMASteU7WyCj5uz86Ag_5CQl9GO2EexFiXL8Yv7l1HYdQj2w\",\"umid\":\"609609983\",\"name\":\"olx\",\"display_name\":\"Zap Imóveis\"},{\"icon_uri\":\"https://www.gstatic.com/lamda/images/tools/logo_picsart_47fb14ba1ad15c0ae9662.png\",\"umid\":\"106152521\",\"name\":\"picsart\",\"display_name\":\"Picsart\"},{\"icon_uri\":\"https://www.google.com/s2/favicons?domain=realtor.com&sz=64\",\"umid\":\"875856631\",\"name\":\"realtor\",\"display_name\":\"Realtor.com\"},{\"umid\":\"681971427\",\"name\":\"seatgeek\",\"icon_uri\":\"https://lh3.googleusercontent.com/UQPL8lZMCan1nojOTQN1b4dYqVxWCShrCSUdLkQ1yoq5KaEEEjimnoDT3C41YRwPXZk\",\"display_name\":\"SeatGeek\"},{\"icon_uri\":\"https://www.google.com/s2/favicons?domain=strava.com&sz=64\",\"display_name\":\"Strava\",\"umid\":\"788271576\",\"name\":\"strava\"},{\"umid\":\"218040109\",\"name\":\"thumbtack\",\"icon_uri\":\"https://www.gstatic.com/lamda/images/tools/logo_thumbtack_light_cddb78567f46a154ca30.png\",\"display_name\":\"Thumbtack\"},{\"icon_uri\":\"https://www.gstatic.com/lamda/images/tools/logo_ticketmaster_5903d8fb81ed6cdf74e29ba7e235f5ce.webp\",\"display_name\":\"Ticketmaster\",\"umid\":\"438860541\",\"name\":\"ticketmaster\"},{\"icon_uri\":\"https://www.google.com/s2/favicons?domain=turbotax.intuit.com&sz=64\",\"umid\":\"428519637\",\"display_name\":\"TurboTax\",\"name\":\"turbotax\"},{\"display_name\":\"Zillow\",\"icon_uri\":\"https://www.google.com/s2/favicons?domain=zillow.com&sz=64\",\"umid\":\"628684133\",\"name\":\"zillow\"},{\"icon_uri\":\"https://www.google.com/s2/favicons?domain=zocdoc.com&sz=64\",\"umid\":\"648291735\",\"name\":\"zocdoc\",\"display_name\":\"Zocdoc\"}],\"ag\":{\"a\":{\"90000\":[\"Liên quan đến nội dung tìm kiếm gần đây\",\"\",\"\",7]}},\"av\":\"11116212713661314125\"}}"
+        },
+        {
+          "name": "ds;;frib",
+          "value": "p:m|l:0_true"
         },
         {
           "name": "udla::ltp",
@@ -447,14 +466,15 @@
         {
           "name": "sb_wiz.sc_pq",
           "value": ""
-        },
+        }
+      ]
+    },
+    {
+      "origin": "https://hwood.vn",
+      "localStorage": [
         {
-          "name": "udla::sr",
-          "value": "0"
-        },
-        {
-          "name": "_c;;i",
-          "value": "p:*|l:9007199254740991_1"
+          "name": "_gcl_ls",
+          "value": "{\"schema\":\"gcl\",\"version\":1,\"gsid_dc\":{\"value\":{\"joinId\":\"h1nsrR7BRsSKPuTDt5daafbDFEtd-WPtSg\",\"lastJoinedTimeMs\":1797228764584},\"expires\":1797229064584},\"gcl_ctr\":{\"value\":{\"value\":0,\"timeouts\":0,\"errors\":0,\"eopCount\":0,\"creationTimeMs\":1797046843013},\"expires\":1804822843013},\"last_convs\":{\"value\":[],\"expires\":1804822843014}}"
         }
       ]
     },
@@ -462,24 +482,60 @@
       "origin": "https://www.facebook.com",
       "localStorage": [
         {
-          "name": "Session",
-          "value": "t6w7mb:1796261162681"
+          "name": "mutex_falco_queue_critical^$h:-48rgvm^$",
+          "value": "2cckep:1797041919236"
         },
         {
-          "name": "_cs_viewer",
-          "value": "0"
+          "name": "mutex_falco_queue_log^$h:-48rgvm^$",
+          "value": "2cckep:1797041919236"
         },
         {
-          "name": "_cs_version",
-          "value": "_@_2h"
+          "name": "falco_queue_critical^$h:-48rgvm^$ff628d6b0526f0591",
+          "value": "{\"items\":[{\"name\":\"ods_web_batch\",\"policy\":{\"r\":1,\"s\":1},\"time\":1797041990748.6,\"extra\":\"{\\\"batch\\\":{\\\"7173\\\":{\\\"entities.ff_js_web.bd_pdc_signals.2220391788200892.1058.C3\\\":{\\\"event.logged\\\":{\\\"n\\\":1,\\\"d\\\":null},\\\"event.info.upload_method.banzai.log_critical\\\":{\\\"n\\\":1,\\\"d\\\":null},\\\"event.info.banzai.log_critical.upload_processing\\\":{\\\"n\\\":1,\\\"d\\\":null},\\\"event.uploaded\\\":{\\\"n\\\":1,\\\"d\\\":null},\\\"event.captured\\\":{\\\"n\\\":1,\\\"d\\\":null}},\\\"entities.ff_js_web.perf.2220391788200892.1058.C3\\\":{\\\"event.logged\\\":{\\\"n\\\":1,\\\"d\\\":null},\\\"event.captured\\\":{\\\"n\\\":1,\\\"d\\\":null}}}}}\",\"tags\":[1,128],\"sessionId\":\"0idzgg:bl1ox9:2cckep\",\"appId\":\"2220391788200892\",\"deviceId\":\"fd.ARv3GF10DUh39NaWJ3RCh-LpmU9Ra-dzWIp6NXZQI_tTPj3bCo_1tBP3B4oeXgUQ3vqeHP-sBShI4uR0hYGRxSTT\",\"appVersion\":\"1058.683.571.0 (1058683571)\"}],\"ts\":1797041952758.8,\"metadata\":{\"fbIdentity\":{\"actorId\":\"0\",\"accountId\":\"0\"},\"claims\":[],\"serialized\":\"HBYAFgAZCCaAgAIAAA==\"}}"
+        },
+        {
+          "name": "falco_queue_critical^$h:-48rgvm^$fdd949b3f9300545f",
+          "value": "{\"items\":[{\"name\":\"ods_web_batch\",\"policy\":{\"r\":1,\"s\":1},\"time\":1796871155027.9,\"extra\":\"{\\\"batch\\\":{\\\"7173\\\":{\\\"entities.ff_js_web.bd_pdc_signals.2220391788200892.1058.C3\\\":{\\\"event.logged\\\":{\\\"n\\\":1,\\\"d\\\":null},\\\"event.info.upload_method.banzai.log_critical\\\":{\\\"n\\\":1,\\\"d\\\":null},\\\"event.info.banzai.log_critical.upload_processing\\\":{\\\"n\\\":1,\\\"d\\\":null},\\\"event.uploaded\\\":{\\\"n\\\":1,\\\"d\\\":null},\\\"event.captured\\\":{\\\"n\\\":1,\\\"d\\\":null}},\\\"entities.ff_js_web.perf.2220391788200892.1058.C3\\\":{\\\"event.logged\\\":{\\\"n\\\":1,\\\"d\\\":null},\\\"event.captured\\\":{\\\"n\\\":1,\\\"d\\\":null}}}}}\",\"tags\":[1,128],\"sessionId\":\"1y1fj5:v5k03o:zbvnzx\",\"appId\":\"2220391788200892\",\"deviceId\":\"fd.ARsLg2dtckf20VR5REdgR1hZsAXSmfnlMb22ovPCehqrVIlm-sgKu4gw_4gpl-8Tjve9sUT7wGtCf66nA7YVJFu1\",\"appVersion\":\"1058.249.940.0 (1058249940)\"}],\"ts\":1796871121633,\"metadata\":{\"fbIdentity\":{\"actorId\":\"0\",\"accountId\":\"0\"},\"claims\":[],\"serialized\":\"HBYAFgAZCCaAgAIAAA==\"}}"
+        },
+        {
+          "name": "hb_timestamp",
+          "value": "1797041951458"
         },
         {
           "name": "CacheStorageVersion",
           "value": "3b"
         },
         {
+          "name": "_oz_bandwidthAndTTFBSamples",
+          "value": "{\"b\":[],\"t\":[]}"
+        },
+        {
+          "name": "signal_flush_timestamp",
+          "value": "1797041921504"
+        },
+        {
+          "name": "mutex_falco_queue_immediately^$h:-48rgvm^$",
+          "value": "2cckep:1797041919236"
+        },
+        {
+          "name": "Session",
+          "value": "0idzgg:1797041987762"
+        },
+        {
+          "name": "falco_queue_immediately^$h:-48rgvm^$f21b9747e4b7a4314",
+          "value": "{\"items\":[{\"name\":\"perf\",\"policy\":{\"r\":1,\"s\":1},\"time\":1797041990395.9,\"extra\":\"{\\\"marker_id\\\":29818881,\\\"action_id\\\":4,\\\"instance_id\\\":1,\\\"sample_rate\\\":1,\\\"method\\\":\\\"random_sampling\\\",\\\"duration_ns\\\":\\\"40537199951\\\",\\\"points\\\":[{\\\"name\\\":\\\"traceStart\\\",\\\"timeSinceStart\\\":\\\"6370\\\"},{\\\"name\\\":\\\"reactStart\\\",\\\"timeSinceStart\\\":\\\"6457\\\"},{\\\"name\\\":\\\"ssr_splash_screen_removed\\\",\\\"timeSinceStart\\\":\\\"6458\\\"},{\\\"name\\\":\\\"ssr_fizz_init\\\",\\\"timeSinceStart\\\":\\\"6458\\\"},{\\\"name\\\":\\\"HeroTrace_start\\\",\\\"timeSinceStart\\\":\\\"6545\\\"},{\\\"name\\\":\\\"Mount_WatchPermalinkVideo\\\",\\\"timeSinceStart\\\":\\\"7096\\\"},{\\\"name\\\":\\\"Mount_page\\\",\\\"timeSinceStart\\\":\\\"7198\\\"},{\\\"name\\\":\\\"Mount_root\\\",\\\"timeSinceStart\\\":\\\"7201\\\"},{\\\"name\\\":\\\"initDeferred_execute\\\",\\\"timeSinceStart\\\":\\\"9549\\\"},{\\\"name\\\":\\\"HeroTrace_end\\\",\\\"timeSinceStart\\\":\\\"40507\\\"},{\\\"name\\\":\\\"navigationStart\\\",\\\"timeSinceStart\\\":\\\"0\\\"},{\\\"name\\\":\\\"fetchStart\\\",\\\"timeSinceStart\\\":\\\"1041\\\"},{\\\"name\\\":\\\"domainLookupStart\\\",\\\"timeSinceStart\\\":\\\"1041\\\"},{\\\"name\\\":\\\"domainLookupEnd\\\",\\\"timeSinceStart\\\":\\\"1041\\\"},{\\\"name\\\":\\\"connectStart\\\",\\\"timeSinceStart\\\":\\\"1041\\\"},{\\\"name\\\":\\\"connectEnd\\\",\\\"timeSinceStart\\\":\\\"1041\\\"},{\\\"name\\\":\\\"requestStart\\\",\\\"timeSinceStart\\\":\\\"1043\\\"},{\\\"name\\\":\\\"responseStart\\\",\\\"timeSinceStart\\\":\\\"1666\\\"},{\\\"name\\\":\\\"responseEnd\\\",\\\"timeSinceStart\\\":\\\"2750\\\"},{\\\"name\\\":\\\"domLoading\\\",\\\"timeSinceStart\\\":\\\"2306\\\"},{\\\"name\\\":\\\"domInteractive\\\",\\\"timeSinceStart\\\":\\\"3642\\\"},{\\\"name\\\":\\\"domContentLoadedEventStart\\\",\\\"timeSinceStart\\\":\\\"3642\\\"},{\\\"name\\\":\\\"domContentLoadedEventEnd\\\",\\\"timeSinceStart\\\":\\\"3642\\\"},{\\\"name\\\":\\\"domComplete\\\",\\\"timeSinceStart\\\":\\\"6337\\\"},{\\\"name\\\":\\\"loadEventStart\\\",\\\"timeSinceStart\\\":\\\"6337\\\"},{\\\"name\\\":\\\"loadEventEnd\\\",\\\"timeSinceStart\\\":\\\"6338\\\"},{\\\"name\\\":\\\"navFetchStart\\\",\\\"timeSinceStart\\\":\\\"1041\\\"},{\\\"name\\\":\\\"server_cometPageRender\\\",\\\"timeSinceStart\\\":\\\"1583\\\"},{\\\"name\\\":\\\"server_tierOne\\\",\\\"timeSinceStart\\\":\\\"1615\\\"},{\\\"name\\\":\\\"server_tierTwo\\\",\\\"timeSinceStart\\\":\\\"1645\\\"},{\\\"name\\\":\\\"server_tierThree\\\",\\\"timeSinceStart\\\":\\\"2656\\\"},{\\\"name\\\":\\\"server_preloaderThreadsStart\\\",\\\"timeSinceStart\\\":\\\"1559\\\"},{\\\"name\\\":\\\"server_htmlStart\\\",\\\"timeSinceStart\\\":\\\"1581\\\"},{\\\"name\\\":\\\"server_allPreloadersStart\\\",\\\"timeSinceStart\\\":\\\"1583\\\"},{\\\"name\\\":\\\"htmlStart_InlineInit\\\",\\\"timeSinceStart\\\":\\\"4021\\\",\\\"data\\\":{\\\"string\\\":{\\\"__key\\\":\\\"{\\\\\\\"bytes\\\\\\\":88190,\\\\\\\"bytesCompressed\\\\\\\":13461}\\\"}}},{\\\"name\\\":\\\"htmlStart_LastResourceStart\\\",\\\"timeSinceStart\\\":\\\"2324\\\"},{\\\"name\\\":\\\"htmlStart_ResourceDone\\\",\\\"timeSinceStart\\\":\\\"3889\\\"},{\\\"name\\\":\\\"htmlStart_DownloadStart\\\",\\\"timeSinceStart\\\":\\\"2322\\\"},{\\\"name\\\":\\\"splash_screen_show_InlineInit\\\",\\\"timeSinceStart\\\":\\\"4026\\\"},{\\\"name\\\":\\\"tierOne_InlineInit\\\",\\\"timeSinceStart\\\":\\\"4027\\\",\\\"data\\\":{\\\"string\\\":{\\\"__key\\\":\\\"{\\\\\\\"bytes\\\\\\\":221239,\\\\\\\"bytesCompressed\\\\\\\":47903}\\\"}}},{\\\"name\\\":\\\"tierOne_LastResourceStart\\\",\\\"timeSinceStart\\\":\\\"2325\\\"},{\\\"name\\\":\\\"tierOne_ResourceDone\\\",\\\"timeSinceStart\\\":\\\"3859\\\"},{\\\"name\\\":\\\"tierOne_DownloadStart\\\",\\\"timeSinceStart\\\":\\\"2324\\\"},{\\\"name\\\":\\\"tierOneBeforeScheduler_InlineInit\\\",\\\"timeSinceStart\\\":\\\"4044\\\"},{\\\"name\\\":\\\"tierOneInsideScheduler_InlineInit\\\",\\\"timeSinceStart\\\":\\\"4044\\\"},{\\\"name\\\":\\\"tierOneEnd_InlineInit\\\",\\\"timeSinceStart\\\":\\\"4045\\\"},{\\\"name\\\":\\\"tierTwo_InlineInit\\\",\\\"timeSinceStart\\\":\\\"4045\\\",\\\"data\\\":{\\\"string\\\":{\\\"__key\\\":\\\"{\\\\\\\"bytes\\\\\\\":74909,\\\\\\\"bytesCompressed\\\\\\\":11449}\\\"}}},{\\\"name\\\":\\\"tierTwo_LastResourceStart\\\",\\\"timeSinceStart\\\":\\\"2324\\\"},{\\\"name\\\":\\\"tierTwo_ResourceDone\\\",\\\"timeSinceStart\\\":\\\"3889\\\"},{\\\"name\\\":\\\"tierTwoBeforeScheduler_InlineInit\\\",\\\"timeSinceStart\\\":\\\"4048\\\"},{\\\"name\\\":\\\"tierTwoInsideScheduler_InlineInit\\\",\\\"timeSinceStart\\\":\\\"4048\\\"},{\\\"name\\\":\\\"tierTwoEnd_InlineInit\\\",\\\"timeSinceStart\\\":\\\"4049\\\"},{\\\"name\\\":\\\"tierThree_InlineInit\\\",\\\"timeSinceStart\\\":\\\"4050\\\",\\\"data\\\":{\\\"string\\\":{\\\"__key\\\":\\\"{\\\\\\\"bytes\\\\\\\":44365,\\\\\\\"bytesCompressed\\\\\\\":7987}\\\"}}},{\\\"name\\\":\\\"tierThree_LastResourceStart\\\",\\\"timeSinceStart\\\":\\\"7444\\\"},{\\\"name\\\":\\\"tierThree_ResourceDone\\\",\\\"timeSinceStart\\\":\\\"8543\\\"},{\\\"name\\\":\\\"tierThree_DownloadStart\\\",\\\"timeSinceStart\\\":\\\"7443\\\"},{\\\"name\\\":\\\"tierThreeBeforeScheduler_InlineInit\\\",\\\"timeSinceStart\\\":\\\"4051\\\"},{\\\"name\\\":\\\"tierThreeInsideScheduler_InlineInit\\\",\\\"timeSinceStart\\\":\\\"4051\\\"},{\\\"name\\\":\\\"tierThreeEnd_InlineInit\\\",\\\"timeSinceStart\\\":\\\"4051\\\"},{\\\"name\\\":\\\"htmlFlush_InlineInit\\\",\\\"timeSinceStart\\\":\\\"2343\\\"},{\\\"name\\\":\\\"ssrPayloadListenerStart_InlineInit\\\",\\\"timeSinceStart\\\":\\\"4069\\\",\\\"data\\\":{\\\"string\\\":{\\\"__key\\\":\\\"{\\\\\\\"bytes\\\\\\\":30847,\\\\\\\"bytesCompressed\\\\\\\":3349}\\\"}}},{\\\"name\\\":\\\"ssr_shown\\\",\\\"timeSinceStart\\\":\\\"6458\\\"},{\\\"name\\\":\\\"firstPaint\\\",\\\"timeSinceStart\\\":\\\"7352\\\",\\\"data\\\":{\\\"string\\\":{\\\"__key\\\":\\\"{\\\\\\\"mutationType\\\\\\\":\\\\\\\"mutationAdd\\\\\\\"}\\\"}}},{\\\"name\\\":\\\"firstVideoAutoplayStalling\\\",\\\"timeSinceStart\\\":\\\"7616\\\"},{\\\"name\\\":\\\"scroll_start\\\",\\\"timeSinceStart\\\":\\\"7899\\\"},{\\\"name\\\":\\\"FP\\\",\\\"timeSinceStart\\\":\\\"7352\\\"},{\\\"name\\\":\\\"vcWithoutImage\\\",\\\"timeSinceStart\\\":\\\"40526\\\"},{\\\"name\\\":\\\"lastMutationBeforeVC\\\",\\\"timeSinceStart\\\":\\\"7315\\\"},{\\\"name\\\":\\\"visuallyComplete\\\",\\\"timeSinceStart\\\":\\\"40526\\\"},{\\\"name\\\":\\\"vc98\\\",\\\"timeSinceStart\\\":\\\"7352\\\"},{\\\"name\\\":\\\"vc95\\\",\\\"timeSinceStart\\\":\\\"7352\\\"},{\\\"name\\\":\\\"vc98WithoutImage\\\",\\\"timeSinceStart\\\":\\\"7352\\\"},{\\\"name\\\":\\\"vc95WithoutImage\\\",\\\"timeSinceStart\\\":\\\"7352\\\"},{\\\"name\\\":\\\"TTFB\\\",\\\"timeSinceStart\\\":\\\"1666\\\"},{\\\"name\\\":\\\"FCP\\\",\\\"timeSinceStart\\\":\\\"3680\\\"},{\\\"name\\\":\\\"logVC\\\",\\\"timeSinceStart\\\":\\\"40523\\\"},{\\\"name\\\":\\\"speedIndex\\\",\\\"timeSinceStart\\\":\\\"7352\\\"},{\\\"name\\\":\\\"scrolledVC\\\",\\\"timeSinceStart\\\":\\\"8583\\\"},{\\\"name\\\":\\\"server_earlyFlush_start\\\",\\\"timeSinceStart\\\":\\\"1173\\\"},{\\\"name\\\":\\\"server_earlyFlush_end\\\",\\\"timeSinceStart\\\":\\\"1581\\\"},{\\\"name\\\":\\\"server_genRoute_start\\\",\\\"timeSinceStart\\\":\\\"1583\\\"},{\\\"name\\\":\\\"server_genRoute_end\\\",\\\"timeSinceStart\\\":\\\"1583\\\"},{\\\"name\\\":\\\"server_genPreloaders_start\\\",\\\"timeSinceStart\\\":\\\"1495\\\"},{\\\"name\\\":\\\"server_genPreloaders_end\\\",\\\"timeSinceStart\\\":\\\"1528\\\"},{\\\"name\\\":\\\"server_genEntrypointRunner_start\\\",\\\"timeSinceStart\\\":\\\"1495\\\"},{\\\"name\\\":\\\"server_genEntrypointRunner_end\\\",\\\"timeSinceStart\\\":\\\"1528\\\"},{\\\"name\\\":\\\"server_cometSSRProcessEntrypoint_start\\\",\\\"timeSinceStart\\\":\\\"1496\\\"},{\\\"name\\\":\\\"server_cometSSRProcessEntrypoint_end\\\",\\\"timeSinceStart\\\":\\\"1528\\\"},{\\\"name\\\":\\\"server_genEFRsrc_start\\\",\\\"timeSinceStart\\\":\\\"1500\\\"},{\\\"name\\\":\\\"server_genEFRsrc_end\\\",\\\"timeSinceStart\\\":\\\"1513\\\"},{\\\"name\\\":\\\"server_preloader_start\\\",\\\"timeSinceStart\\\":\\\"1549\\\"},{\\\"name\\\":\\\"server_preloader_end\\\",\\\"timeSinceStart\\\":\\\"1559\\\"},{\\\"name\\\":\\\"server_genTierOne_start\\\",\\\"timeSinceStart\\\":\\\"1583\\\"},{\\\"name\\\":\\\"server_genTierOne_end\\\",\\\"timeSinceStart\\\":\\\"1609\\\"},{\\\"name\\\":\\\"server_requireCorePageComponents_start\\\",\\\"timeSinceStart\\\":\\\"1583\\\"},{\\\"name\\\":\\\"server_requireCorePageComponents_end\\\",\\\"timeSinceStart\\\":\\\"1583\\\"},{\\\"name\\\":\\\"server_genHead_start\\\",\\\"timeSinceStart\\\":\\\"1583\\\"},{\\\"name\\\":\\\"server_genHead_end\\\",\\\"timeSinceStart\\\":\\\"1583\\\"},{\\\"name\\\":\\\"server_genBody_start\\\",\\\"timeSinceStart\\\":\\\"1583\\\"},{\\\"name\\\":\\\"server_genBody_end\\\",\\\"timeSinceStart\\\":\\\"1584\\\"},{\\\"name\\\":\\\"server_genRenderSplashScreen_start\\\",\\\"timeSinceStart\\\":\\\"1583\\\"},{\\\"name\\\":\\\"server_genRenderSplashScreen_end\\\",\\\"timeSinceStart\\\":\\\"1584\\\"},{\\\"name\\\":\\\"server_genTierOneIjs_start\\\",\\\"timeSinceStart\\\":\\\"1584\\\"},{\\\"name\\\":\\\"server_genTierOneIjs_end\\\",\\\"timeSinceStart\\\":\\\"1584\\\"},{\\\"name\\\":\\\"server_genTierOneJSCall_start\\\",\\\"timeSinceStart\\\":\\\"1584\\\"},{\\\"name\\\":\\\"server_genTierOneJSCall_end\\\",\\\"timeSinceStart\\\":\\\"1584\\\"},{\\\"name\\\":\\\"server_genTierOneSsr_start\\\",\\\"timeSinceStart\\\":\\\"1584\\\"},{\\\"name\\\":\\\"server_genTierOneSsr_end\\\",\\\"timeSinceStart\\\":\\\"1584\\\"},{\\\"name\\\":\\\"server_genTierOneHrp_start\\\",\\\"timeSinceStart\\\":\\\"1601\\\"},{\\\"name\\\":\\\"server_genTierOneHrp_end\\\",\\\"timeSinceStart\\\":\\\"1609\\\"},{\\\"name\\\":\\\"server_tierOnePreloaders_start\\\",\\\"timeSinceStart\\\":\\\"1608\\\"},{\\\"name\\\":\\\"server_tierOnePreloaders_end\\\",\\\"timeSinceStart\\\":\\\"1608\\\"},{\\\"name\\\":\\\"server_genTierTwo_start\\\",\\\"timeSinceStart\\\":\\\"1615\\\"},{\\\"name\\\":\\\"server_genTierTwo_end\\\",\\\"timeSinceStart\\\":\\\"1643\\\"},{\\\"name\\\":\\\"server_tierTwoPreloaders_start\\\",\\\"timeSinceStart\\\":\\\"1632\\\"},{\\\"name\\\":\\\"server_tierTwoPreloaders_end\\\",\\\"timeSinceStart\\\":\\\"2643\\\"},{\\\"name\\\":\\\"server_genTierThree_start\\\",\\\"timeSinceStart\\\":\\\"2643\\\"},{\\\"name\\\":\\\"server_genTierThree_end\\\",\\\"timeSinceStart\\\":\\\"2654\\\"},{\\\"name\\\":\\\"server_tierThreePreloaders_start\\\",\\\"timeSinceStart\\\":\\\"2656\\\"},{\\\"name\\\":\\\"server_tierThreePreloaders_end\\\",\\\"timeSinceStart\\\":\\\"2656\\\"},{\\\"name\\\":\\\"server_response_start\\\",\\\"timeSinceStart\\\":\\\"1129\\\"},{\\\"name\\\":\\\"server_response_end\\\",\\\"timeSinceStart\\\":\\\"2656\\\"}],\\\"metadata\\\":{\\\"application_analytics\\\":{\\\"time_since_qpl_module_init\\\":34165.300048828125},\\\"memory_stats\\\":{\\\"total_mem\\\":17179869184},\\\"network_stats\\\":{\\\"downlink_megabits\\\":10,\\\"network_subtype\\\":\\\"4g\\\",\\\"rtt_ms\\\":50},\\\"sitedata_info\\\":{\\\"client_push_phase\\\":\\\"C3\\\",\\\"client_revision\\\":1058683571,\\\"server_revision\\\":1058683571},\\\"locale_info\\\":{\\\"locale\\\":\\\"vi_VN\\\",\\\"isRTL\\\":0}},\\\"marker_type\\\":1,\\\"flags\\\":1,\\\"annotations\\\":{\\\"tracePolicy\\\":\\\"comet.watch.injection\\\",\\\"brsid\\\":\\\"7718236409553832772\\\",\\\"host\\\":\\\"www.facebook.com\\\",\\\"reactVersion\\\":\\\"19.3.0-www-classic-b5cdbc46-20261210\\\",\\\"ssr_inline_status\\\":\\\"ERROR Switched to Client Side Rendering from state: SSRDisabled. Check state history for transition details.\\\",\\\"ssr_inline_click_events\\\":\\\"0\\\",\\\"ssr_status_global_failure\\\":\\\"fail_ssr_disabled\\\",\\\"websession_id\\\":\\\"0idzgg\\\",\\\"cancelType\\\":\\\"unload\\\",\\\"interactionId\\\":\\\"5bb48e5e-518e-433d-8ed0-cad37cba5362\\\",\\\"interactionClass\\\":\\\"contingent\\\",\\\"pkg_cohort\\\":\\\"HYP:comet_loggedout_pkg\\\",\\\"clientRevision\\\":\\\"1058683571\\\",\\\"serverRevision\\\":\\\"1058683571\\\",\\\"pushPhase\\\":\\\"C3\\\",\\\"httpProtocol\\\":\\\"http/1.1\\\",\\\"navigationType\\\":\\\"navigate\\\",\\\"referrer\\\":\\\"https://www.google.com.vn\\\",\\\"network_connectivityEffectiveType\\\":\\\"4g\\\",\\\"network_connectivityType\\\":\\\"unavailable\\\",\\\"server_ssr_disabled_reason\\\":\\\"fail_ssr_disabled\\\",\\\"canonical_route\\\":\\\"comet.fbweb.CometVideoHomeLOEVideoPermalinkRoute\\\",\\\"loomRefId\\\":\\\"0ce1343e-f67a-4964-8200-f938fdef2ded_1\\\"},\\\"annotations_int\\\":{\\\"numReactCommit\\\":\\\"0\\\",\\\"navSequence\\\":\\\"1\\\",\\\"ssr_is_injected\\\":\\\"0\\\",\\\"storageQuota\\\":\\\"10737418240\\\",\\\"storageUsage\\\":\\\"0\\\",\\\"startTimestamp\\\":\\\"1797041911868\\\",\\\"revisit\\\":\\\"0\\\",\\\"instance_revisit\\\":\\\"0\\\",\\\"hidden\\\":\\\"0\\\",\\\"navStartOffset\\\":\\\"0\\\",\\\"redirectCount\\\":\\\"0\\\",\\\"documentDOMElementCount\\\":\\\"1771\\\",\\\"encodedBodySize\\\":\\\"189599\\\",\\\"decodedBodySize\\\":\\\"956310\\\",\\\"transferSize\\\":\\\"189899\\\",\\\"pageload_css_cacheCount\\\":\\\"0\\\",\\\"pageload_css_cacheRate\\\":\\\"0\\\",\\\"pageload_css_decodedBodySize\\\":\\\"1957885\\\",\\\"pageload_css_encodedBodySize\\\":\\\"336403\\\",\\\"pageload_css_totalCount\\\":\\\"1\\\",\\\"pageload_css_transferSize\\\":\\\"336703\\\",\\\"pageload_js_cacheCount\\\":\\\"0\\\",\\\"pageload_js_cacheRate\\\":\\\"0\\\",\\\"pageload_js_decodedBodySize\\\":\\\"10885869\\\",\\\"pageload_js_encodedBodySize\\\":\\\"2363689\\\",\\\"pageload_js_totalCount\\\":\\\"28\\\",\\\"pageload_js_transferSize\\\":\\\"2372089\\\",\\\"network_RTT\\\":\\\"50\\\",\\\"network_bandwidth\\\":\\\"10\\\",\\\"hardwareConcurrency\\\":\\\"20\\\",\\\"server_haas_preloading\\\":\\\"1\\\",\\\"server_is_crawler_ssr_html_only_mode\\\":\\\"0\\\",\\\"server_is_defer_js_download_until_dom_content_loaded\\\":\\\"0\\\",\\\"server_is_splash_ef_flushed\\\":\\\"0\\\",\\\"server_is_head_css_preloaded\\\":\\\"0\\\",\\\"server_mismatched_predicted_roots\\\":\\\"1\\\",\\\"server_ssr_is_enabled\\\":\\\"0\\\",\\\"server_ssr_flush_without_tier1_js\\\":\\\"0\\\",\\\"slb_crtt\\\":\\\"18\\\",\\\"slb_srtt\\\":\\\"-1\\\",\\\"slb_req_start\\\":\\\"1797041951242991\\\",\\\"slb_srv_hdr_rcvd\\\":\\\"578517\\\",\\\"slb_cli_body_rcvd_first\\\":\\\"-1\\\",\\\"slb_cli_body_rcvd_last\\\":\\\"-1\\\",\\\"slb_conn_lat\\\":\\\"0\\\",\\\"slb_ssl\\\":\\\"244\\\",\\\"slb_rule_lat\\\":\\\"0\\\",\\\"comet_env\\\":\\\"15\\\",\\\"sessionOfflineStatusCount\\\":\\\"0\\\",\\\"ssr_total_page_element_count\\\":\\\"1771\\\",\\\"incompleteLockCount\\\":\\\"1\\\",\\\"mutationRootCount\\\":\\\"1\\\",\\\"mutatedElementCount\\\":\\\"27\\\",\\\"visualChangeRecordCount\\\":\\\"27\\\",\\\"paintedElementCount\\\":\\\"1\\\",\\\"height\\\":\\\"720\\\",\\\"width\\\":\\\"1280\\\",\\\"scrollY\\\":\\\"0\\\",\\\"finalScrollY\\\":\\\"351\\\",\\\"initialScrollY\\\":\\\"0\\\",\\\"js_cacheCount\\\":\\\"0\\\",\\\"js_cacheRate\\\":\\\"0\\\",\\\"js_encodedBodySize\\\":\\\"2372197\\\",\\\"js_decodedBodySize\\\":\\\"10918483\\\",\\\"js_totalCount\\\":\\\"35\\\",\\\"js_transferSize\\\":\\\"2382697\\\",\\\"css_cacheCount\\\":\\\"0\\\",\\\"css_cacheRate\\\":\\\"0\\\",\\\"css_encodedBodySize\\\":\\\"354027\\\",\\\"css_decodedBodySize\\\":\\\"1975509\\\",\\\"css_totalCount\\\":\\\"7\\\",\\\"css_transferSize\\\":\\\"356127\\\",\\\"img_cacheCount\\\":\\\"1\\\",\\\"img_cacheRate\\\":\\\"6\\\",\\\"img_encodedBodySize\\\":\\\"237049\\\",\\\"img_decodedBodySize\\\":\\\"237049\\\",\\\"img_totalCount\\\":\\\"16\\\",\\\"img_transferSize\\\":\\\"241549\\\",\\\"translations_cacheCount\\\":\\\"0\\\",\\\"translations_cacheRate\\\":\\\"0\\\",\\\"translations_encodedBodySize\\\":\\\"0\\\",\\\"translations_decodedBodySize\\\":\\\"0\\\",\\\"translations_totalCount\\\":\\\"0\\\",\\\"translations_transferSize\\\":\\\"0\\\",\\\"cssBgElementCount\\\":\\\"0\\\",\\\"cssBgTimingCount\\\":\\\"0\\\"},\\\"annotations_double\\\":{\\\"client_startTime_for_offset\\\":1797041912996,\\\"client_nav_start\\\":1797041911868,\\\"navTiming_requestStart\\\":1797041912911,\\\"navTiming_responseStart\\\":1797041913534,\\\"server_earlyFlush_for_offset_raw\\\":453,\\\"server_requestStart\\\":1128,\\\"devicePixelRatio\\\":1,\\\"vcCalculationOverhead\\\":9.299999999813735,\\\"mutationProcessingOverhead\\\":6.000000000931323,\\\"cssBgScanOverhead\\\":0,\\\"CLS\\\":0,\\\"vcMetaDataLoggingLatency\\\":1.599999999627471,\\\"vcTotalLoggingOverhead\\\":16.90000000037253},\\\"annotations_bool\\\":{\\\"is_mobile\\\":false},\\\"annotations_string_array\\\":{\\\"pendingPlaceholder\\\":[\\\"WatchPermalinkVideo:Promise@VideoPlayerCastControlShim.react\\\",\\\"page:Sub Interaction:comet.watch.injection\\\"],\\\"CometTags\\\":[\\\"comet_aa_coinflip:true\\\",\\\"comet_preloader_deferred_threads:0\\\",\\\"comet_preloader_display_threads:2\\\",\\\"lastServerTagFlushed\\\",\\\"logged_out\\\",\\\"should_use_bt_safe_js\\\"],\\\"loomProviders\\\":[\\\"InteractionTracing\\\"],\\\"incompleteLocks\\\":[\\\"InteractionTracing\\\"]},\\\"config_type\\\":\\\"prod\\\"}\",\"tags\":[1,128],\"sessionId\":\"0idzgg:bl1ox9:2cckep\",\"appId\":\"2220391788200892\",\"deviceId\":\"fd.ARv3GF10DUh39NaWJ3RCh-LpmU9Ra-dzWIp6NXZQI_tTPj3bCo_1tBP3B4oeXgUQ3vqeHP-sBShI4uR0hYGRxSTT\",\"appVersion\":\"1058.683.571.0 (1058683571)\"},{\"name\":\"web_time_spent_navigation\",\"policy\":{\"r\":1},\"time\":1797041990752.5,\"extra\":\"{\\\"cause\\\":\\\"unload\\\",\\\"custom_data_json\\\":\\\"{\\\\\\\"source_pa\\\\\\\":\\\\\\\"{\\\\\\\\\\\\\\\"0\\\\\\\\\\\\\\\":{\\\\\\\\\\\\\\\"bookmark_id\\\\\\\\\\\\\\\":\\\\\\\\\\\\\\\"tp-comet.watch.injection\\\\\\\\\\\\\\\",\\\\\\\\\\\\\\\"bookmark_type_name\\\\\\\\\\\\\\\":\\\\\\\\\\\\\\\"\\\\\\\\\\\\\\\",\\\\\\\\\\\\\\\"session\\\\\\\\\\\\\\\":\\\\\\\\\\\\\\\"0idzgg:bl1ox9:2cckep\\\\\\\\\\\\\\\",\\\\\\\\\\\\\\\"subsession\\\\\\\\\\\\\\\":1,\\\\\\\\\\\\\\\"tap_point\\\\\\\\\\\\\\\":\\\\\\\\\\\\\\\"via_cold_start\\\\\\\\\\\\\\\",\\\\\\\\\\\\\\\"timestamp\\\\\\\\\\\\\\\":1797041918257,\\\\\\\\\\\\\\\"trace_policy\\\\\\\\\\\\\\\":\\\\\\\\\\\\\\\"comet.watch.injection\\\\\\\\\\\\\\\"}}\\\\\\\",\\\\\\\"source_pav2\\\\\\\":\\\\\\\"CometVideoHomeLOEVideoPermalinkRoot.react,comet.watch.injection,via_cold_start,1797041918257,616757,,,\\\\\\\",\\\\\\\"source_uri\\\\\\\":\\\\\\\"/hwood.com.vn/videos/ti%E1%BA%BFp-t%E1%BB%A5c-%C4%91%E1%BB%A3t-x%E1%BA%A3-kho-qu%C3%BD-ii-c%E1%BB%A7a-n%C4%83m-hwood-sale-l%E1%BB%9Bn-v%E1%BB%89-g%E1%BB%97-nh%E1%BB%B1a-hwood-t%E1%BB%AB-67k-gi%E1%BA%A3m-c/1459278199287606/\\\\\\\",\\\\\\\"source_imp_id\\\\\\\":\\\\\\\"0EUVUPefDtsql894O\\\\\\\",\\\\\\\"source_visitation_id\\\\\\\":\\\\\\\"comet.watch.injection:2cckep:1:1797041918.258\\\\\\\",\\\\\\\"source_container_id\\\\\\\":\\\\\\\"1459278199287606\\\\\\\"}\\\",\\\"sid_raw\\\":\\\"0idzgg:bl1ox9:2cckep\\\",\\\"source_path\\\":\\\"comet.watch.injection\\\"}\",\"tags\":[1,128],\"sessionId\":\"0idzgg:bl1ox9:2cckep\",\"appId\":\"2220391788200892\",\"deviceId\":\"fd.ARv3GF10DUh39NaWJ3RCh-LpmU9Ra-dzWIp6NXZQI_tTPj3bCo_1tBP3B4oeXgUQ3vqeHP-sBShI4uR0hYGRxSTT\",\"appVersion\":\"1058.683.571.0 (1058683571)\"}],\"ts\":1797041952762.6,\"metadata\":{\"fbIdentity\":{\"actorId\":\"0\",\"accountId\":\"0\"},\"claims\":[],\"serialized\":\"HBYAFgAZCCaAgAIAAA==\"}}"
+        },
+        {
+          "name": "falco_queue_immediately^$h:-48rgvm^$f8ebbf8efc52196c2",
+          "value": "{\"items\":[{\"name\":\"perf\",\"policy\":{\"r\":1,\"s\":1},\"time\":1796871154864.2998,\"extra\":\"{\\\"marker_id\\\":29818881,\\\"action_id\\\":4,\\\"instance_id\\\":1,\\\"sample_rate\\\":1,\\\"method\\\":\\\"random_sampling\\\",\\\"duration_ns\\\":\\\"40339300049\\\",\\\"points\\\":[{\\\"name\\\":\\\"traceStart\\\",\\\"timeSinceStart\\\":\\\"2489\\\"},{\\\"name\\\":\\\"reactStart\\\",\\\"timeSinceStart\\\":\\\"2600\\\"},{\\\"name\\\":\\\"ssr_splash_screen_removed\\\",\\\"timeSinceStart\\\":\\\"2600\\\"},{\\\"name\\\":\\\"ssr_fizz_init\\\",\\\"timeSinceStart\\\":\\\"2600\\\"},{\\\"name\\\":\\\"HeroTrace_start\\\",\\\"timeSinceStart\\\":\\\"2638\\\"},{\\\"name\\\":\\\"Mount_WatchPermalinkVideo\\\",\\\"timeSinceStart\\\":\\\"3024\\\"},{\\\"name\\\":\\\"Mount_page\\\",\\\"timeSinceStart\\\":\\\"3152\\\"},{\\\"name\\\":\\\"Mount_root\\\",\\\"timeSinceStart\\\":\\\"3155\\\"},{\\\"name\\\":\\\"initDeferred_execute\\\",\\\"timeSinceStart\\\":\\\"4941\\\"},{\\\"name\\\":\\\"HeroTrace_end\\\",\\\"timeSinceStart\\\":\\\"40323\\\"},{\\\"name\\\":\\\"navigationStart\\\",\\\"timeSinceStart\\\":\\\"0\\\"},{\\\"name\\\":\\\"fetchStart\\\",\\\"timeSinceStart\\\":\\\"546\\\"},{\\\"name\\\":\\\"domainLookupStart\\\",\\\"timeSinceStart\\\":\\\"546\\\"},{\\\"name\\\":\\\"domainLookupEnd\\\",\\\"timeSinceStart\\\":\\\"546\\\"},{\\\"name\\\":\\\"connectStart\\\",\\\"timeSinceStart\\\":\\\"546\\\"},{\\\"name\\\":\\\"connectEnd\\\",\\\"timeSinceStart\\\":\\\"546\\\"},{\\\"name\\\":\\\"requestStart\\\",\\\"timeSinceStart\\\":\\\"552\\\"},{\\\"name\\\":\\\"responseStart\\\",\\\"timeSinceStart\\\":\\\"1056\\\"},{\\\"name\\\":\\\"responseEnd\\\",\\\"timeSinceStart\\\":\\\"2262\\\"},{\\\"name\\\":\\\"domLoading\\\",\\\"timeSinceStart\\\":\\\"1129\\\"},{\\\"name\\\":\\\"domInteractive\\\",\\\"timeSinceStart\\\":\\\"2277\\\"},{\\\"name\\\":\\\"domContentLoadedEventStart\\\",\\\"timeSinceStart\\\":\\\"2277\\\"},{\\\"name\\\":\\\"domContentLoadedEventEnd\\\",\\\"timeSinceStart\\\":\\\"2277\\\"},{\\\"name\\\":\\\"domComplete\\\",\\\"timeSinceStart\\\":\\\"2462\\\"},{\\\"name\\\":\\\"loadEventStart\\\",\\\"timeSinceStart\\\":\\\"2462\\\"},{\\\"name\\\":\\\"loadEventEnd\\\",\\\"timeSinceStart\\\":\\\"2462\\\"},{\\\"name\\\":\\\"navFetchStart\\\",\\\"timeSinceStart\\\":\\\"546\\\"},{\\\"name\\\":\\\"server_cometPageRender\\\",\\\"timeSinceStart\\\":\\\"969\\\"},{\\\"name\\\":\\\"server_tierOne\\\",\\\"timeSinceStart\\\":\\\"1002\\\"},{\\\"name\\\":\\\"server_tierTwo\\\",\\\"timeSinceStart\\\":\\\"1032\\\"},{\\\"name\\\":\\\"server_tierThree\\\",\\\"timeSinceStart\\\":\\\"2176\\\"},{\\\"name\\\":\\\"server_preloaderThreadsStart\\\",\\\"timeSinceStart\\\":\\\"955\\\"},{\\\"name\\\":\\\"server_htmlStart\\\",\\\"timeSinceStart\\\":\\\"967\\\"},{\\\"name\\\":\\\"server_allPreloadersStart\\\",\\\"timeSinceStart\\\":\\\"969\\\"},{\\\"name\\\":\\\"htmlStart_InlineInit\\\",\\\"timeSinceStart\\\":\\\"1545\\\",\\\"data\\\":{\\\"string\\\":{\\\"__key\\\":\\\"{\\\\\\\"bytes\\\\\\\":88308,\\\\\\\"bytesCompressed\\\\\\\":13517}\\\"}}},{\\\"name\\\":\\\"htmlStart_LastResourceStart\\\",\\\"timeSinceStart\\\":\\\"1141\\\"},{\\\"name\\\":\\\"htmlStart_ResourceDone\\\",\\\"timeSinceStart\\\":\\\"1905\\\"},{\\\"name\\\":\\\"htmlStart_DownloadStart\\\",\\\"timeSinceStart\\\":\\\"1139\\\"},{\\\"name\\\":\\\"splash_screen_show_InlineInit\\\",\\\"timeSinceStart\\\":\\\"1702\\\"},{\\\"name\\\":\\\"tierOne_InlineInit\\\",\\\"timeSinceStart\\\":\\\"1755\\\",\\\"data\\\":{\\\"string\\\":{\\\"__key\\\":\\\"{\\\\\\\"bytes\\\\\\\":221489,\\\\\\\"bytesCompressed\\\\\\\":47931}\\\"}}},{\\\"name\\\":\\\"tierOne_LastResourceStart\\\",\\\"timeSinceStart\\\":\\\"1142\\\"},{\\\"name\\\":\\\"tierOne_ResourceDone\\\",\\\"timeSinceStart\\\":\\\"1958\\\"},{\\\"name\\\":\\\"tierOne_DownloadStart\\\",\\\"timeSinceStart\\\":\\\"1142\\\"},{\\\"name\\\":\\\"tierOneBeforeScheduler_InlineInit\\\",\\\"timeSinceStart\\\":\\\"1762\\\"},{\\\"name\\\":\\\"tierOneInsideScheduler_InlineInit\\\",\\\"timeSinceStart\\\":\\\"1762\\\"},{\\\"name\\\":\\\"tierOneEnd_InlineInit\\\",\\\"timeSinceStart\\\":\\\"1789\\\"},{\\\"name\\\":\\\"tierTwo_InlineInit\\\",\\\"timeSinceStart\\\":\\\"1792\\\",\\\"data\\\":{\\\"string\\\":{\\\"__key\\\":\\\"{\\\\\\\"bytes\\\\\\\":75331,\\\\\\\"bytesCompressed\\\\\\\":11546}\\\"}}},{\\\"name\\\":\\\"tierTwo_LastResourceStart\\\",\\\"timeSinceStart\\\":\\\"1141\\\"},{\\\"name\\\":\\\"tierTwo_ResourceDone\\\",\\\"timeSinceStart\\\":\\\"1905\\\"},{\\\"name\\\":\\\"tierTwoBeforeScheduler_InlineInit\\\",\\\"timeSinceStart\\\":\\\"1793\\\"},{\\\"name\\\":\\\"tierTwoInsideScheduler_InlineInit\\\",\\\"timeSinceStart\\\":\\\"1793\\\"},{\\\"name\\\":\\\"tierTwoEnd_InlineInit\\\",\\\"timeSinceStart\\\":\\\"1793\\\"},{\\\"name\\\":\\\"tierThree_InlineInit\\\",\\\"timeSinceStart\\\":\\\"2264\\\",\\\"data\\\":{\\\"string\\\":{\\\"__key\\\":\\\"{\\\\\\\"bytes\\\\\\\":44346,\\\\\\\"bytesCompressed\\\\\\\":8014}\\\"}}},{\\\"name\\\":\\\"tierThree_LastResourceStart\\\",\\\"timeSinceStart\\\":\\\"3457\\\"},{\\\"name\\\":\\\"tierThree_ResourceDone\\\",\\\"timeSinceStart\\\":\\\"4020\\\"},{\\\"name\\\":\\\"tierThree_DownloadStart\\\",\\\"timeSinceStart\\\":\\\"3457\\\"},{\\\"name\\\":\\\"tierThreeBeforeScheduler_InlineInit\\\",\\\"timeSinceStart\\\":\\\"2267\\\"},{\\\"name\\\":\\\"tierThreeInsideScheduler_InlineInit\\\",\\\"timeSinceStart\\\":\\\"2267\\\"},{\\\"name\\\":\\\"tierThreeEnd_InlineInit\\\",\\\"timeSinceStart\\\":\\\"2268\\\"},{\\\"name\\\":\\\"htmlFlush_InlineInit\\\",\\\"timeSinceStart\\\":\\\"1159\\\"},{\\\"name\\\":\\\"ssrPayloadListenerStart_InlineInit\\\",\\\"timeSinceStart\\\":\\\"1787\\\",\\\"data\\\":{\\\"string\\\":{\\\"__key\\\":\\\"{\\\\\\\"bytes\\\\\\\":30653,\\\\\\\"bytesCompressed\\\\\\\":3392}\\\"}}},{\\\"name\\\":\\\"ssr_shown\\\",\\\"timeSinceStart\\\":\\\"2600\\\"},{\\\"name\\\":\\\"firstPaint\\\",\\\"timeSinceStart\\\":\\\"3304\\\",\\\"data\\\":{\\\"string\\\":{\\\"__key\\\":\\\"{\\\\\\\"mutationType\\\\\\\":\\\\\\\"mutationAdd\\\\\\\"}\\\"}}},{\\\"name\\\":\\\"firstVideoAutoplayStalling\\\",\\\"timeSinceStart\\\":\\\"3460\\\"},{\\\"name\\\":\\\"scroll_start\\\",\\\"timeSinceStart\\\":\\\"4021\\\"},{\\\"name\\\":\\\"FP\\\",\\\"timeSinceStart\\\":\\\"3304\\\"},{\\\"name\\\":\\\"vcWithoutImage\\\",\\\"timeSinceStart\\\":\\\"40335\\\"},{\\\"name\\\":\\\"lastMutationBeforeVC\\\",\\\"timeSinceStart\\\":\\\"3277\\\"},{\\\"name\\\":\\\"visuallyComplete\\\",\\\"timeSinceStart\\\":\\\"40335\\\"},{\\\"name\\\":\\\"vc98\\\",\\\"timeSinceStart\\\":\\\"3304\\\"},{\\\"name\\\":\\\"vc95\\\",\\\"timeSinceStart\\\":\\\"3304\\\"},{\\\"name\\\":\\\"vc98WithoutImage\\\",\\\"timeSinceStart\\\":\\\"3304\\\"},{\\\"name\\\":\\\"vc95WithoutImage\\\",\\\"timeSinceStart\\\":\\\"3304\\\"},{\\\"name\\\":\\\"TTFB\\\",\\\"timeSinceStart\\\":\\\"1056\\\"},{\\\"name\\\":\\\"FCP\\\",\\\"timeSinceStart\\\":\\\"1784\\\"},{\\\"name\\\":\\\"logVC\\\",\\\"timeSinceStart\\\":\\\"40334\\\"},{\\\"name\\\":\\\"speedIndex\\\",\\\"timeSinceStart\\\":\\\"3304\\\"},{\\\"name\\\":\\\"scrolledVC\\\",\\\"timeSinceStart\\\":\\\"4025\\\"},{\\\"name\\\":\\\"LCP\\\",\\\"timeSinceStart\\\":\\\"3636\\\"},{\\\"name\\\":\\\"server_earlyFlush_start\\\",\\\"timeSinceStart\\\":\\\"676\\\"},{\\\"name\\\":\\\"server_earlyFlush_end\\\",\\\"timeSinceStart\\\":\\\"967\\\"},{\\\"name\\\":\\\"server_genRoute_start\\\",\\\"timeSinceStart\\\":\\\"969\\\"},{\\\"name\\\":\\\"server_genRoute_end\\\",\\\"timeSinceStart\\\":\\\"969\\\"},{\\\"name\\\":\\\"server_genPreloaders_start\\\",\\\"timeSinceStart\\\":\\\"897\\\"},{\\\"name\\\":\\\"server_genPreloaders_end\\\",\\\"timeSinceStart\\\":\\\"924\\\"},{\\\"name\\\":\\\"server_genEntrypointRunner_start\\\",\\\"timeSinceStart\\\":\\\"897\\\"},{\\\"name\\\":\\\"server_genEntrypointRunner_end\\\",\\\"timeSinceStart\\\":\\\"924\\\"},{\\\"name\\\":\\\"server_cometSSRProcessEntrypoint_start\\\",\\\"timeSinceStart\\\":\\\"898\\\"},{\\\"name\\\":\\\"server_cometSSRProcessEntrypoint_end\\\",\\\"timeSinceStart\\\":\\\"924\\\"},{\\\"name\\\":\\\"server_genEFRsrc_start\\\",\\\"timeSinceStart\\\":\\\"901\\\"},{\\\"name\\\":\\\"server_genEFRsrc_end\\\",\\\"timeSinceStart\\\":\\\"911\\\"},{\\\"name\\\":\\\"server_preloader_start\\\",\\\"timeSinceStart\\\":\\\"946\\\"},{\\\"name\\\":\\\"server_preloader_end\\\",\\\"timeSinceStart\\\":\\\"955\\\"},{\\\"name\\\":\\\"server_genTierOne_start\\\",\\\"timeSinceStart\\\":\\\"969\\\"},{\\\"name\\\":\\\"server_genTierOne_end\\\",\\\"timeSinceStart\\\":\\\"995\\\"},{\\\"name\\\":\\\"server_requireCorePageComponents_start\\\",\\\"timeSinceStart\\\":\\\"969\\\"},{\\\"name\\\":\\\"server_requireCorePageComponents_end\\\",\\\"timeSinceStart\\\":\\\"969\\\"},{\\\"name\\\":\\\"server_genHead_start\\\",\\\"timeSinceStart\\\":\\\"969\\\"},{\\\"name\\\":\\\"server_genHead_end\\\",\\\"timeSinceStart\\\":\\\"969\\\"},{\\\"name\\\":\\\"server_genBody_start\\\",\\\"timeSinceStart\\\":\\\"969\\\"},{\\\"name\\\":\\\"server_genBody_end\\\",\\\"timeSinceStart\\\":\\\"969\\\"},{\\\"name\\\":\\\"server_genRenderSplashScreen_start\\\",\\\"timeSinceStart\\\":\\\"969\\\"},{\\\"name\\\":\\\"server_genRenderSplashScreen_end\\\",\\\"timeSinceStart\\\":\\\"969\\\"},{\\\"name\\\":\\\"server_genTierOneIjs_start\\\",\\\"timeSinceStart\\\":\\\"969\\\"},{\\\"name\\\":\\\"server_genTierOneIjs_end\\\",\\\"timeSinceStart\\\":\\\"970\\\"},{\\\"name\\\":\\\"server_genTierOneJSCall_start\\\",\\\"timeSinceStart\\\":\\\"970\\\"},{\\\"name\\\":\\\"server_genTierOneJSCall_end\\\",\\\"timeSinceStart\\\":\\\"970\\\"},{\\\"name\\\":\\\"server_genTierOneSsr_start\\\",\\\"timeSinceStart\\\":\\\"970\\\"},{\\\"name\\\":\\\"server_genTierOneSsr_end\\\",\\\"timeSinceStart\\\":\\\"970\\\"},{\\\"name\\\":\\\"server_genTierOneHrp_start\\\",\\\"timeSinceStart\\\":\\\"987\\\"},{\\\"name\\\":\\\"server_genTierOneHrp_end\\\",\\\"timeSinceStart\\\":\\\"995\\\"},{\\\"name\\\":\\\"server_tierOnePreloaders_start\\\",\\\"timeSinceStart\\\":\\\"994\\\"},{\\\"name\\\":\\\"server_tierOnePreloaders_end\\\",\\\"timeSinceStart\\\":\\\"994\\\"},{\\\"name\\\":\\\"server_genTierTwo_start\\\",\\\"timeSinceStart\\\":\\\"1002\\\"},{\\\"name\\\":\\\"server_genTierTwo_end\\\",\\\"timeSinceStart\\\":\\\"1029\\\"},{\\\"name\\\":\\\"server_tierTwoPreloaders_start\\\",\\\"timeSinceStart\\\":\\\"1019\\\"},{\\\"name\\\":\\\"server_tierTwoPreloaders_end\\\",\\\"timeSinceStart\\\":\\\"2164\\\"},{\\\"name\\\":\\\"server_genTierThree_start\\\",\\\"timeSinceStart\\\":\\\"2164\\\"},{\\\"name\\\":\\\"server_genTierThree_end\\\",\\\"timeSinceStart\\\":\\\"2174\\\"},{\\\"name\\\":\\\"server_tierThreePreloaders_start\\\",\\\"timeSinceStart\\\":\\\"2176\\\"},{\\\"name\\\":\\\"server_tierThreePreloaders_end\\\",\\\"timeSinceStart\\\":\\\"2176\\\"},{\\\"name\\\":\\\"server_response_start\\\",\\\"timeSinceStart\\\":\\\"641\\\"},{\\\"name\\\":\\\"server_response_end\\\",\\\"timeSinceStart\\\":\\\"2177\\\"}],\\\"metadata\\\":{\\\"application_analytics\\\":{\\\"time_since_qpl_module_init\\\":37848.400146484375},\\\"memory_stats\\\":{\\\"total_mem\\\":17179869184},\\\"network_stats\\\":{\\\"downlink_megabits\\\":10,\\\"network_subtype\\\":\\\"4g\\\",\\\"rtt_ms\\\":50},\\\"sitedata_info\\\":{\\\"client_push_phase\\\":\\\"C3\\\",\\\"client_revision\\\":1058249940,\\\"server_revision\\\":1058249940},\\\"locale_info\\\":{\\\"locale\\\":\\\"vi_VN\\\",\\\"isRTL\\\":0}},\\\"marker_type\\\":1,\\\"flags\\\":1,\\\"annotations\\\":{\\\"tracePolicy\\\":\\\"comet.watch.injection\\\",\\\"brsid\\\":\\\"7717502675046987444\\\",\\\"host\\\":\\\"www.facebook.com\\\",\\\"reactVersion\\\":\\\"19.3.0-www-classic-ec57b8ff-20261207\\\",\\\"ssr_inline_status\\\":\\\"ERROR Switched to Client Side Rendering from state: SSRDisabled. Check state history for transition details.\\\",\\\"ssr_inline_click_events\\\":\\\"0\\\",\\\"ssr_status_global_failure\\\":\\\"fail_ssr_disabled\\\",\\\"websession_id\\\":\\\"1y1fj5\\\",\\\"cancelType\\\":\\\"unload\\\",\\\"interactionId\\\":\\\"70f65ab5-2f31-4539-a99b-956458c6f5e3\\\",\\\"interactionClass\\\":\\\"contingent\\\",\\\"pkg_cohort\\\":\\\"HYP:comet_loggedout_pkg\\\",\\\"clientRevision\\\":\\\"1058249940\\\",\\\"serverRevision\\\":\\\"1058249940\\\",\\\"pushPhase\\\":\\\"C3\\\",\\\"httpProtocol\\\":\\\"http/1.1\\\",\\\"navigationType\\\":\\\"navigate\\\",\\\"referrer\\\":\\\"https://www.google.com.vn\\\",\\\"network_connectivityEffectiveType\\\":\\\"4g\\\",\\\"network_connectivityType\\\":\\\"unavailable\\\",\\\"server_ssr_disabled_reason\\\":\\\"fail_ssr_disabled\\\",\\\"canonical_route\\\":\\\"comet.fbweb.CometVideoHomeLOEVideoPermalinkRoute\\\"},\\\"annotations_int\\\":{\\\"numReactCommit\\\":\\\"0\\\",\\\"navSequence\\\":\\\"1\\\",\\\"ssr_is_injected\\\":\\\"0\\\",\\\"storageQuota\\\":\\\"10737418240\\\",\\\"storageUsage\\\":\\\"0\\\",\\\"startTimestamp\\\":\\\"1796871081129\\\",\\\"revisit\\\":\\\"0\\\",\\\"instance_revisit\\\":\\\"0\\\",\\\"hidden\\\":\\\"0\\\",\\\"navStartOffset\\\":\\\"0\\\",\\\"redirectCount\\\":\\\"0\\\",\\\"documentDOMElementCount\\\":\\\"1767\\\",\\\"encodedBodySize\\\":\\\"189925\\\",\\\"decodedBodySize\\\":\\\"952612\\\",\\\"transferSize\\\":\\\"190225\\\",\\\"pageload_css_cacheCount\\\":\\\"0\\\",\\\"pageload_css_cacheRate\\\":\\\"0\\\",\\\"pageload_css_decodedBodySize\\\":\\\"1954992\\\",\\\"pageload_css_encodedBodySize\\\":\\\"335841\\\",\\\"pageload_css_totalCount\\\":\\\"1\\\",\\\"pageload_css_transferSize\\\":\\\"336141\\\",\\\"pageload_js_cacheCount\\\":\\\"0\\\",\\\"pageload_js_cacheRate\\\":\\\"0\\\",\\\"pageload_js_decodedBodySize\\\":\\\"10904609\\\",\\\"pageload_js_encodedBodySize\\\":\\\"2355679\\\",\\\"pageload_js_totalCount\\\":\\\"28\\\",\\\"pageload_js_transferSize\\\":\\\"2364079\\\",\\\"network_RTT\\\":\\\"50\\\",\\\"network_bandwidth\\\":\\\"10\\\",\\\"hardwareConcurrency\\\":\\\"20\\\",\\\"server_haas_preloading\\\":\\\"1\\\",\\\"server_is_crawler_ssr_html_only_mode\\\":\\\"0\\\",\\\"server_is_defer_js_download_until_dom_content_loaded\\\":\\\"0\\\",\\\"server_is_splash_ef_flushed\\\":\\\"0\\\",\\\"server_is_head_css_preloaded\\\":\\\"0\\\",\\\"server_mismatched_predicted_roots\\\":\\\"1\\\",\\\"server_ssr_is_enabled\\\":\\\"0\\\",\\\"server_ssr_flush_without_tier1_js\\\":\\\"0\\\",\\\"slb_crtt\\\":\\\"21\\\",\\\"slb_srtt\\\":\\\"-1\\\",\\\"slb_req_start\\\":\\\"1796871115136370\\\",\\\"slb_srv_hdr_rcvd\\\":\\\"459514\\\",\\\"slb_cli_body_rcvd_first\\\":\\\"-1\\\",\\\"slb_cli_body_rcvd_last\\\":\\\"-1\\\",\\\"slb_conn_lat\\\":\\\"0\\\",\\\"slb_ssl\\\":\\\"249\\\",\\\"slb_rule_lat\\\":\\\"0\\\",\\\"comet_env\\\":\\\"15\\\",\\\"sessionOfflineStatusCount\\\":\\\"0\\\",\\\"ssr_total_page_element_count\\\":\\\"1767\\\",\\\"incompleteLockCount\\\":\\\"1\\\",\\\"mutationRootCount\\\":\\\"1\\\",\\\"mutatedElementCount\\\":\\\"27\\\",\\\"visualChangeRecordCount\\\":\\\"27\\\",\\\"paintedElementCount\\\":\\\"1\\\",\\\"height\\\":\\\"720\\\",\\\"width\\\":\\\"1280\\\",\\\"scrollY\\\":\\\"0\\\",\\\"finalScrollY\\\":\\\"480\\\",\\\"initialScrollY\\\":\\\"0\\\",\\\"js_cacheCount\\\":\\\"0\\\",\\\"js_cacheRate\\\":\\\"0\\\",\\\"js_encodedBodySize\\\":\\\"2361582\\\",\\\"js_decodedBodySize\\\":\\\"10923451\\\",\\\"js_totalCount\\\":\\\"34\\\",\\\"js_transferSize\\\":\\\"2371782\\\",\\\"css_cacheCount\\\":\\\"0\\\",\\\"css_cacheRate\\\":\\\"0\\\",\\\"css_encodedBodySize\\\":\\\"353465\\\",\\\"css_decodedBodySize\\\":\\\"1972616\\\",\\\"css_totalCount\\\":\\\"7\\\",\\\"css_transferSize\\\":\\\"355565\\\",\\\"img_cacheCount\\\":\\\"1\\\",\\\"img_cacheRate\\\":\\\"6\\\",\\\"img_encodedBodySize\\\":\\\"252835\\\",\\\"img_decodedBodySize\\\":\\\"252835\\\",\\\"img_totalCount\\\":\\\"16\\\",\\\"img_transferSize\\\":\\\"257335\\\",\\\"translations_cacheCount\\\":\\\"0\\\",\\\"translations_cacheRate\\\":\\\"0\\\",\\\"translations_encodedBodySize\\\":\\\"0\\\",\\\"translations_decodedBodySize\\\":\\\"0\\\",\\\"translations_totalCount\\\":\\\"0\\\",\\\"translations_transferSize\\\":\\\"0\\\",\\\"cssBgElementCount\\\":\\\"0\\\",\\\"cssBgTimingCount\\\":\\\"0\\\"},\\\"annotations_double\\\":{\\\"client_startTime_for_offset\\\":1796871081769.5,\\\"client_nav_start\\\":1796871081129,\\\"navTiming_requestStart\\\":1796871081681,\\\"navTiming_responseStart\\\":1796871082185,\\\"server_earlyFlush_for_offset_raw\\\":327,\\\"server_requestStart\\\":640.5,\\\"devicePixelRatio\\\":1,\\\"vcCalculationOverhead\\\":6.900000000372529,\\\"mutationProcessingOverhead\\\":8.300000000745058,\\\"cssBgScanOverhead\\\":0,\\\"CLS\\\":0,\\\"vcMetaDataLoggingLatency\\\":1.2999999998137355,\\\"vcTotalLoggingOverhead\\\":16.500000000931323},\\\"annotations_bool\\\":{\\\"is_mobile\\\":false},\\\"annotations_string_array\\\":{\\\"pendingPlaceholder\\\":[\\\"WatchPermalinkVideo:Promise@VideoPlayerCastControlShim.react\\\",\\\"page:Sub Interaction:comet.watch.injection\\\"],\\\"CometTags\\\":[\\\"comet_aa_coinflip:false\\\",\\\"comet_preloader_deferred_threads:0\\\",\\\"comet_preloader_display_threads:2\\\",\\\"lastServerTagFlushed\\\",\\\"logged_out\\\",\\\"should_use_bt_safe_js\\\"],\\\"incompleteLocks\\\":[\\\"InteractionTracing\\\"]},\\\"config_type\\\":\\\"prod\\\"}\",\"tags\":[1,128],\"sessionId\":\"1y1fj5:v5k03o:zbvnzx\",\"appId\":\"2220391788200892\",\"deviceId\":\"fd.ARsLg2dtckf20VR5REdgR1hZsAXSmfnlMb22ovPCehqrVIlm-sgKu4gw_4gpl-8Tjve9sUT7wGtCf66nA7YVJFu1\",\"appVersion\":\"1058.249.940.0 (1058249940)\"},{\"name\":\"web_time_spent_navigation\",\"policy\":{\"r\":1},\"time\":1796871155031.7998,\"extra\":\"{\\\"cause\\\":\\\"unload\\\",\\\"custom_data_json\\\":\\\"{\\\\\\\"source_pa\\\\\\\":\\\\\\\"{\\\\\\\\\\\\\\\"0\\\\\\\\\\\\\\\":{\\\\\\\\\\\\\\\"bookmark_id\\\\\\\\\\\\\\\":\\\\\\\\\\\\\\\"tp-comet.watch.injection\\\\\\\\\\\\\\\",\\\\\\\\\\\\\\\"bookmark_type_name\\\\\\\\\\\\\\\":\\\\\\\\\\\\\\\"\\\\\\\\\\\\\\\",\\\\\\\\\\\\\\\"session\\\\\\\\\\\\\\\":\\\\\\\\\\\\\\\"1y1fj5:v5k03o:zbvnzx\\\\\\\\\\\\\\\",\\\\\\\\\\\\\\\"subsession\\\\\\\\\\\\\\\":1,\\\\\\\\\\\\\\\"tap_point\\\\\\\\\\\\\\\":\\\\\\\\\\\\\\\"via_cold_start\\\\\\\\\\\\\\\",\\\\\\\\\\\\\\\"timestamp\\\\\\\\\\\\\\\":1796871083630,\\\\\\\\\\\\\\\"trace_policy\\\\\\\\\\\\\\\":\\\\\\\\\\\\\\\"comet.watch.injection\\\\\\\\\\\\\\\"}}\\\\\\\",\\\\\\\"source_pav2\\\\\\\":\\\\\\\"CometVideoHomeLOEVideoPermalinkRoot.react,comet.watch.injection,via_cold_start,1796871083630,87782,,,\\\\\\\",\\\\\\\"source_uri\\\\\\\":\\\\\\\"/hwood.com.vn/videos/ti%E1%BA%BFp-t%E1%BB%A5c-%C4%91%E1%BB%A3t-x%E1%BA%A3-kho-qu%C3%BD-ii-c%E1%BB%A7a-n%C4%83m-hwood-sale-l%E1%BB%9Bn-v%E1%BB%89-g%E1%BB%97-nh%E1%BB%B1a-hwood-t%E1%BB%AB-67k-gi%E1%BA%A3m-c/1459278199287606/\\\\\\\",\\\\\\\"source_imp_id\\\\\\\":\\\\\\\"0zcbXegJXtKNzQ0NJ\\\\\\\",\\\\\\\"source_visitation_id\\\\\\\":\\\\\\\"comet.watch.injection:zbvnzx:1:1796871083.632\\\\\\\",\\\\\\\"source_container_id\\\\\\\":\\\\\\\"1459278199287606\\\\\\\"}\\\",\\\"sid_raw\\\":\\\"1y1fj5:v5k03o:zbvnzx\\\",\\\"source_path\\\":\\\"comet.watch.injection\\\"}\",\"tags\":[1,128],\"sessionId\":\"1y1fj5:v5k03o:zbvnzx\",\"appId\":\"2220391788200892\",\"deviceId\":\"fd.ARsLg2dtckf20VR5REdgR1hZsAXSmfnlMb22ovPCehqrVIlm-sgKu4gw_4gpl-8Tjve9sUT7wGtCf66nA7YVJFu1\",\"appVersion\":\"1058.249.940.0 (1058249940)\"}],\"ts\":1796871121636.7998,\"metadata\":{\"fbIdentity\":{\"actorId\":\"0\",\"accountId\":\"0\"},\"claims\":[],\"serialized\":\"HBYAFgAZCCaAgAIAAA==\"}}"
+        },
+        {
+          "name": "_oz_bandwidthEstimate",
+          "value": "10000000"
+        },
+        {
           "name": "banzai:last_storage_flush",
-          "value": "1796261110971.5"
+          "value": "1797041919345"
         }
       ]
     },
@@ -488,7 +544,7 @@
       "localStorage": [
         {
           "name": "ytidb::LAST_RESULT_ENTRY_KEY",
-          "value": "{\"data\":{\"hasSucceededOnce\":true},\"expiration\":1798968432565,\"creation\":1796376432565}"
+          "value": "{\"data\":{\"hasSucceededOnce\":true},\"expiration\":1799821811791,\"creation\":1797229811791}"
         },
         {
           "name": "yt-icons-last-purged",
@@ -518,8 +574,44 @@
       "origin": "https://www.google.com",
       "localStorage": [
         {
+          "name": "sb_wiz.zpc.gws-wiz-serp.",
+          "value": "{\"0\":[],\"1\":{\"av\":\"16694870774695364440\"}}"
+        },
+        {
+          "name": "sb_wiz.pq_tm_hp",
+          "value": "1797046019082"
+        },
+        {
+          "name": "rc::f",
+          "value": "0aAI0srItAkOTZhqNIq_lHRCtracOrNDqk1VHfq3pDKIF6lB9ZqxgBAVcz-CP0YKF0_M1LtKs"
+        },
+        {
+          "name": "sb_wiz.pq",
+          "value": "bàn ghế polywood ngoài trời"
+        },
+        {
+          "name": "rkLudSA403",
+          "value": "2nNomG4bMC6tjwbHpZ0sJa7q_mo-mBsTZC21EPGJXszh1KlT3ZhTBeCRxmAoUQSwFNfv5haxPux4EhWZalo8blvDUOidZjBULkpgZhOwylo3g1aIDqXv2k6pay8blXZaPH0QsKAaDGLuXC6sc9ar_OaBrP-vug0IKIpL8bV4JZOczGmPPqBP81lJcudXgjYdwXbw7cEwLBR076xRgXzqL1uHdaROythB90oJoMTOCJvIpJYUScI0vZHLLtDkSCf0xgj6AGK1he5acVSlRpFR3k7UxayN_6f3ZeI740EyqIg-0FqO6QGu89_RKD-EQDMsrNQ-HZOkl-Ak-RrxsR4qpQFQ8iSIVYO9DqNrzJxcaKC5gAnr2Kyv5eD6efELegirBe2uZi0rYLBbm4JttPMhbue_bTdfyDIZwJeTDTXyvZCqDwzKLrkQdLJyBnXvyE_gqjFIE7mWPz-_mI7sMs-PJ3-7MdqSIqYRRa-3ed3jHUDaooetx28G4cU8xuJNJj0x3sClKKnsbtIQwQECMQQT5mebERSg0lJMxmLoRdhRkyCxilfh3b_RWBuKeMlHcjN1W8cbR0mWcJjvP_Prh-B1pPTjes5L9QsOSw5twVWk5_Lp618fjsODtOFhNDfV7QD0GWx_s2hgCDivqdhb0SDDuNUtzSMGnKsGxok54othi8gF-WIeBujVuMT76Fi2xNR_bhqsm5xuVuDV1DOAjjPn37_FUQtvjcCo8-5yzfiykszOiZaPNYkzBF3iojp47LvnY7X66ly_-0CBWGdK8Tr5UoN4EKGJP_AEunR4IbMiSVWKn89J9MsEbKOvSInNlI9gUJhZvSE5RY6pj0xd"
+        },
+        {
           "name": "rc::a",
           "value": "MTk0c2RhOTE5MXJjNzY="
+        },
+        {
+          "name": "sb_wiz.sr_di",
+          "value": "GN-Cm_KIhaHNjQEYjKCM_5rNor6OARiKyqmIp-jIgJ8BGMKfg5SorbWTQBijmsiCi7OIvSY"
+        },
+        {
+          "name": "_grecaptcha",
+          "value": "09AKhCRwiu2xm4w5MBwYOzacezBo8mxzPIOCVamKcU5AVTNvjpIf0pGv5Yr804YANXd9VcnyxT6UMhRrNCH_m2JXI8g9As-pYFbCJRX_EGtcE6Cv2fRr7japgbMLli_6wO"
+        },
+        {
+          "name": "sb_wiz.sc_pq",
+          "value": ""
+        },
+        {
+          "name": "sb_wiz.qc",
+          "value": "1"
         }
       ]
     }
