@@ -6,58 +6,58 @@
   },
   "bot_01": {
     "name": "Bot 1",
-    "status": "running",
-    "detail": "Đang tra: bàn ăn ngoài trời polywood",
-    "processed": 6,
-    "found": 4,
-    "updated_at": "2026-12-17T10:13:57.563025"
+    "status": "dwelling",
+    "detail": "Đang xem sản phẩm liên quan: 34/60s (cuộn chuột)",
+    "processed": 13,
+    "found": 7,
+    "updated_at": "2026-12-17T10:39:26.319558"
   },
   "bot_02": {
     "name": "Bot 2",
-    "status": "running",
-    "detail": "Đang tra: bàn ghế cafe ngoài trời",
-    "processed": 6,
-    "found": 5,
-    "updated_at": "2026-12-17T10:13:54.956167"
+    "status": "dwelling",
+    "detail": "Đang đọc: https://hwood.vn/gian-pergola-go-nhua/",
+    "processed": 11,
+    "found": 9,
+    "updated_at": "2026-12-17T10:39:26.249849"
   },
   "bot_03": {
     "name": "Bot 3",
-    "status": "dwelling",
-    "detail": "Đang đọc bài viết: 7/82s (cuộn chuột)",
-    "processed": 3,
-    "found": 2,
-    "updated_at": "2026-12-17T10:13:52.490659"
+    "status": "running",
+    "detail": "Đang tra: bàn ghế công viên ngoài trời",
+    "processed": 12,
+    "found": 6,
+    "updated_at": "2026-12-17T10:39:28.351796"
   },
   "bot_04": {
     "name": "Bot 4",
-    "status": "waiting",
-    "detail": "Giãn nhịp đều (~32s)",
-    "processed": 6,
-    "found": 2,
-    "updated_at": "2026-12-17T10:13:53.487768"
+    "status": "dwelling",
+    "detail": "Đang xem sản phẩm liên quan: 59/67s (cuộn chuột)",
+    "processed": 10,
+    "found": 5,
+    "updated_at": "2026-12-17T10:39:24.458186"
   },
   "bot_05": {
     "name": "Bot 5",
     "status": "running",
-    "detail": "Đang tìm kiếm 'hwood.vn' trên Google (Trang 5)...",
-    "processed": 3,
-    "found": 1,
-    "updated_at": "2026-12-17T10:13:56.811332"
+    "detail": "Đang tìm kiếm 'hwood.vn' trên Google (Trang 3)...",
+    "processed": 13,
+    "found": 7,
+    "updated_at": "2026-12-17T10:39:19.295388"
   },
   "bot_06": {
     "name": "Bot 6 (Mobile)",
-    "status": "dwelling",
-    "detail": "Đang xem sản phẩm liên quan: 50/85s (cuộn chuột)",
-    "processed": 2,
-    "found": 2,
-    "updated_at": "2026-12-17T10:13:57.206425"
+    "status": "resting",
+    "detail": "Nghỉ giải lao 3.0 phút sau 10 từ",
+    "processed": 10,
+    "found": 6,
+    "updated_at": "2026-12-17T10:37:11.382304"
   },
   "bot_07": {
     "name": "Bot 7 (Mobile)",
     "status": "resting",
-    "detail": "Nghỉ an toàn 12.9s trước từ tiếp theo",
-    "processed": 5,
-    "found": 0,
-    "updated_at": "2026-12-17T10:13:51.139314"
+    "detail": "Nghỉ an toàn 10.3s trước từ tiếp theo",
+    "processed": 14,
+    "found": 6,
+    "updated_at": "2026-12-17T10:39:21.119661"
   }
 }
