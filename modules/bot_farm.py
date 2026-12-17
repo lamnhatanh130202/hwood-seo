@@ -803,7 +803,7 @@ class BotWorker(threading.Thread):
             if self._is_403(page):
                 return True
             url = (page.url or "").lower()
-            if "sorry/index" in url or "google.com/sorry" in url:
+            if "sorry/index" in url or "google.com/sorry" in url or "accounts.google.com" in url:
                 return True
             title = (page.title() or "").lower()
             if any(x in title for x in ["sorry...", "unusual traffic", "rất tiếc", "robot"]):
@@ -824,6 +824,19 @@ class BotWorker(threading.Thread):
         """
         if not self._is_blocked(page):
             return True
+
+        # Nếu bị Google ép chuyển sang trang Đăng nhập (accounts.google.com): xóa cookie/session cũ rồi tìm lại từ trang chủ
+        if "accounts.google.com" in (page.url or "").lower():
+            self._log(f"🔄 [Google Sign-In] {self.config.name} bị chuyển sang đăng nhập, tự động xóa cookie & tìm lại từ trang chủ...")
+            try:
+                page.context.clear_cookies()
+                state_f = os.path.join(PROFILE_DIR, f"{self.config.bot_id}_state.json")
+                if os.path.exists(state_f):
+                    os.remove(state_f)
+            except Exception:
+                pass
+            if self._recover_from_403(page, keyword):
+                return True
 
         # Nếu là lỗi 403 Forbidden, thử tự động vượt qua bằng cách gõ từ khóa từ trang chủ google.com
         if self._is_403(page):
