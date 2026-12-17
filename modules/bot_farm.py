@@ -1732,6 +1732,25 @@ class BotWorker(threading.Thread):
                         # Chống lộ dấu vân tay WebDriver & khóa rò rỉ IP thật qua WebRTC trên toàn bộ tab
                         ctx.add_init_script("""
                             Object.defineProperty(navigator, 'webdriver', {get: () => undefined});
+                            if (!window.chrome) { window.chrome = { runtime: {} }; }
+                            Object.defineProperty(navigator, 'languages', {get: () => ['vi-VN', 'vi', 'en-US', 'en']});
+                            if (!navigator.plugins || navigator.plugins.length === 0) {
+                                Object.defineProperty(navigator, 'plugins', {
+                                    get: () => [
+                                        { name: 'Chrome PDF Plugin', filename: 'internal-pdf-viewer', description: 'Portable Document Format' },
+                                        { name: 'Chrome PDF Viewer', filename: 'mhjfbmdgcfjbbpaeojofohoefgiehjai', description: '' },
+                                        { name: 'Native Client', filename: 'internal-nacl-plugin', description: '' }
+                                    ]
+                                });
+                            }
+                            if (navigator.permissions && navigator.permissions.query) {
+                                const origQuery = navigator.permissions.query.bind(navigator.permissions);
+                                navigator.permissions.query = (parameters) => (
+                                    parameters && parameters.name === 'notifications'
+                                        ? Promise.resolve({ state: Notification.permission })
+                                        : origQuery(parameters)
+                                );
+                            }
                             (function() {
                                 const OrigRTC = window.RTCPeerConnection || window.webkitRTCPeerConnection || window.mozRTCPeerConnection;
                                 if (!OrigRTC) return;
