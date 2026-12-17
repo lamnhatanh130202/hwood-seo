@@ -1,63 +1,63 @@
 {
   "_summary": {
-    "total_keywords": 126,
-    "started_at": "10:29:31",
-    "status": "stopped"
+    "total_keywords": 105,
+    "started_at": "10:06:08",
+    "status": "running"
   },
   "bot_01": {
     "name": "Bot 1",
-    "status": "done",
-    "detail": "Đã dừng bởi người dùng",
-    "processed": 15,
-    "found": 9,
-    "updated_at": "2026-12-15T11:11:30.387514"
+    "status": "running",
+    "detail": "Đang tra: bàn ăn ngoài trời polywood",
+    "processed": 6,
+    "found": 4,
+    "updated_at": "2026-12-17T10:13:57.563025"
   },
   "bot_02": {
     "name": "Bot 2",
-    "status": "done",
-    "detail": "Hoàn thành 18 từ khóa",
-    "processed": 18,
-    "found": 11,
-    "updated_at": "2026-12-15T11:05:02.196824"
+    "status": "running",
+    "detail": "Đang tra: bàn ghế cafe ngoài trời",
+    "processed": 6,
+    "found": 5,
+    "updated_at": "2026-12-17T10:13:54.956167"
   },
   "bot_03": {
     "name": "Bot 3",
-    "status": "waiting",
-    "detail": "Giãn nhịp đều (~29s)",
-    "processed": 11,
-    "found": 6,
-    "updated_at": "2026-12-15T11:11:03.628373"
+    "status": "dwelling",
+    "detail": "Đang đọc bài viết: 7/82s (cuộn chuột)",
+    "processed": 3,
+    "found": 2,
+    "updated_at": "2026-12-17T10:13:52.490659"
   },
   "bot_04": {
     "name": "Bot 4",
-    "status": "done",
-    "detail": "Đã dừng bởi người dùng",
-    "processed": 8,
-    "found": 6,
-    "updated_at": "2026-12-15T11:11:30.349025"
+    "status": "waiting",
+    "detail": "Giãn nhịp đều (~32s)",
+    "processed": 6,
+    "found": 2,
+    "updated_at": "2026-12-17T10:13:53.487768"
   },
   "bot_05": {
     "name": "Bot 5",
-    "status": "waiting",
-    "detail": "Giãn nhịp đều (~20s)",
-    "processed": 9,
-    "found": 8,
-    "updated_at": "2026-12-15T11:11:08.557508"
+    "status": "running",
+    "detail": "Đang tìm kiếm 'hwood.vn' trên Google (Trang 5)...",
+    "processed": 3,
+    "found": 1,
+    "updated_at": "2026-12-17T10:13:56.811332"
   },
   "bot_06": {
     "name": "Bot 6 (Mobile)",
-    "status": "done",
-    "detail": "Hoàn thành 18 từ khóa",
-    "processed": 18,
-    "found": 10,
-    "updated_at": "2026-12-15T11:10:04.946164"
+    "status": "dwelling",
+    "detail": "Đang xem sản phẩm liên quan: 50/85s (cuộn chuột)",
+    "processed": 2,
+    "found": 2,
+    "updated_at": "2026-12-17T10:13:57.206425"
   },
   "bot_07": {
     "name": "Bot 7 (Mobile)",
-    "status": "done",
-    "detail": "Hoàn thành 18 từ khóa",
-    "processed": 18,
-    "found": 9,
-    "updated_at": "2026-12-15T11:10:19.549176"
+    "status": "resting",
+    "detail": "Nghỉ an toàn 12.9s trước từ tiếp theo",
+    "processed": 5,
+    "found": 0,
+    "updated_at": "2026-12-17T10:13:51.139314"
   }
 }
