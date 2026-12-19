@@ -775,9 +775,9 @@ def render_tab8():
                 help="Trong thời gian ở lại trang (60-90s), bot sẽ cuộn đọc bài viết đầu tiên ~30s, sau đó tự động tìm và bấm vào menu sản phẩm trên thanh nav hoặc các sản phẩm tương tự trên hwood.vn như người dùng thật trước khi chuyển từ khóa khác. Giúp giảm Bounce Rate về 0% và tăng Pageviews/Session trên Google Analytics!"
             )
             steady_pacing = st.checkbox(
-                "⏱️ Điều tiết nhịp đều (1–2 lượt nhấp/phút, chống dồn cục)",
+                "⏱️ Rải đều theo giờ (30–40 lượt nhấp/giờ, chống dồn cục)",
                 value=True,
-                help="Các bot khởi động lệch pha (22–35s) và giãn nhịp click chung (32–55s/lượt) để tổng tốc độ bấm vào hwood.vn luôn đều đặn 1–2 lượt/phút, tự nhiên hơn và giảm nguy cơ Google Captcha."
+                help="Các bot khởi động lệch pha (22–35s) và giãn nhịp click chung (90–120s/lượt) để tổng tốc độ bấm vào hwood.vn luôn rải đều 30–40 lượt/giờ, không dồn vào 1 múi giờ."
             )
             save_profile = st.checkbox(
                 "🍪 Lưu Cookie & Hồ sơ riêng cho từng Bot (Giảm Captcha)",
