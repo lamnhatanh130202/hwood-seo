@@ -929,10 +929,10 @@ class BotWorker(threading.Thread):
                 continue
 
     def _wait_for_pacing_slot(self):
-        """Giãn nhịp click chung giữa các bot để giữ đều 1–2 lượt nhấp/phút (~32–55s/lượt)."""
+        """Giãn nhịp click chung giữa các bot để rải đều ~30–40 lượt nhấp/giờ (~90–120s/lượt)."""
         if not self.steady_pacing or self.pacing_lock is None or self.pacing_state is None:
             return
-        gap = random.uniform(32.0, 55.0)
+        gap = random.uniform(90.0, 120.0)
         logged = False
         while not self.stop_event.is_set():
             with self.pacing_lock:
@@ -943,7 +943,7 @@ class BotWorker(threading.Thread):
                     self.pacing_state["last_click_ts"] = now
                     return
             if not logged:
-                self._log(f"⏱️ [Nhịp đều] Giãn nhịp ~{int(wait_s)}s để giữ đều 1–2 nhấp/phút...")
+                self._log(f"⏱️ [Nhịp đều] Giãn nhịp ~{int(wait_s)}s để rải đều 30–40 nhấp/giờ...")
                 self._write_progress("waiting", f"Giãn nhịp đều (~{int(wait_s)}s)")
                 logged = True
             time.sleep(min(0.5, max(0.1, wait_s)))
