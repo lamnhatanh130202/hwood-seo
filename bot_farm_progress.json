@@ -1,63 +1,63 @@
 {
   "_summary": {
-    "total_keywords": 105,
-    "started_at": "10:06:08",
-    "status": "running"
+    "total_keywords": 350,
+    "started_at": "10:32:27",
+    "status": "finished"
   },
   "bot_01": {
     "name": "Bot 1",
-    "status": "dwelling",
-    "detail": "Đang xem sản phẩm liên quan: 34/60s (cuộn chuột)",
-    "processed": 13,
-    "found": 7,
-    "updated_at": "2026-12-17T10:39:26.319558"
+    "status": "done",
+    "detail": "Hoàn thành 50 từ khóa",
+    "processed": 50,
+    "found": 24,
+    "updated_at": "2026-12-18T12:45:28.400539"
   },
   "bot_02": {
     "name": "Bot 2",
-    "status": "dwelling",
-    "detail": "Đang đọc: https://hwood.vn/gian-pergola-go-nhua/",
-    "processed": 11,
-    "found": 9,
-    "updated_at": "2026-12-17T10:39:26.249849"
+    "status": "done",
+    "detail": "Hoàn thành 50 từ khóa",
+    "processed": 50,
+    "found": 27,
+    "updated_at": "2026-12-18T12:56:07.655306"
   },
   "bot_03": {
     "name": "Bot 3",
-    "status": "running",
-    "detail": "Đang tra: bàn ghế công viên ngoài trời",
-    "processed": 12,
-    "found": 6,
-    "updated_at": "2026-12-17T10:39:28.351796"
+    "status": "done",
+    "detail": "Hoàn thành 50 từ khóa",
+    "processed": 50,
+    "found": 25,
+    "updated_at": "2026-12-18T12:46:36.449985"
   },
   "bot_04": {
     "name": "Bot 4",
-    "status": "dwelling",
-    "detail": "Đang xem sản phẩm liên quan: 59/67s (cuộn chuột)",
-    "processed": 10,
-    "found": 5,
-    "updated_at": "2026-12-17T10:39:24.458186"
+    "status": "done",
+    "detail": "Hoàn thành 50 từ khóa",
+    "processed": 50,
+    "found": 27,
+    "updated_at": "2026-12-18T12:52:21.916729"
   },
   "bot_05": {
     "name": "Bot 5",
-    "status": "running",
-    "detail": "Đang tìm kiếm 'hwood.vn' trên Google (Trang 3)...",
-    "processed": 13,
-    "found": 7,
-    "updated_at": "2026-12-17T10:39:19.295388"
+    "status": "done",
+    "detail": "Hoàn thành 50 từ khóa",
+    "processed": 50,
+    "found": 26,
+    "updated_at": "2026-12-18T12:52:57.781620"
   },
   "bot_06": {
     "name": "Bot 6 (Mobile)",
-    "status": "resting",
-    "detail": "Nghỉ giải lao 3.0 phút sau 10 từ",
-    "processed": 10,
-    "found": 6,
-    "updated_at": "2026-12-17T10:37:11.382304"
+    "status": "done",
+    "detail": "Hoàn thành 50 từ khóa",
+    "processed": 50,
+    "found": 20,
+    "updated_at": "2026-12-18T12:43:14.178641"
   },
   "bot_07": {
     "name": "Bot 7 (Mobile)",
-    "status": "resting",
-    "detail": "Nghỉ an toàn 10.3s trước từ tiếp theo",
-    "processed": 14,
-    "found": 6,
-    "updated_at": "2026-12-17T10:39:21.119661"
+    "status": "done",
+    "detail": "Hoàn thành 50 từ khóa",
+    "processed": 50,
+    "found": 22,
+    "updated_at": "2026-12-18T12:47:31.221484"
   }
 }
