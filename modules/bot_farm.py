@@ -806,7 +806,7 @@ class BotWorker(threading.Thread):
             if "sorry/index" in url or "google.com/sorry" in url or "accounts.google.com" in url:
                 return True
             title = (page.title() or "").lower()
-            if any(x in title for x in ["sorry...", "unusual traffic", "rất tiếc", "robot"]):
+            if any(x in title for x in ["sorry...", "unusual traffic", "rất tiếc", "robot", "đăng nhập để tiếp tục", "sign in to continue"]):
                 return True
             # Chỉ kiểm tra form captcha nếu có dấu hiệu trang sorry
             if ("sorry" in url or "sorry" in title) and page.locator("form#captcha-form, [action*='Sorry']").count() > 0:
@@ -825,9 +825,15 @@ class BotWorker(threading.Thread):
         if not self._is_blocked(page):
             return True
 
-        # Nếu bị Google ép chuyển sang trang Đăng nhập (accounts.google.com): xóa cookie/session cũ rồi tìm lại từ trang chủ
-        if "accounts.google.com" in (page.url or "").lower():
-            self._log(f"🔄 [Google Sign-In] {self.config.name} bị chuyển sang đăng nhập, tự động xóa cookie & tìm lại từ trang chủ...")
+        # Nếu bị Google ép chuyển sang trang Đăng nhập (accounts.google.com hoặc "Đăng nhập để tiếp tục"): xóa cookie/session cũ rồi tìm lại từ trang chủ
+        cur_u_blk = (page.url or "").lower()
+        cur_t_blk = ""
+        try:
+            cur_t_blk = (page.title() or "").lower()
+        except Exception:
+            pass
+        if "accounts.google.com" in cur_u_blk or "đăng nhập để tiếp tục" in cur_t_blk or "sign in to continue" in cur_t_blk:
+            self._log(f"🔄 [Google Sign-In] {self.config.name} bị chặn yêu cầu đăng nhập, tự động xóa cookie & tìm lại từ trang chủ...")
             try:
                 page.context.clear_cookies()
                 state_f = os.path.join(PROFILE_DIR, f"{self.config.bot_id}_state.json")
