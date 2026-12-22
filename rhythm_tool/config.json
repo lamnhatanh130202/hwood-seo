@@ -1,0 +1,98 @@
+{
+  "device": {
+    "backend": "adb",
+    "adb_path": "adb",
+    "adb_serial": "127.0.0.1:5555",
+    "screen_width": 1280,
+    "screen_height": 720,
+    "window_region": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "hotkeys": {
+    "emergency_stop": "f12",
+    "toggle_pause": "f10"
+  },
+  "rhythm_assist": {
+    "source_mode": "vision",
+    "beatmap_path": "sample_beatmap.json",
+    "offset_ms": -18.0,
+    "accuracy_rate": 1.0,
+    "timing_jitter_ms": {
+      "super_perfect": 0.0,
+      "perfect": 28.0,
+      "good": 60.0
+    },
+    "target_fps": 120,
+    "lanes": [
+      { "id": 0, "x": 340, "y": 590 },
+      { "id": 1, "x": 490, "y": 590 },
+      { "id": 2, "x": 640, "y": 590 },
+      { "id": 3, "x": 790, "y": 590 },
+      { "id": 4, "x": 940, "y": 590 }
+    ],
+    "vision": {
+      "roi": {
+        "left": 240,
+        "top": 520,
+        "width": 800,
+        "height": 110
+      },
+      "judge_line_y_in_roi": 70,
+      "band_half_height": 16,
+      "cooldown_ms": 95,
+      "hold_release_empty_frames": 3,
+      "tap_hsv_lower": [15, 110, 170],
+      "tap_hsv_upper": [35, 255, 255],
+      "hold_hsv_lower": [85, 100, 150],
+      "hold_hsv_upper": [115, 255, 255],
+      "min_fill_ratio": 0.18
+    },
+    "input": {
+      "tap_duration_ms": 22,
+      "slide_step_ms": 12,
+      "adb_use_persistent_shell": true
+    }
+  },
+  "card_upgrader": {
+    "target_grade": "R",
+    "target_level": 99,
+    "max_rp_spend": 50000,
+    "estimated_rp_per_attempt": 1000,
+    "max_materials_per_attempt": 5,
+    "max_attempts": 100,
+    "action_delay_ms": 350,
+    "confirm_delay_ms": 600,
+    "material_filter": {
+      "allowed_grades": ["C", "B", "A"],
+      "grade_priority": ["C", "B", "A", "S"],
+      "prefer_same_group": true,
+      "prefer_same_member": true,
+      "skip_locked": true,
+      "skip_equipped": true
+    },
+    "lock_icon_detection": {
+      "hsv_lower": [18, 130, 160],
+      "hsv_upper": [36, 255, 255],
+      "min_ratio": 0.12
+    },
+    "ui_coords": {
+      "target_card_slot": [280, 360],
+      "upgrade_button": [1040, 620],
+      "confirm_button": [760, 560],
+      "result_ok_button": [640, 610],
+      "cancel_button": [520, 560]
+    },
+    "material_slots": [
+      { "rect": [520, 220, 120, 160], "center": [580, 300], "lock_roi": [524, 224, 28, 28], "grade": "C", "group": "GROUP_A", "member": "MEMBER_1", "locked": false },
+      { "rect": [660, 220, 120, 160], "center": [720, 300], "lock_roi": [664, 224, 28, 28], "grade": "C", "group": "GROUP_A", "member": "MEMBER_2", "locked": false },
+      { "rect": [800, 220, 120, 160], "center": [860, 300], "lock_roi": [804, 224, 28, 28], "grade": "B", "group": "GROUP_A", "member": "MEMBER_1", "locked": false },
+      { "rect": [940, 220, 120, 160], "center": [1000, 300], "lock_roi": [944, 224, 28, 28], "grade": "B", "group": "GROUP_B", "member": "MEMBER_3", "locked": false },
+      { "rect": [1080, 220, 120, 160], "center": [1140, 300], "lock_roi": [1084, 224, 28, 28], "grade": "A", "group": "GROUP_A", "member": "MEMBER_1", "locked": false }
+    ],
+    "log_file": "logs/card_upgrade_log.jsonl"
+  }
+}
